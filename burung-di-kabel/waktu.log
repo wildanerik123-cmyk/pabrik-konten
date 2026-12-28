@@ -1,0 +1,22 @@
+1a terbaca 0.86 mirip 0.99 | Di alam liar kota, seekor burung nongkrong santai di atas kabel 20.000 volt. 
+3a terbaca 1.0 mirip 0.86 | Lewat burung, muter dong! Males ah, lurus aja! 
+5b terbaca 1.0 mirip 0.92 | Kok aku bau sate? 
+7b terbaca 1.0 mirip 0.98 | Yang boleh nongkrong di sini, cuma aku, itu pun, sudah kapok. 
+1b terbaca 0.97 mirip 0.93 | Anget kayak jog motor habis dijemur 
+4a terbaca 1.0 mirip 0.98 | Masalahnya mulai waktu dia ngulet. 
+6a terbaca 1.0 mirip 0.99 | Nah, kamu beda lagi. Kakimu nginjak tanah, layangan nyangkut di kabel, listriknya bisa lewat kamu. 
+2a terbaca 1.0 mirip 0.96 | Kenapa dia nggak kesetrum? Karena dua kakinya nginjak satu kabel yang sama. 
+4b terbaca 0.84 mirip 0.93 | Hmm, pegel juga ya. 
+6b terbaca 1.0 mirip 0.92 | Berarti aku jalan tolnya. 
+2b terbaca 1.0 mirip 0.97 | Listrik cuma mau lewat kalau ada jalan ketegangan yang lebih rendah. 
+5a terbaca 1.0 mirip 0.99 | Dua kabel beda tegangan kesentuh bareng, tubuhnya langsung jadi jembatan. 
+7a terbaca 1.0 mirip 0.98 | Makanya, jaga jarak minimal 3 meter, dan jangan ambil layangan sendiri. Telepon PLN 123. 
+ucapan 49.9 dtk + jeda 7.5 dtk; tempo x1.00; sisa +2.5 dtk
+TOTAL 59.83 dtk
+adegan 1: mulai 0.0, panjang 8.83 | 1a 0.291-4.965; 1b 5.265-8.121
+adegan 2: mulai 8.8, panjang 8.37 | 2a 0.291-4.057 {'kaki': 1.76}; 2b 4.357-7.656 {'jalan': 1.6}
+adegan 3: mulai 17.2, panjang 5.70 | 3a 0.291-4.963 {'muter': 0.9, 'lurus': 3.1}
+adegan 4: mulai 22.9, panjang 6.57 | 4a 0.291-2.935 {'ngulet': 1.8}; 4b 3.235-5.797 {'pegel': 0.88}
+adegan 5: mulai 29.5, panjang 8.30 | 5a 1.091-5.138 {'jembatan': 3.28}; 5b 5.438-7.584
+adegan 6: mulai 37.8, panjang 8.70 | 6a 0.291-5.667 {'tanah': 1.98, 'lewat': 4.54}; 6b 5.967-7.97
+adegan 7: mulai 46.5, panjang 13.37 | 7a 0.291-6.282 {'tiga': 1.447, 'jangan': 2.44, 'pln': 4.3}; 7b 6.582-12.293
