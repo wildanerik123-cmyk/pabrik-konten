@@ -1,0 +1,17 @@
+adegan 1: 223/223 gambar dari 2 potongan
+adegan 2: 156/156 gambar dari 2 potongan
+adegan 3: 207/207 gambar dari 2 potongan
+adegan 4: 218/218 gambar dari 2 potongan
+adegan 5: 180/180 gambar dari 2 potongan
+adegan 6: 148/148 gambar dari 2 potongan
+adegan 7: 333/333 gambar dari 3 potongan
+adegan 8: 329/329 gambar dari 3 potongan
+musik megah 96 bpm
+  runtime warning:  Audio "fx3-whoosh" is 0.51s but its slot (data-duration) is 0.70s — the slot is shortened to the media length when rendered. Set data-duration to ~0.51s if that isn't intended.
+  runtime warning:  Audio "fx8-typing" is 1.07s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.07s if that isn't intended.
+  runtime warning:  Audio "fx9-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+  runtime warning:  Audio "fx14-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+PERIKSA: lolos
+FINAL: [('h264', 1080, 1920, 59.8), ('aac', None, None, 59.82)] volume -14.0 LUFS, 51 MB
+lihat /home/runner/work/pabrik-konten/pabrik-konten/episode/listrik-statis-pintu/final.png
+GABUNG SELESAI
