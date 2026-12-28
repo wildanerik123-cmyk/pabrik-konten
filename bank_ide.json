@@ -1,0 +1,187 @@
+[
+ {
+  "slug": "burung-di-kabel",
+  "format": "parodi dokumenter alam",
+  "ide": "Burung santai di kabel 20.000 volt. Dua kaki di satu kabel = tegangan sama; ngulet kena kabel sebelah = jembatan listrik.",
+  "cek_fakta": "",
+  "dipakai": "2026-12-27"
+ },
+ {
+  "slug": "terminal-bertumpuk",
+  "format": "sidang pengadilan",
+  "ide": "Terminal T bertumpuk disidang: hakim MCB, jaksa Kulkas, terdakwa Pak Terminal yang memikul 7 colokan sampai meleleh.",
+  "cek_fakta": "batas arus terminal (umumnya 10-16 A, cek labelnya), panas sambungan, setop tumpuk terminal",
+  "dipakai": "2026-12-28"
+ },
+ {
+  "slug": "vampir-listrik",
+  "format": "horor parodi",
+  "ide": "Tengah malam, vampir keluar dari TV, set-top box, dan rice cooker 'warm' lalu menyedot meteran sedikit demi sedikit.",
+  "cek_fakta": "daya siaga tiap alat berbeda; charger kosong modern sangat kecil, set-top box dan mode warm jauh lebih besar",
+  "dipakai": "2026-12-28"
+ },
+ {
+  "slug": "stopkontak-wajah-kaget",
+  "format": "wawancara podcast",
+  "ide": "Podcast 'Colok Dong': Stopkontak curhat soal dua lubang, fungsi pentanahan di samping, dan colokan tanpa arde.",
+  "cek_fakta": "stopkontak tipe F Indonesia, fungsi arde"
+ },
+ {
+  "slug": "volt-ampere-watt",
+  "format": "lawak tiga sekawan",
+  "ide": "Volt, Ampere, Watt naik motor: Volt mendorong, Ampere ramai-ramai lewat, Watt hasil kerjanya. Berebut siapa paling penting.",
+  "cek_fakta": "P = V x I untuk beban resistif, contoh 220 V x 2 A"
+ },
+ {
+  "slug": "setrika-vs-kipas",
+  "format": "pertandingan tinju",
+  "ide": "Komentator heboh: Setrika 350 W lawan Kipas 45 W di ring token listrik. Siapa menghabiskan token duluan?",
+  "cek_fakta": "kWh = daya x jam; durasi pakai menentukan",
+  "dipakai": "2026-12-27"
+ },
+ {
+  "slug": "ac-dan-kulkas-gaji",
+  "format": "rapat kantor",
+  "ide": "Rapat evaluasi peralatan rumah: siapa paling boros bulan ini? Semua saling tuduh, meteran bawa data.",
+  "cek_fakta": "hitung kWh nyata dengan asumsi yang disebut"
+ },
+ {
+  "slug": "listrik-statis-pintu",
+  "format": "film laga gerak lambat",
+  "ide": "Kesetrum gagang pintu: adegan laga gerak lambat elektron loncat dari jari.",
+  "cek_fakta": "listrik statis, tegangan ribuan volt tapi muatan sangat kecil, udara kering"
+ },
+ {
+  "slug": "petir-cari-jalan",
+  "format": "game petualangan",
+  "ide": "Petir main game platformer cari jalan ke tanah: pohon tinggi, tiang, penangkal petir. Pemain salah pilih = game over.",
+  "cek_fakta": "penangkal petir menyalurkan ke tanah; jangan berteduh di bawah pohon; masuk bangunan/mobil",
+  "dipakai": "2026-12-27"
+ },
+ {
+  "slug": "tangan-basah",
+  "format": "kuis berhadiah",
+  "ide": "Kuis 'Berani Colok?': peserta bertangan basah melawan peserta kering. Hadiahnya: tetap hidup.",
+  "cek_fakta": "kulit basah menurunkan tahanan tubuh; Hukum Ohm"
+ },
+ {
+  "slug": "kabel-digigit-tikus",
+  "format": "detektif noir",
+  "ide": "Detektif Tespen menyelidiki rumah yang hampir terbakar. Tersangka: tikus, kabel tua, sambungan plester.",
+  "cek_fakta": "isolasi rusak, korsleting, sambungan harus benar"
+ },
+ {
+  "slug": "token-bunyi-tit",
+  "format": "drama percintaan",
+  "ide": "Meteran prabayar 'tit tit tit' minta perhatian; pemilik rumah pura-pura tidak dengar sampai gelap.",
+  "cek_fakta": "arti alarm sisa kWh rendah, isi token sebelum habis"
+ },
+ {
+  "slug": "genset-dan-pln",
+  "format": "sinetron rebutan",
+  "ide": "Genset dan PLN berebut satu rumah. Kenapa tidak boleh dua-duanya masuk bersamaan? Saklar pemindah jadi penengah.",
+  "cek_fakta": "backfeed membahayakan petugas; pakai changeover switch"
+ },
+ {
+  "slug": "hp-meledak-mitos",
+  "format": "mitos vs fakta kilat",
+  "ide": "Pemburu mitos: HP dicas semalaman, main sambil ngecas, charger murahan. Mana yang benar-benar bahaya?",
+  "cek_fakta": "manajemen baterai modern, bahaya utama: panas, charger tak standar, baterai rusak"
+ },
+ {
+  "slug": "lampu-led-pensiun",
+  "format": "acara perpisahan",
+  "ide": "Bohlam pijar pensiun, LED masuk kerja. Pijar curhat: 'Aku ini lebih banyak jadi pemanas.'",
+  "cek_fakta": "mayoritas energi pijar jadi panas; LED jauh lebih efisien"
+ },
+ {
+  "slug": "warna-kabel",
+  "format": "sekolah satpam",
+  "ide": "Bang Jeglek mengajar kelas kabel: fase, netral, arde. Murid salah seragam, kacau.",
+  "cek_fakta": "PUIL 2011: arde hijau-kuning, netral biru, fase hitam/coklat/abu; instalasi lama bisa berbeda; wajib teknisi"
+ },
+ {
+  "slug": "arde-pahlawan-sunyi",
+  "format": "film superhero",
+  "ide": "Kapten Arde: superhero yang tidak pernah dipuji karena kalau dia bekerja, tidak terjadi apa-apa.",
+  "cek_fakta": "arus bocor dialirkan ke tanah, bekerja bersama MCB/ELCB"
+ },
+ {
+  "slug": "air-dan-elektron",
+  "format": "seluncuran waterpark",
+  "ide": "Elektron liburan di waterpark: tegangan = tinggi seluncuran, arus = jumlah pengunjung, hambatan = seluncuran sempit.",
+  "cek_fakta": "analogi air dan batasnya"
+ },
+ {
+  "slug": "banjir-listrik",
+  "format": "siaran berita darurat",
+  "ide": "Reporter Elsi melaporkan banjir masuk rumah: urutan aman mematikan listrik sebelum air naik.",
+  "cek_fakta": "matikan MCB sebelum air mencapai stopkontak, jangan sentuh kalau sudah terendam, hubungi 123"
+ },
+ {
+  "slug": "colokan-kendor",
+  "format": "film monster",
+  "ide": "Percikan kecil di colokan longgar tumbuh jadi monster panas.",
+  "cek_fakta": "kontak longgar = panas dan busur api; ganti stopkontak"
+ },
+ {
+  "slug": "rice-cooker-warm",
+  "format": "drama rumah tangga",
+  "ide": "Rice cooker tidak pernah diizinkan tidur: 24 jam mode 'warm', curhat ke kulkas.",
+  "cek_fakta": "daya mode warm tipikal puluhan watt; hitung kWh"
+ },
+ {
+  "slug": "belut-listrik",
+  "format": "dokumenter bawah air",
+  "ide": "Belut listrik melamar jadi pembangkit PLN. Ditolak HRD: kuat tapi cuma sekejap.",
+  "cek_fakta": "belut bisa ratusan volt sampai 860 V, pulsa milidetik"
+ },
+ {
+  "slug": "listrik-pertama-kali",
+  "format": "mesin waktu",
+  "ide": "Mas Voltan ke masa tanpa listrik, mencoba menjelaskan 'colokan' ke orang zaman dulu.",
+  "cek_fakta": "sejarah singkat Faraday, induksi"
+ },
+ {
+  "slug": "trafo-tiang",
+  "format": "masak-masak",
+  "ide": "Chef Trafo 'menurunkan' 20.000 volt jadi 220 dengan resep lilitan.",
+  "cek_fakta": "trafo step-down, perbandingan lilitan, JTM 20 kV ke 220/380 V"
+ },
+ {
+  "slug": "mcb-turun-terus",
+  "format": "dokter praktik",
+  "ide": "Pasien: MCB sering jeglek. Dokter Elsi mendiagnosis: kelebihan beban, korslet, atau MCB tua.",
+  "cek_fakta": "beda gejala beban lebih vs korslet; jangan ganti MCB lebih besar tanpa cek kabel"
+ },
+ {
+  "slug": "panel-surya",
+  "format": "kebun sayur",
+  "ide": "Petani 'menanam' panel surya; foton mengetuk elektron supaya bangun kerja.",
+  "cek_fakta": "efek fotovoltaik, siang hari, inverter"
+ },
+ {
+  "slug": "motor-listrik-regen",
+  "format": "balapan",
+  "ide": "Motor listrik balapan turunan: saat ngerem malah ngisi baterai.",
+  "cek_fakta": "pengereman regeneratif, tidak mengembalikan semua energi"
+ },
+ {
+  "slug": "tespen-lampu-kecil",
+  "format": "agen rahasia",
+  "ide": "Agen Tespen menyusup ke stopkontak: menyala di satu lubang saja. Kenapa?",
+  "cek_fakta": "fase vs netral; tespen indikator, bukan jaminan aman"
+ },
+ {
+  "slug": "induksi-tanpa-api",
+  "format": "acara sulap",
+  "ide": "Pesulap Kompor Induksi memanaskan panci tanpa api. Panci aluminium kecewa.",
+  "cek_fakta": "arus eddy, panci feromagnetik"
+ },
+ {
+  "slug": "wifi-vs-listrik",
+  "format": "gosip tetangga",
+  "ide": "Listrik padam, semua menyalahkan WiFi. Router menjelaskan dirinya cuma korban.",
+  "cek_fakta": "apa yang tetap hidup saat padam, UPS"
+ }
+]

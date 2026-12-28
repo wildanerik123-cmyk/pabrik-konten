@@ -1,0 +1,105 @@
+[
+ {
+  "tanggal": "2026-12-27",
+  "slug": "mcb-vs-elcb",
+  "judul": "MCB Nggak Peduli Kamu Kesetrum",
+  "format": "drama komedi kantor",
+  "tokoh": [
+   "elsi",
+   "jeglek",
+   "narator",
+   "voltan"
+  ],
+  "lokasi": "rumah, pos satpam, loket",
+  "gaya_teks": "klasik",
+  "musik": "jenaka",
+  "pembuka": "MCB di rumah kamu, nggak peduli kalau kamu kesetrum.",
+  "berkas": "../episode1.mp4",
+  "sebelum_jadwal": true
+ },
+ {
+  "tanggal": "2026-12-27",
+  "slug": "burung-di-kabel",
+  "judul": "Kenapa Burung Nggak Kesetrum di Kabel?",
+  "format": "parodi dokumenter alam",
+  "tokoh": [
+   "cipto",
+   "elektron",
+   "narator",
+   "voltan"
+  ],
+  "lokasi": "kabel PLN di atas kampung, dalam kabel",
+  "gaya_teks": "komik",
+  "musik": "santai",
+  "pembuka": "Di alam liar kota, seekor burung nongkrong santai, di atas kabel dua puluh ribu volt.",
+  "berkas": "hasil/2026-12-27/1_burung-di-kabel.mp4",
+  "sebelum_jadwal": true
+ },
+ {
+  "tanggal": "2026-12-27",
+  "slug": "setrika-vs-kipas",
+  "judul": "Setrika vs Kipas: Siapa Paling Rakus Makan Token?",
+  "format": "pertandingan tinju",
+  "tokoh": [
+   "kipas",
+   "narator",
+   "setrika"
+  ],
+  "lokasi": "ring tinju, kamar tidur malam, ruang setrika",
+  "gaya_teks": "berita",
+  "musik": "megah",
+  "pembuka": "Malam ini, setrika lawan kipas angin! Siapa yang lebih rakus makan token kamu?",
+  "berkas": "hasil/2026-12-27/2_setrika-vs-kipas.mp4"
+ },
+ {
+  "tanggal": "2026-12-27",
+  "slug": "petir-cari-jalan",
+  "judul": "Kalau Petir Main Game: Cari Jalan ke Tanah!",
+  "format": "game petualangan",
+  "tokoh": [
+   "kilat",
+   "narator",
+   "tangkal",
+   "voltan"
+  ],
+  "lokasi": "dunia game balok, awan badai, lapangan, atap rumah, dalam tanah",
+  "gaya_teks": "neon",
+  "musik": "elektro",
+  "pembuka": "Kalau petir main game, misinya cuma satu: pulang ke tanah!",
+  "berkas": "hasil/2026-12-27/3_petir-cari-jalan.mp4"
+ },
+ {
+  "tanggal": "2026-12-28",
+  "slug": "vampir-listrik",
+  "judul": "Vampir Listrik: Siapa yang Nyedot Token Tengah Malam?",
+  "format": "horor parodi",
+  "tokoh": [
+   "drakula",
+   "narator",
+   "penanak"
+  ],
+  "lokasi": "rumah boneka terbelah tengah malam, ruang TV, meja charger, dapur, jalan kampung malam",
+  "gaya_teks": "kotak",
+  "musik": "horor",
+  "pembuka": "Tengah malam. Semua lampu sudah mati. Tapi token listrik kamu, masih berkurang.",
+  "berkas": "hasil/2026-12-28/1_vampir-listrik.mp4"
+ },
+ {
+  "tanggal": "2026-12-28",
+  "slug": "terminal-bertumpuk",
+  "judul": "Sidang Pak Terminal: Siapa yang Numpuk Colokan?",
+  "format": "sidang pengadilan",
+  "tokoh": [
+   "jeglek",
+   "kulkas",
+   "narator",
+   "terminal",
+   "voltan"
+  ],
+  "lokasi": "ruang sidang, dalam kabel, kamera panas, pantai",
+  "gaya_teks": "klasik",
+  "musik": "tegang",
+  "pembuka": "Sidang dibuka! Pak Terminal dituduh, hampir membakar rumah!",
+  "berkas": "hasil/2026-12-28/2_terminal-bertumpuk.mp4"
+ }
+]

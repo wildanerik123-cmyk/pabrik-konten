@@ -1,0 +1,26 @@
+name: Uji adegan
+on:
+  push: { branches: [main], paths: ["episode/*/adegan.py", "episode/*/naskah.json"] }
+  workflow_dispatch: { inputs: { slug: { description: Nama episode, required: true } } }
+permissions: { contents: write }
+concurrency: { group: uji, cancel-in-progress: true }
+env: { PYTHONUTF8: "1", TZ: Asia/Singapore }
+jobs:
+  uji:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 2 }
+      - id: p
+        run: bash .github/pilih.sh
+        env: { MANUAL: "${{ inputs.slug }}", POLA: '^episode/\K[^/]+(?=/(adegan\.py|naskah\.json)$)' }
+      - if: steps.p.outputs.slug != ''
+        uses: ./.github/actions/blender
+      - if: steps.p.outputs.slug != ''
+        env: { S: "${{ steps.p.outputs.slug }}", GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -o pipefail
+          { python3 pabrik.py kira "$S" && python3 pabrik.py uji "$S"; } 2>&1 | tee uji.log && k=0 || k=1
+          bash .github/kirim.sh "$S" "episode/$S/uji.png" uji.log
+          exit $k

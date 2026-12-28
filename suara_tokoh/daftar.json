@@ -1,0 +1,72 @@
+{
+ "narator": {
+  "siapa": "Narator utama, pria muda jenaka",
+  "gaya": "A man in his late twenties, deep low-pitched male baritone voice, warm, energetic and playful, like a funny social media storyteller",
+  "contoh": "Halo semuanya! Hari ini kita bahas listrik di rumah kamu, yang ternyata lucu banget kalau diperhatikan."
+ },
+ "jeglek": {
+  "siapa": "Bang Jeglek, MCB, satpam tua malas",
+  "gaya": "Bapak satpam Indonesia usia lima puluhan, suara berat dan serak, malas, mengantuk, bicara pelan",
+  "contoh": "Selamat malam. Saya jaga di sini sudah dua puluh tahun, yang penting kopinya jangan sampai habis."
+ },
+ "elsi": {
+  "siapa": "Mbak Elsi, ELCB, kasir teliti gampang panik",
+  "gaya": "Ibu kasir Indonesia usia tiga puluhan, suara nyaring dan tegas, teliti, cerewet, bicara cepat",
+  "contoh": "Selamat siang, semuanya dihitung dulu ya. Satu pun tidak boleh hilang, nanti saya yang repot!"
+ },
+ "voltan": {
+  "siapa": "Mas Voltan, warga biasa yang sering apes",
+  "gaya": "Pria Indonesia kurus usia dua puluhan, suara agak tinggi, polos dan konyol",
+  "contoh": "Aduh, saya cuma mau nyuci baju, kok jadinya begini sih?"
+ },
+ "cipto": {
+  "siapa": "Cipto, burung kota yang santai dan sok tahu",
+  "gaya": "A laid-back middle-aged Indonesian man with a slightly nasal, cartoonish and lazy voice, relaxed and comedic",
+  "contoh": "Halo, nama saya Cipto. Tiap sore saya nongkrong di sini, sambil lihat orang macet di bawah."
+ },
+ "elektron": {
+  "siapa": "Elektron, kecil, cempreng, cerewet",
+  "gaya": "A tiny cartoon character with a very high-pitched squeaky childlike voice, energetic and sassy",
+  "contoh": "Ayo, ayo, jalan terus! Jangan berhenti di tengah kabel, nanti yang di belakang marah!"
+ },
+ "setrika": {
+  "siapa": "Setrika, petinju perempuan galak dan gampang panas",
+  "gaya": "A feisty, hot-tempered Indonesian woman in her thirties, loud, brash and confident, comedic trash-talking boxer",
+  "contoh": "Heh, jangan macam-macam sama saya! Sekali tempel, semua yang kusut langsung rapi, tahu!"
+ },
+ "kipas": {
+  "siapa": "Kakek Kipas, guru tua yang sabar dan kalem",
+  "gaya": "An elderly Indonesian man, wise old kung fu master, slow, calm, gentle, slightly raspy voice, dry humor",
+  "contoh": "Anak muda selalu terburu-buru. Saya sudah berputar sejak dulu, dan tidak pernah merasa pusing."
+ },
+ "kilat": {
+  "siapa": "Kilat, petir bocah gamer yang nggak sabaran",
+  "gaya": "A hyperactive, impatient ten-year-old cartoon boy gamer, high-pitched, bright, cheeky, fast and excited voice",
+  "contoh": "Ayo dong, buruan mulai gamenya! Aku sudah nggak sabar, dari tadi nunggu di atas awan terus!"
+ },
+ "tangkal": {
+  "siapa": "Pak Tangkal, penangkal petir, kepala pelayan yang sopan",
+  "gaya": "A distinguished elderly Indonesian butler, very polite and formal, deep, calm, dignified male voice with dry humor",
+  "contoh": "Selamat malam, Tuan. Silakan masuk, semuanya sudah saya siapkan dengan rapi sejak tadi sore."
+ },
+ "drakula": {
+  "siapa": "Drakolok, vampir colokan yang teatrikal dan gampang tersinggung",
+  "gaya": "A theatrical comedic vampire count, middle-aged man, deep dramatic velvety voice, exaggerated, pompous and silly",
+  "contoh": "Selamat malam, semuanya. Saya datang jauh-jauh dari istana, cuma untuk mencari makan malam yang hangat."
+ },
+ "penanak": {
+  "siapa": "Bu Penanak, rice cooker yang nggak pernah tidur dan kelewat perhatian",
+  "gaya": "A cheerful, overly caring Indonesian mother in her forties, warm loud sing-song voice, slightly sleep-deprived and manic",
+  "contoh": "Ayo makan dulu, Nak! Ibu sudah jaga nasinya dari kemarin pagi, belum sempat tidur sama sekali!"
+ },
+ "terminal": {
+  "siapa": "Pak Terminal, terminal listrik yang pasrah dan ngos-ngosan",
+  "gaya": "A chubby, nervous middle-aged Indonesian man, whiny, out of breath, pitiful and comedic, slightly high male voice",
+  "contoh": "Aduh, Pak, badan saya sudah nggak kuat. Dari pagi disuruh kerja terus, istirahat juga belum pernah."
+ },
+ "kulkas": {
+  "siapa": "Bu Kulkas, jaksa yang dingin dan tajam",
+  "gaya": "A cold, elegant Indonesian female prosecutor in her forties, low-pitched, stern, sharp and sarcastic",
+  "contoh": "Yang mulia, saya sudah melihat semuanya dari pojok dapur. Buktinya jelas, dan saya tetap dingin."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "judul": "Sidang Pak Terminal: Siapa yang Numpuk Colokan?",
+ "format": "sidang pengadilan",
+ "lokasi": "ruang sidang, dalam kabel, kamera panas, pantai",
+ "target": 60,
+ "gaya_teks": "klasik",
+ "warna_teks": {"terminal": "#a8f0c0", "kulkas": "#9fe8ff"},
+ "musik": {"suasana": "tegang", "seed": 34, "vol": 0.15},
+ "tokoh_baru": {
+  "terminal": {"siapa": "Pak Terminal, terminal listrik yang pasrah dan ngos-ngosan", "gaya": "A chubby, nervous middle-aged Indonesian man, whiny, out of breath, pitiful and comedic, slightly high male voice", "contoh": "Aduh, Pak, badan saya sudah nggak kuat. Dari pagi disuruh kerja terus, istirahat juga belum pernah.", "nada": [100, 230]},
+  "kulkas": {"siapa": "Bu Kulkas, jaksa yang dingin dan tajam", "gaya": "A cold, elegant Indonesian female prosecutor in her forties, low-pitched, stern, sharp and sarcastic", "contoh": "Yang mulia, saya sudah melihat semuanya dari pojok dapur. Buktinya jelas, dan saya tetap dingin.", "nada": [160, 290]}
+ },
+ "kalimat": [
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Sidang dibuka! Pak Terminal dituduh, hampir membakar rumah!", "tanda": {"pak": "Pak", "bakar": "membakar"}},
+  {"id": "1b", "adegan": 1, "tokoh": "terminal", "teks": "Saya cuma disuruh, Pak Hakim!"},
+  {"id": "2a", "adegan": 2, "tokoh": "kulkas", "teks": "Ini buktinya. Tujuh colokan, numpuk di satu badan!", "tanda": {"tujuh": "tujuh", "satu": "satu"}},
+  {"id": "2b", "adegan": 2, "tokoh": "terminal", "teks": "Punggung saya pegal, Bu Jaksa."},
+  {"id": "3a", "adegan": 3, "tokoh": "narator", "teks": "Lubangnya memang banyak. Tapi semua listriknya, berdesakan di satu kabel yang sama.", "tanda": {"semua": "semua", "satu": "satu"}},
+  {"id": "4a", "adegan": 4, "tokoh": "narator", "teks": "Padahal batasnya umumnya cuma sepuluh, sampai enam belas ampere. Kelewat, kabelnya panas, lalu meleleh!", "tanda": {"sepuluh": "sepuluh", "lewat": "kelewat", "leleh": "meleleh"}},
+  {"id": "4b", "adegan": 4, "tokoh": "terminal", "teks": "Saya jadi kayak keju panggang!", "jeda": 0.7},
+  {"id": "5a", "adegan": 5, "tokoh": "jeglek", "teks": "Jadi, siapa yang numpuk?"},
+  {"id": "5b", "adegan": 5, "tokoh": "narator", "teks": "Semua mata, noleh ke Mas Voltan.", "tanda": {"mas": "Mas"}},
+  {"id": "5c", "adegan": 5, "tokoh": "voltan", "teks": "Kan, lubangnya masih kosong."},
+  {"id": "6a", "adegan": 6, "tokoh": "jeglek", "teks": "Terdakwa bebas! Yang salah, kebiasaan numpuknya.", "tanda": {"bebas": "bebas"}},
+  {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Jadi, jangan sambung terminal ke terminal. Alat pemanas, colok langsung ke dinding. Kurang lubang? Panggil teknisi, tambah stopkontak.", "tanda": {"jangan": "jangan", "alat": "Alat", "dinding": "dinding", "kurang": "Kurang", "tambah": "tambah"}},
+  {"id": "8a", "adegan": 8, "tokoh": "terminal", "teks": "Akhirnya, saya liburan!"},
+  {"id": "8b", "adegan": 8, "tokoh": "jeglek", "teks": "Kipas saya, colok di mana, ya?"},
+  {"id": "8c", "adegan": 8, "tokoh": "terminal", "teks": "Jangan di saya, Pak!"}
+ ],
+ "adegan": {"1": {"awal": 0.35}, "6": {"awal": 0.3, "akhir": 0.6}, "8": {"akhir": 0.7}},
+ "bunyi": [
+  {"sfx": "impact-bass-2", "di": "adegan1", "geser": 0.1, "vol": 0.6, "dur": 0.8},
+  {"sfx": "whoosh-short", "di": "1b", "geser": -0.3, "vol": 0.4, "dur": 0.4},
+  {"sfx": "typing", "di": "2a.tujuh", "vol": 0.3, "dur": 1.2},
+  {"sfx": "ping", "di": "2a.satu", "vol": 0.3},
+  {"sfx": "whoosh", "di": "adegan3", "vol": 0.35, "dur": 0.6},
+  {"sfx": "pop", "di": "3a.semua", "vol": 0.4, "dur": 0.3},
+  {"sfx": "glitch-1", "di": "adegan4", "vol": 0.3, "dur": 0.5},
+  {"sfx": "riser", "di": "4a.lewat", "vol": 0.35, "dur": 1.6},
+  {"sfx": "impact-bass-1", "di": "4a.akhir", "geser": 0.05, "vol": 0.85, "dur": 1.2},
+  {"sfx": "desis", "di": "4a.akhir", "geser": 0.05, "vol": 0.35, "dur": 1.6},
+  {"sfx": "error", "di": "5b.mas", "vol": 0.25, "dur": 0.6},
+  {"sfx": "impact-bass-2", "di": "6a", "geser": -0.2, "vol": 0.8, "dur": 0.8},
+  {"sfx": "pop", "di": "6a.bebas", "vol": 0.5, "dur": 0.3},
+  {"sfx": "sparkle", "di": "6a.bebas", "geser": 0.2, "vol": 0.3},
+  {"sfx": "error", "di": "7a.jangan", "vol": 0.25, "dur": 0.6},
+  {"sfx": "click", "di": "7a.dinding", "vol": 0.5, "dur": 0.3},
+  {"sfx": "chime", "di": "7a.tambah", "vol": 0.3},
+  {"sfx": "whoosh-short", "di": "8b", "geser": -0.3, "vol": 0.4, "dur": 0.5}
+ ],
+ "tulisan": [
+  {"teks": "TOK!", "di": "6a", "geser": -0.2, "dur": 0.6, "warna": "#ffe11a", "ukuran": 170, "atas": 1000},
+  {"teks": "PSSSS!", "di": "4a.akhir", "geser": 0.08, "dur": 0.6, "warna": "#ff7a3a", "ukuran": 135, "atas": 560}
+ ],
+ "kilat": [{"di": "4a.akhir", "geser": 0.05}],
+ "alarm": [{"dari": "4a.lewat", "sampai": "4a.akhir"}],
+ "caption": "Lubangnya masih kosong, bukan berarti masih kuat! Cek label terminal di rumah kamu, lalu jawab di komentar: ada berapa colokan yang numpuk sekarang?",
+ "tagar": "#listrik #stopkontak #keselamatanlistrik #cegahkebakaran #edukasi #animasi3d #tipsrumah",
+ "sumber": [
+  "https://listrikindonesia.com/detail/19327/stop-kontak-bertumpuk-kebiasaan-sepele-yang-berisiko-besar",
+  "https://ekonomi.bisnis.com/read/20201222/44/1334263/cegah-kebakaran-pln-awas-tak-cuma-akibat-korsleting",
+  "https://www.which.co.uk/news/article/how-to-avoid-overloading-your-plug-sockets-at-home-aTSuv5g17VME",
+  "https://id.my-best.com/70868"
+ ]
+}

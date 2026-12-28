@@ -1,0 +1,263 @@
+{
+ "judul": "Kenapa Burung Nggak Kesetrum di Kabel?",
+ "format": "parodi dokumenter alam",
+ "lokasi": "kabel PLN di atas kampung, dalam kabel",
+ "target": 60,
+ "gaya_teks": "komik",
+ "warna_teks": {
+  "cipto": "#b6ff8a",
+  "elektron": "#ffe14a"
+ },
+ "musik": {
+  "suasana": "santai",
+  "seed": 5,
+  "vol": 0.16
+ },
+ "tokoh_baru": {
+  "cipto": {
+   "siapa": "Cipto, burung kota yang santai dan sok tahu",
+   "gaya": "A laid-back middle-aged Indonesian man with a slightly nasal, cartoonish and lazy voice, relaxed and comedic",
+   "contoh": "Halo, nama saya Cipto. Tiap sore saya nongkrong di sini, sambil lihat orang macet di bawah.",
+   "nada": [
+    90,
+    230
+   ]
+  },
+  "elektron": {
+   "siapa": "Elektron, kecil, cempreng, cerewet",
+   "gaya": "A tiny cartoon character with a very high-pitched squeaky childlike voice, energetic and sassy",
+   "contoh": "Ayo, ayo, jalan terus! Jangan berhenti di tengah kabel, nanti yang di belakang marah!",
+   "nada": [
+    230,
+    520
+   ]
+  }
+ },
+ "kalimat": [
+  {
+   "id": "1a",
+   "adegan": 1,
+   "tokoh": "narator",
+   "teks": "Di alam liar kota, seekor burung nongkrong santai, di atas kabel dua puluh ribu volt."
+  },
+  {
+   "id": "1b",
+   "adegan": 1,
+   "tokoh": "cipto",
+   "teks": "Anget. Kayak jok motor habis dijemur."
+  },
+  {
+   "id": "2a",
+   "adegan": 2,
+   "tokoh": "narator",
+   "teks": "Kenapa dia nggak kesetrum? Karena dua kakinya nginjak satu kabel yang sama.",
+   "tanda": {
+    "kaki": "kakinya"
+   }
+  },
+  {
+   "id": "2b",
+   "adegan": 2,
+   "tokoh": "narator",
+   "teks": "Listrik cuma mau lewat, kalau ada jalan ke tegangan yang lebih rendah.",
+   "tanda": {
+    "jalan": "jalan"
+   }
+  },
+  {
+   "id": "3a",
+   "adegan": 3,
+   "tokoh": "elektron",
+   "teks": "Lewat burung? Muter, dong! Males, ah. Lurus aja!",
+   "tanda": {
+    "muter": "muter",
+    "lurus": "lurus"
+   }
+  },
+  {
+   "id": "4a",
+   "adegan": 4,
+   "tokoh": "narator",
+   "teks": "Masalahnya mulai, waktu dia... ngulet.",
+   "tanda": {
+    "ngulet": "ngulet"
+   }
+  },
+  {
+   "id": "4b",
+   "adegan": 4,
+   "tokoh": "cipto",
+   "teks": "Hoaaam... Pegel juga, ya.",
+   "gaya": "yawning, sleepy, stretching",
+   "tanda": {
+    "pegel": "pegel"
+   }
+  },
+  {
+   "id": "5a",
+   "adegan": 5,
+   "tokoh": "narator",
+   "teks": "Dua kabel beda tegangan kesentuh bareng. Tubuhnya langsung jadi jembatan.",
+   "jeda": 0.9,
+   "tanda": {
+    "jembatan": "jembatan"
+   }
+  },
+  {
+   "id": "5b",
+   "adegan": 5,
+   "tokoh": "cipto",
+   "teks": "Kok... aku bau sate?"
+  },
+  {
+   "id": "6a",
+   "adegan": 6,
+   "tokoh": "narator",
+   "teks": "Nah, kamu beda lagi. Kakimu nginjak tanah. Layangan nyangkut di kabel, listriknya bisa lewat kamu.",
+   "tanda": {
+    "tanah": "tanah",
+    "lewat": "lewat"
+   }
+  },
+  {
+   "id": "6b",
+   "adegan": 6,
+   "tokoh": "voltan",
+   "teks": "Berarti aku... jalan tolnya?"
+  },
+  {
+   "id": "7a",
+   "adegan": 7,
+   "tokoh": "narator",
+   "teks": "Makanya, jaga jarak minimal tiga meter, dan jangan ambil layangan sendiri. Telepon PLN, satu dua tiga.",
+   "tanda": {
+    "tiga": "tiga",
+    "jangan": "jangan",
+    "pln": "PLN"
+   }
+  },
+  {
+   "id": "7b",
+   "adegan": 7,
+   "tokoh": "cipto",
+   "teks": "Yang boleh nongkrong di sini, cuma aku. Itu pun, sudah kapok."
+  }
+ ],
+ "adegan": {
+  "4": {
+   "akhir": 0.5
+  },
+  "5": {
+   "awal": 0.1
+  },
+  "7": {
+   "akhir": 0.8
+  }
+ },
+ "bunyi": [
+  {
+   "sfx": "whoosh",
+   "di": "adegan1",
+   "vol": 0.3,
+   "dur": 0.6
+  },
+  {
+   "sfx": "pop",
+   "di": "2a.kaki",
+   "vol": 0.5,
+   "dur": 0.3
+  },
+  {
+   "sfx": "ping",
+   "di": "2b.jalan",
+   "vol": 0.4
+  },
+  {
+   "sfx": "whoosh-short",
+   "di": "adegan3",
+   "vol": 0.4,
+   "dur": 0.5
+  },
+  {
+   "sfx": "error",
+   "di": "3a.muter",
+   "vol": 0.3,
+   "dur": 0.6
+  },
+  {
+   "sfx": "riser",
+   "di": "4b.pegel",
+   "geser": -0.4,
+   "vol": 0.3,
+   "dur": 1.6
+  },
+  {
+   "sfx": "impact-bass-1",
+   "di": "4b.akhir",
+   "geser": 0.05,
+   "vol": 0.9,
+   "dur": 1.4
+  },
+  {
+   "sfx": "setrum",
+   "di": "4b.akhir",
+   "geser": 0.05,
+   "vol": 0.35,
+   "dur": 0.6
+  },
+  {
+   "sfx": "setrum",
+   "di": "6a.lewat",
+   "vol": 0.2,
+   "dur": 0.9
+  },
+  {
+   "sfx": "chime",
+   "di": "7a.tiga",
+   "vol": 0.3
+  },
+  {
+   "sfx": "error",
+   "di": "7a.jangan",
+   "vol": 0.25,
+   "dur": 0.6
+  },
+  {
+   "sfx": "ping",
+   "di": "7a.pln",
+   "vol": 0.45
+  },
+  {
+   "sfx": "whoosh-short",
+   "di": "7b",
+   "geser": -0.2,
+   "vol": 0.4,
+   "dur": 0.5
+  }
+ ],
+ "tulisan": [
+  {
+   "teks": "JEDERR!",
+   "di": "4b.akhir",
+   "geser": 0.08,
+   "dur": 0.62,
+   "warna": "#ffe11a",
+   "ukuran": 125,
+   "atas": 560
+  }
+ ],
+ "kilat": [
+  {
+   "di": "4b.akhir",
+   "geser": 0.05
+  }
+ ],
+ "alarm": [],
+ "caption": "Burung santai di kabel 20.000 volt, tapi kenapa kamu nggak boleh coba-coba? Ternyata bukan karena burungnya sakti. Kirim ke teman yang masih suka narik layangan nyangkut!",
+ "tagar": "#listrik #edukasi #fakta #layangan #animasi3d #belajardiTikTok",
+ "sumber": [
+  "https://engineering.mit.edu/ask-an-engineer/how-do-birds-sit-on-high-voltage-power-lines-without-getting-electrocuted",
+  "https://van.physics.illinois.edu/ask/listing/1341",
+  "https://rmol.id/nusantara/read/2026/06/04/709646/pln-cikarang-peringatkan-kegiatan-berisiko-tinggi-wajib-koordinasi"
+ ]
+}

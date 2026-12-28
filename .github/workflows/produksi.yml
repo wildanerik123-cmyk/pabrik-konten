@@ -1,0 +1,135 @@
+name: Produksi video
+on:
+  push: { branches: [main], paths: ["episode/*/SIAP"] }
+  workflow_dispatch: { inputs: { slug: { description: Nama episode, required: true } } }
+permissions: { contents: write }
+concurrency: { group: "produksi-${{ github.ref }}", cancel-in-progress: false }
+env: { PYTHONUTF8: "1", TZ: Asia/Singapore, HF_HUB_DISABLE_XET: "1" }
+jobs:
+  siap:
+    runs-on: ubuntu-24.04
+    outputs: { slug: "${{ steps.p.outputs.slug }}", adegan: "${{ steps.p.outputs.adegan }}", tokoh: "${{ steps.p.outputs.tokoh }}" }
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 2 }
+      - id: p
+        run: bash .github/pilih.sh
+        env: { MANUAL: "${{ inputs.slug }}", POLA: '^episode/\K[^/]+(?=/SIAP$)' }
+
+  tokoh:      # suara tokoh baru dirancang sekali, lalu dipakai semua mesin suara
+    needs: siap
+    if: needs.siap.outputs.tokoh == 'ya'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env: { S: "${{ needs.siap.outputs.slug }}", BAGIAN: tokoh }
+    steps: &suara
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.11", cache: pip, cache-dependency-path: mesin/kunci.txt }
+      - run: |
+          sudo fallocate -l 8G /mnt/swap2 && sudo chmod 600 /mnt/swap2 && sudo mkswap /mnt/swap2 >/dev/null && sudo swapon /mnt/swap2 || true
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg time >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu -c mesin/kunci.txt "torch==2.16.0+cpu" torchaudio voxcpm faster-whisper soundfile
+          df -h / | tail -1; free -g | head -2
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with: { name: suara-tokoh, path: suara_tokoh }
+      - uses: actions/cache@v6
+        with: { path: "episode/${{ needs.siap.outputs.slug }}/suara", key: "suara-${{ needs.siap.outputs.slug }}-${{ matrix.bagian || 't' }}-${{ hashFiles(format('episode/{0}/naskah.json', needs.siap.outputs.slug)) }}", restore-keys: "suara-${{ needs.siap.outputs.slug }}-${{ matrix.bagian || 't' }}-" }
+      - run: /usr/bin/time -v python -u mesin/suara.py "episode/$S" 2> >(tee err.log >&2) ; grep Maximum err.log || true
+      - uses: actions/upload-artifact@v7
+        with: { name: "${{ matrix.bagian && format('suara-{0}', matrix.bagian) || 'suara-tokoh' }}", path: "${{ matrix.bagian && format('episode/{0}/suara', needs.siap.outputs.slug) || 'suara_tokoh' }}", retention-days: 5 }
+
+  suara:
+    needs: [siap, tokoh]
+    if: ${{ !cancelled() && needs.siap.outputs.slug != '' && needs.tokoh.result != 'failure' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { matrix: { bagian: ["1", "2", "3", "4"] } }
+    env: { S: "${{ needs.siap.outputs.slug }}", BAGIAN: "${{ matrix.bagian }}/4" }
+    steps: *suara
+
+  waktu:
+    needs: [siap, suara]
+    if: ${{ !cancelled() && needs.suara.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env: { S: "${{ needs.siap.outputs.slug }}", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q -c mesin/kunci.txt faster-whisper soundfile numpy
+      - uses: actions/download-artifact@v8
+        with: { pattern: "suara-[1-4]", path: _s }
+      - run: |
+          set -o pipefail
+          mkdir -p "episode/$S/suara"; cp _s/*/* "episode/$S/suara/"
+          python - "episode/$S/suara" <<'PY' | tee waktu.log
+          import json, sys
+          from pathlib import Path
+          for f in sorted(Path(sys.argv[1]).glob("laporan?.json")):
+              for i, v in json.loads(f.read_text(encoding="utf-8")).items(): print(i, "terbaca", v["terbaca"], "mirip", v["mirip"], "|", v["dengar"], "" if v["terbaca"] >= .75 else "  <-- PERLU DICEK")
+          PY
+          python mesin/waktu.py "episode/$S" | tee -a waktu.log
+          bash .github/kirim.sh "$S" waktu.log
+      - uses: actions/upload-artifact@v7
+        with: { name: episode, path: "episode/${{ needs.siap.outputs.slug }}", retention-days: 5 }
+
+  render:
+    needs: [siap, waktu]
+    if: ${{ !cancelled() && needs.waktu.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy: { matrix: { adegan: "${{ fromJSON(needs.siap.outputs.adegan) }}" } }
+    env: { S: "${{ needs.siap.outputs.slug }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/blender
+      - uses: actions/download-artifact@v8
+        with: { name: episode, path: "episode/${{ needs.siap.outputs.slug }}" }
+      - uses: actions/cache@v6
+        with:
+          path: |
+            episode/${{ needs.siap.outputs.slug }}/_render/${{ matrix.adegan }}.sig
+            episode/${{ needs.siap.outputs.slug }}/video/assets/adegan${{ matrix.adegan }}.mp4
+          key: render-${{ needs.siap.outputs.slug }}-${{ matrix.adegan }}-${{ github.run_id }}
+          restore-keys: render-${{ needs.siap.outputs.slug }}-${{ matrix.adegan }}-
+      - run: python3 pabrik.py render "$S" ${{ matrix.adegan }}
+      - uses: actions/upload-artifact@v7
+        with: { name: "adegan-${{ matrix.adegan }}", path: "episode/${{ needs.siap.outputs.slug }}/video/assets/adegan${{ matrix.adegan }}.mp4", retention-days: 5 }
+
+  gabung:
+    needs: [siap, tokoh, render]
+    if: ${{ !cancelled() && needs.render.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env: { S: "${{ needs.siap.outputs.slug }}", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.11" }
+      - uses: actions/setup-node@v7
+        with: { node-version: "22" }
+      - run: sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q -c mesin/kunci.txt soundfile numpy; python mesin/sfx.py
+      - uses: actions/download-artifact@v8
+        with: { name: episode, path: "episode/${{ needs.siap.outputs.slug }}" }
+      - uses: actions/download-artifact@v8
+        with: { pattern: "adegan-*", merge-multiple: true, path: "episode/${{ needs.siap.outputs.slug }}/video/assets" }
+      - if: needs.tokoh.result == 'success'
+        uses: actions/download-artifact@v8
+        with: { name: suara-tokoh, path: suara_tokoh }
+      - run: |
+          set -o pipefail
+          python pabrik.py gabung "$S" 2>&1 | tee gabung.log && k=0 || k=1
+          bash .github/kirim.sh "$S" "episode/$S/final.png" gabung.log; exit $k
+      - name: Terbitkan dan catat
+        run: |
+          python pabrik.py selesai "$S"
+          f=$(ls hasil/*/*_"$S".mp4 | head -1); cp "$f" "$S.mp4"; cp "${f%.mp4}.txt" "$S.txt"
+          j=$(python -c "import json,os;print(json.load(open(f'episode/{os.environ[\"S\"]}/naskah.json',encoding='utf-8'))['judul'])")
+          if gh release view "$S" >/dev/null 2>&1; then gh release upload "$S" "$S.mp4" "$S.txt" --clobber; else gh release create "$S" "$S.mp4" "$S.txt" --title "$j" --notes-file "$S.txt"; fi
+          git config user.name pabrik; git config user.email pabrik@users.noreply.github.com
+          git add riwayat.json bank_ide.json suara_tokoh; git commit -qm "Selesai: $S" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*4)); done; exit 1
