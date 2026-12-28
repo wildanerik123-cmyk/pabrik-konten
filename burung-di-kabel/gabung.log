@@ -1,0 +1,8 @@
+musik santai 86 bpm
+  runtime warning:  Audio "fx0-whoosh" is 0.51s but its slot (data-duration) is 0.60s — the slot is shortened to the media length when rendered. Set data-duration to ~0.51s if that isn't intended.
+  runtime warning:  Audio "fx2-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+  runtime warning:  Audio "fx11-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+PERIKSA: lolos
+FINAL: [('h264', 1080, 1920, 59.83), ('aac', None, None, 59.84)] volume -14.1 LUFS, 39 MB
+lihat /home/runner/work/pabrik-konten/pabrik-konten/episode/burung-di-kabel/final.png
+GABUNG SELESAI
