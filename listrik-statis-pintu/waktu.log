@@ -16,10 +16,10 @@
 ucapan 50.8 dtk + jeda 9.1 dtk; tempo x1.00; sisa +0.1 dtk
 TOTAL 59.8 dtk
 adegan 1: mulai 0.0, panjang 7.43 | 1a 0.354-3.014 {'nyetrum': 1.34, 'ribuan': 1.96}; 1b 3.314-6.985
-adegan 2: mulai 7.4, panjang 5.20 | 2a 0.204-4.751 {'kabel': 0.8, 'jalan': 2.04, 'ac': 3.5, 'kering': 4.0}
+adegan 2: mulai 7.4, panjang 5.20 | 2a 0.204-4.751 {'kabel': 0.8, 'jalan': 2.06, 'ac': 3.5, 'kering': 4.0}
 adegan 3: mulai 12.6, panjang 6.90 | 3a 0.204-4.426 {'gesek': 1.66, 'elektron': 2.48, 'pindah': 3.2}; 3b 4.726-6.439
 adegan 4: mulai 19.5, panjang 7.27 | 4a 0.204-4.572 {'numpuk': 0.9, 'keluar': 2.22, 'logam': 2.92}; 4b 4.872-6.792
 adegan 5: mulai 26.8, panjang 6.00 | 5a 0.204-3.257 {'lompat': 1.7}; 5b 3.557-5.738
 adegan 6: mulai 32.8, panjang 4.93 | 6a 1.504-4.41
-adegan 7: mulai 37.7, panjang 11.10 | 7a 0.204-5.892 {'ribuan': 0.4, 'tetes': 2.14, 'kejap': 3.36, 'kaget': 4.18}; 7b 6.192-10.621 {'alat': 0.74, 'stop': 2.44, 'teknisi': 3.82}
+adegan 7: mulai 37.7, panjang 11.10 | 7a 0.204-5.892 {'ribuan': 0.4, 'tetes': 2.12, 'kejap': 3.36, 'kaget': 4.18}; 7b 6.192-10.621 {'alat': 0.74, 'stop': 2.44, 'teknisi': 3.82}
 adegan 8: mulai 48.8, panjang 10.97 | 8a 0.204-4.491 {'kunci': 1.08, 'gagang': 1.5, 'biar': 2.16}; 8b 4.791-6.954; 8c 7.254-10.042
