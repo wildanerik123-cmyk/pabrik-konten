@@ -3,7 +3,6 @@ on:
   push: { branches: [main], paths: ["episode/*/SIAP"] }
   workflow_dispatch: { inputs: { slug: { description: Nama episode, required: true } } }
 permissions: { contents: write }
-concurrency: { group: "produksi-${{ github.ref }}", cancel-in-progress: false }
 env: { PYTHONUTF8: "1", TZ: Asia/Singapore, HF_HUB_DISABLE_XET: "1" }
 jobs:
   siap:
@@ -54,6 +53,7 @@ jobs:
     if: ${{ !cancelled() && needs.suara.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 40
+    outputs: { potongan: "${{ steps.r.outputs.potongan }}" }
     env: { S: "${{ needs.siap.outputs.slug }}", GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
@@ -73,31 +73,28 @@ jobs:
           PY
           python mesin/waktu.py "episode/$S" | tee -a waktu.log
           bash .github/kirim.sh "$S" waktu.log
+      - id: r
+        run: echo "potongan=$(python pabrik.py rencana "$S")" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v7
         with: { name: episode, path: "episode/${{ needs.siap.outputs.slug }}", retention-days: 5 }
 
-  render:
+  render:     # tiap mesin merender satu potongan (sekitar 100 gambar)
     needs: [siap, waktu]
     if: ${{ !cancelled() && needs.waktu.result == 'success' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 340
-    strategy: { matrix: { adegan: "${{ fromJSON(needs.siap.outputs.adegan) }}" } }
-    env: { S: "${{ needs.siap.outputs.slug }}" }
+    timeout-minutes: 120
+    strategy: { matrix: { potongan: "${{ fromJSON(needs.waktu.outputs.potongan) }}" } }
+    env: { S: "${{ needs.siap.outputs.slug }}", P: "${{ matrix.potongan }}" }
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/blender
       - uses: actions/download-artifact@v8
         with: { name: episode, path: "episode/${{ needs.siap.outputs.slug }}" }
       - uses: actions/cache@v6
-        with:
-          path: |
-            episode/${{ needs.siap.outputs.slug }}/_render/${{ matrix.adegan }}.sig
-            episode/${{ needs.siap.outputs.slug }}/video/assets/adegan${{ matrix.adegan }}.mp4
-          key: render-${{ needs.siap.outputs.slug }}-${{ matrix.adegan }}-${{ github.run_id }}
-          restore-keys: render-${{ needs.siap.outputs.slug }}-${{ matrix.adegan }}-
-      - run: python3 pabrik.py render "$S" ${{ matrix.adegan }}
+        with: { path: "episode/${{ needs.siap.outputs.slug }}/potongan", key: "render-${{ needs.siap.outputs.slug }}-${{ matrix.potongan }}-${{ github.run_id }}", restore-keys: "render-${{ needs.siap.outputs.slug }}-${{ matrix.potongan }}-" }
+      - run: python3 pabrik.py potong "$S" $P
       - uses: actions/upload-artifact@v7
-        with: { name: "adegan-${{ matrix.adegan }}", path: "episode/${{ needs.siap.outputs.slug }}/video/assets/adegan${{ matrix.adegan }}.mp4", retention-days: 5 }
+        with: { name: "potongan-${{ strategy.job-index }}", path: "episode/${{ needs.siap.outputs.slug }}/potongan/*.mp4", retention-days: 5 }
 
   gabung:
     needs: [siap, tokoh, render]
@@ -116,13 +113,13 @@ jobs:
       - uses: actions/download-artifact@v8
         with: { name: episode, path: "episode/${{ needs.siap.outputs.slug }}" }
       - uses: actions/download-artifact@v8
-        with: { pattern: "adegan-*", merge-multiple: true, path: "episode/${{ needs.siap.outputs.slug }}/video/assets" }
+        with: { pattern: "potongan-*", merge-multiple: true, path: "episode/${{ needs.siap.outputs.slug }}/potongan" }
       - if: needs.tokoh.result == 'success'
         uses: actions/download-artifact@v8
         with: { name: suara-tokoh, path: suara_tokoh }
       - run: |
           set -o pipefail
-          python pabrik.py gabung "$S" 2>&1 | tee gabung.log && k=0 || k=1
+          { python pabrik.py satukan "$S" && python pabrik.py gabung "$S"; } 2>&1 | tee gabung.log && k=0 || k=1
           bash .github/kirim.sh "$S" "episode/$S/final.png" gabung.log; exit $k
       - name: Terbitkan dan catat
         run: |

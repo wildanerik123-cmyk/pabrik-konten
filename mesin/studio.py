@@ -28,7 +28,7 @@ def adegan(n):
     return d
 def jalan():
     S.render.engine = "BLENDER_EEVEE"; S.render.fps = FPS; S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = 1080, 1920, A.scale
-    S.frame_start, S.frame_end = 1, round(_D*FPS); S.view_settings.view_transform = "Standard"; S.eevee.taa_render_samples = 20; S.world = bpy.data.worlds.new("w"); S.world.use_nodes = True; S.world.node_tree.nodes["Background"].inputs[0].default_value = (0, 0, 0, 1)
+    S.frame_start, S.frame_end = 1, round(_D*FPS); S.view_settings.view_transform = "Standard"; S.eevee.taa_render_samples = int(__import__("os").environ.get("SAMPEL", 10)); S.world = bpy.data.worlds.new("w"); S.world.use_nodes = True; S.world.node_tree.nodes["Background"].inputs[0].default_value = (0, 0, 0, 1)
     su = bpy.data.lights.new("s", "SUN"); su.energy = 3.3; su.angle = .01; so = bpy.data.objects.new("s", su); S.collection.objects.link(so); so.rotation_euler = [math.radians(x) for x in (52, 0, -28)]
     _AD[A.adegan]()
     if not S.camera: raise SystemExit("adegan tanpa kamera: panggil kam([...])")

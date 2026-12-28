@@ -84,6 +84,28 @@ def render(s, *n):
         if ada < mau: print(f"GAGAL adegan {k}: {ada} dari {mau} frame"); return 1
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-start_number", "1", "-i", str(D / "%04d.png"), "-frames:v", str(mau), "-vf", "scale=1080:1920:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-crf", "15", "-g", "30", "-movflags", "+faststart", str(out)], check=True, stdin=subprocess.DEVNULL); sf.write_text(sg + " ok"); print(f"adegan {k} selesai: {mau} frame", flush=True)
     print("RENDER SELESAI"); return 0
+def _sig(E, k):
+    src = re.split(r"(?=^@adegan\()", (E / "adegan.py").read_text(encoding="utf-8"), flags=re.M); lib = b"".join((B / "mesin" / f).read_bytes() for f in ("studio.py", "tokoh.py", "toon.py")); W = baca(E / "waktu.json")
+    return hashlib.md5(lib + (src[0] + "".join(b for b in src if re.match(rf"@adegan\({k}\)", b)) + json.dumps(W[str(k)])).encode()).hexdigest()
+def _frame(E): return {int(k): round(v["dur"]*30) for k, v in baca(E / "waktu.json").items()}
+def rencana(s, maks=18):
+    """Membagi semua adegan menjadi paling banyak `maks` potongan yang hampir sama panjang; dicetak sebagai JSON untuk GitHub Actions."""
+    F = _frame(ep(s)); u = next(u for u in range(20, 5000) if sum(-(-f//u) for f in F.values()) <= int(maks)); print(json.dumps([f"{k} {i} {-(-f//u)}" for k, f in F.items() for i in range(-(-f//u))]))
+def potong(s, k, i, n):
+    """Merender potongan ke-i dari n untuk adegan k -> potongan/k_ii.mp4 (dilewati kalau tidak berubah)."""
+    E = ep(s); k, i, n = int(k), int(i), int(n); f = _frame(E)[k]; a, b = f*i//n + 1, f*(i + 1)//n; P = E / "potongan"; P.mkdir(exist_ok=True); out, sf = P / f"{k}_{i:02d}.mp4", P / f"{k}_{i:02d}.sig"; sg = f"{_sig(E, k)} {a}-{b}"
+    if out.exists() and sf.exists() and sf.read_text() == sg: print("tidak berubah, dilewati"); return 0
+    D = E / f"_render/{k}_{i}"; shutil.rmtree(D, ignore_errors=True); D.mkdir(parents=True)
+    if not blender(E, k, D, ",".join(map(str, range(a, b + 1)))): return 1
+    if len(list(D.glob("*.png"))) != b - a + 1: print("GAGAL: jumlah gambar kurang"); return 1
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-start_number", str(a), "-i", str(D / "%04d.png"), "-frames:v", str(b - a + 1), "-vf", "scale=1080:1920:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-crf", "15", "-g", "30", "-bf", "0", str(out)], check=True, stdin=subprocess.DEVNULL); sf.write_text(sg); print(f"adegan {k} gambar {a}-{b} selesai"); return 0
+def satukan(s):
+    E = ep(s); A = E / "video/assets"; A.mkdir(parents=True, exist_ok=True)
+    for k, f in _frame(E).items():
+        L = sorted((E / "potongan").glob(f"{k}_*.mp4")); t = E / f"_daftar{k}.txt"; t.write_text("".join(f"file '{p.as_posix()}'\n" for p in L), encoding="utf-8"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(t), "-c", "copy", "-movflags", "+faststart", str(A / f"adegan{k}.mp4")], check=True, stdin=subprocess.DEVNULL); t.unlink()
+        n = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(A / f"adegan{k}.mp4")], capture_output=True, text=True).stdout.strip().strip(",")); print(f"adegan {k}: {n}/{f} gambar dari {len(L)} potongan")
+        if n != f: return 1
+    return 0
 def gabung(s):
     sys.path.insert(0, str(B / "mesin")); from susun import susun; E = ep(s); N, T = susun(E); H = E / "video"; m = N.get("musik", {}); kurang = [k for k in adegan_n(E) if not (H / f"assets/adegan{k}.mp4").exists()]
     if kurang: sys.exit(f"adegan belum dirender: {kurang}")
@@ -124,11 +146,11 @@ def selesai(s):
     for i in I:
         if i["slug"] == s: i["dipakai"] = h
     IDE.write_text(json.dumps(I, ensure_ascii=False, indent=1), encoding="utf-8")
-    for p in ("_render", "_uji", "_cache"): shutil.rmtree(E / p, ignore_errors=True)
+    for p in ("_render", "_uji", "_cache", "potongan"): shutil.rmtree(E / p, ignore_errors=True)
     for p in ("_mentah.mp4", "_musik.wav", "final.mp4"): (E / p).unlink(missing_ok=True)
     KUNCI.unlink(missing_ok=True); print("SELESAI:", O / f"{nama}.mp4"); return 0
 def lepas(): KUNCI.unlink(missing_ok=True); print("kunci dilepas")
 if __name__ == "__main__":
-    a = sys.argv[1:]; F = dict(status=status, mulai=mulai, suara=suara, waktu=waktu, kira=kira, uji=uji, render=render, gabung=gabung, selesai=selesai, lepas=lepas)
+    a = sys.argv[1:]; F = dict(status=status, mulai=mulai, suara=suara, waktu=waktu, kira=kira, uji=uji, render=render, rencana=rencana, potong=potong, satukan=satukan, gabung=gabung, selesai=selesai, lepas=lepas)
     if not a or a[0] not in F: sys.exit(__doc__)
     sys.exit(F[a[0]](*a[1:]) or 0)
