@@ -31,6 +31,8 @@ def nining(loc, yaw=0, telunjuk=True):
     cyl((0, 0, .72), .5, 1.0, "#27407a", r.bd, r2=.37, bevel=.04)
     for q in (-1, 1): ball((q*.27, -.14, .16), (.2, .33, .16), "#f3f0ff", r.root); ball((q*.27, -.36, .15), (.16, .13, .13), "#ff7ab0", r.root, line=.012)
     p = [(.5*math.cos(i*math.pi/12), .1 + .44*math.sin(i*math.pi/12), .84) for i in range(25)]; tube(p, .055, "#ff3b5c", r.hd, line=.016); [tube([(.42, .3, .84), (.72, .32, .82 - k*.12), (.92, .3, .92 - k*.3)], .045, "#ff3b5c", r.hd, line=.014) for k in (0, 1)]
+    for o in r.hd.children:      # bola mata dan hidung ikut maju bersama wajah berhijab
+        if o.type == "MESH" and any(abs(o.location.y - y) < .004 for y in (-.33, -.47)): o.location.y -= .13
     for o in r.hd.children_recursive: o.visible_shadow = False
     r.half, r.wide = -48, -72
     if telunjuk: tube([(.06, 0, .01), (.32, -.01, .03)], .05, KULIT, r.hR, line=.016)
@@ -100,7 +102,7 @@ def lima():
     for i in range(12):
         d = elektron(s=.15); s = l + .1 + i*.12; y = -.3 + .3*(i % 3); h = (-1)**i*(.15 + .05*(i % 5)); K(d, "location", [(0, (-1.5 - .15*(i % 4), y, 2.55 + .06*(i % 3))), (l, (-1.0 - .12*(i % 4), y, 2.55)), (s, (-.95, y, 2.45)), (D + .6 + i*.1, (.75, y, 2.2 + h*2.2))]); K(d, "rotation_euler", [(0, (0, 0, 0)), (D, (0, 200*(-1)**i, 0))], deg=True)
     for i in range(4): c = empty((0, 0, 0)); tube([(0, (.5 + .1*i)*math.cos(a*math.pi/12), (.5 + .1*i)*math.sin(a*math.pi/12)) for a in range(25)], .018, "#8fe6ff", c, line=0, flat=True, shadow=False); K(c, "location", [(0, (-.75 + i*.34, -.1, 2.2))]); K(c, "scale", [(0, (.001,)*3), (l + i*.25, (.001,)*3), (l + .3 + i*.25, (1,)*3), (D, (1.25,)*3)])
-    m = [(0, 13.4, -.05, 2.1, -4), (l - .1, 12.8, -.05, 2.1, -8)]; N = 12; m += [(l + (D - l)*i/N, 12.8 - .3*i/N, -.05 + .2*i/N, 2.1, -8 + 42*(.5 - .5*math.cos(math.pi*i/N))) for i in range(1, N + 1)]; bioskop(kamputar(m))
+    m = [(0, 13.4, -.05, 2.1, -4), (l - .1, 12.8, -.05, 2.1, -8)]; N = 12; m += [(l + (D - l)*i/N, 12.8 - .3*i/N, -.05 + .33*i/N, 2.1, -8 + 42*(.5 - .5*math.cos(math.pi*i/N))) for i in range(1, N + 1)]; bioskop(kamputar(m))
 
 @adegan(6)      # CETARR! terlempar gerak lambat
 def enam():
