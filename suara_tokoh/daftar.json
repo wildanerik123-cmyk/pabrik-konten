@@ -68,5 +68,15 @@
   "siapa": "Bu Kulkas, jaksa yang dingin dan tajam",
   "gaya": "A cold, elegant Indonesian female prosecutor in her forties, low-pitched, stern, sharp and sarcastic",
   "contoh": "Yang mulia, saya sudah melihat semuanya dari pojok dapur. Buktinya jelas, dan saya tetap dingin."
+ },
+ "gagang": {
+  "siapa": "Bang Gagang, gagang pintu yang merasa penjahat film laga",
+  "gaya": "A deep, smooth, menacing Indonesian male movie villain in his forties, slow, arrogant, theatrical and comedic",
+  "contoh": "Selamat datang di pintu saya. Tidak ada yang bisa lewat, tanpa berani memegang saya dulu."
+ },
+ "nining": {
+  "siapa": "Mbak Nining, pegawai kantor yang merasa jagoan laga",
+  "gaya": "A young Indonesian woman in her twenties, bright clear voice, brave, spirited and comedic",
+  "contoh": "Tenang saja, saya sudah latihan setiap hari. Pintu mana pun pasti bisa saya buka sendiri."
  }
 }

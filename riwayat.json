@@ -101,5 +101,22 @@
   "musik": "tegang",
   "pembuka": "Sidang dibuka! Pak Terminal dituduh, hampir membakar rumah!",
   "berkas": "hasil/2026-12-28/2_terminal-bertumpuk.mp4"
+ },
+ {
+  "tanggal": "2026-12-29",
+  "slug": "listrik-statis-pintu",
+  "judul": "Duel Lawan Gagang Pintu: Kok Bisa Nyetrum?",
+  "format": "film laga gerak lambat",
+  "tokoh": [
+   "elektron",
+   "gagang",
+   "narator",
+   "nining"
+  ],
+  "lokasi": "ruang kantor ber-AC, permukaan karpet raksasa, celah jari dan gagang pintu, menara setetes",
+  "gaya_teks": "komik",
+  "musik": "megah",
+  "pembuka": "Gagang pintu ini, bisa nyetrum kamu ribuan volt!",
+  "berkas": "hasil/2026-12-29/1_listrik-statis-pintu.mp4"
  }
 ]
