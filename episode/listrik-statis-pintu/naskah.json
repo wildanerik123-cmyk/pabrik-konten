@@ -1,0 +1,67 @@
+{
+ "judul": "Duel Lawan Gagang Pintu: Kok Bisa Nyetrum?",
+ "format": "film laga gerak lambat",
+ "lokasi": "ruang kantor ber-AC, permukaan karpet raksasa, celah jari dan gagang pintu, menara setetes",
+ "target": 60,
+ "gaya_teks": "komik",
+ "warna_teks": {"gagang": "#ffc46b", "nining": "#ffb8dc", "elektron": "#ffe14a"},
+ "musik": {"suasana": "megah", "seed": 71, "vol": 0.15},
+ "tokoh_baru": {
+  "gagang": {"siapa": "Bang Gagang, gagang pintu yang merasa penjahat film laga", "gaya": "A deep, smooth, menacing Indonesian male movie villain in his forties, slow, arrogant, theatrical and comedic", "contoh": "Selamat datang di pintu saya. Tidak ada yang bisa lewat, tanpa berani memegang saya dulu.", "nada": [80, 180]},
+  "nining": {"siapa": "Mbak Nining, pegawai kantor yang merasa jagoan laga", "gaya": "A young Indonesian woman in her twenties, bright clear voice, brave, spirited and comedic", "contoh": "Tenang saja, saya sudah latihan setiap hari. Pintu mana pun pasti bisa saya buka sendiri.", "nada": [180, 330]}
+ },
+ "kalimat": [
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Gagang pintu ini, bisa nyetrum kamu ribuan volt!", "tanda": {"nyetrum": "nyetrum", "ribuan": "ribuan"}},
+  {"id": "1b", "adegan": 1, "tokoh": "gagang", "teks": "Sini, Nining. Pegang saya."},
+  {"id": "2a", "adegan": 2, "tokoh": "narator", "teks": "Padahal nggak ada kabelnya. Nining cuma jalan di karpet, di ruangan AC yang kering.", "tanda": {"kabel": "kabelnya", "jalan": "jalan", "ac": "AC", "kering": "kering"}},
+  {"id": "3a", "adegan": 3, "tokoh": "narator", "teks": "Tiap langkah, kaki dan karpet bergesekan. Elektron pun pindah ke badannya.", "tanda": {"gesek": "bergesekan", "elektron": "Elektron", "pindah": "pindah"}},
+  {"id": "3b", "adegan": 3, "tokoh": "elektron", "teks": "Numpang, Mbak! Geser dikit!"},
+  {"id": "4a", "adegan": 4, "tokoh": "narator", "teks": "Makin lama, makin numpuk. Mereka cari jalan keluar, dan logam itu jalan tol.", "tanda": {"numpuk": "numpuk", "keluar": "keluar", "logam": "logam"}},
+  {"id": "4b", "adegan": 4, "tokoh": "nining", "teks": "Kok badan saya ramai, ya?"},
+  {"id": "5a", "adegan": 5, "tokoh": "narator", "teks": "Begitu jarinya dekat, elektronnya lompat, menembus udara!", "tanda": {"lompat": "lompat"}},
+  {"id": "5b", "adegan": 5, "tokoh": "elektron", "teks": "Merdeka! Ayo, ikut saya!"},
+  {"id": "6a", "adegan": 6, "tokoh": "nining", "teks": "Aduh! Kalah sama gagang pintu!"},
+  {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Tegangannya ribuan volt. Tapi muatannya cuma setetes, dan lewatnya sekejap. Bikin kaget, umumnya nggak bahaya.", "tanda": {"ribuan": "ribuan", "tetes": "setetes", "kejap": "sekejap", "kaget": "kaget"}},
+  {"id": "7b", "adegan": 7, "tokoh": "narator", "teks": "Kalau yang nyetrum alat listrik, beda cerita. Stop pakai, panggil teknisi.", "tanda": {"alat": "alat", "stop": "Stop", "teknisi": "teknisi"}},
+  {"id": "8a", "adegan": 8, "tokoh": "narator", "teks": "Jurusnya, sentuhkan kunci ke gagang dulu. Biar kunci yang kena, bukan jarimu.", "tanda": {"kunci": "kunci", "gagang": "gagang", "biar": "Biar"}},
+  {"id": "8b", "adegan": 8, "tokoh": "gagang", "teks": "Curang! Kok pakai kunci?"},
+  {"id": "8c", "adegan": 8, "tokoh": "nining", "teks": "Kan, jodohnya pintu memang kunci."}
+ ],
+ "adegan": {"1": {"awal": 0.35}, "5": {"akhir": 0.25}, "6": {"awal": 1.5, "akhir": 0.5}, "8": {"akhir": 0.9}},
+ "bunyi": [
+  {"sfx": "whoosh-cinematic", "di": "adegan1", "geser": 0.0, "vol": 0.4, "dur": 1.2},
+  {"sfx": "impact-bass-2", "di": "1a.nyetrum", "vol": 0.5, "dur": 0.8},
+  {"sfx": "error", "di": "2a.kabel", "vol": 0.22, "dur": 0.5},
+  {"sfx": "whoosh", "di": "2a.ac", "vol": 0.3, "dur": 0.7},
+  {"sfx": "pop", "di": "2a.kering", "vol": 0.35, "dur": 0.3},
+  {"sfx": "whoosh-short", "di": "3a.gesek", "vol": 0.4, "dur": 0.4},
+  {"sfx": "pop", "di": "3a.elektron", "vol": 0.4, "dur": 0.3},
+  {"sfx": "pop", "di": "3a.pindah", "vol": 0.4, "dur": 0.3},
+  {"sfx": "typing", "di": "4a.numpuk", "vol": 0.3, "dur": 1.2},
+  {"sfx": "ping", "di": "4a.logam", "vol": 0.3},
+  {"sfx": "riser", "di": "5a.lompat", "geser": -0.3, "vol": 0.4, "dur": 1.8},
+  {"sfx": "impact-bass-1", "di": "adegan6", "geser": 0.12, "vol": 0.85, "dur": 1.2},
+  {"sfx": "setrum", "di": "adegan6", "geser": 0.12, "vol": 0.4, "dur": 0.4},
+  {"sfx": "pop", "di": "7a.ribuan", "vol": 0.35, "dur": 0.3},
+  {"sfx": "ping", "di": "7a.kejap", "geser": 0.4, "vol": 0.35},
+  {"sfx": "error", "di": "7b.alat", "vol": 0.25, "dur": 0.6},
+  {"sfx": "chime", "di": "7b.teknisi", "vol": 0.3},
+  {"sfx": "sparkle", "di": "8a.kunci", "vol": 0.3},
+  {"sfx": "click", "di": "8a.biar", "geser": -0.2, "vol": 0.5, "dur": 0.3}
+ ],
+ "tulisan": [
+  {"teks": "CETARR!", "di": "adegan6", "geser": 0.14, "dur": 0.8, "warna": "#ffe11a", "ukuran": 125, "atas": 620},
+  {"teks": "TIK!", "di": "8a.biar", "geser": -0.2, "dur": 0.6, "warna": "#ffffff", "ukuran": 130, "atas": 620}
+ ],
+ "kilat": [{"di": "adegan6", "geser": 0.12}],
+ "alarm": [],
+ "caption": "Pernah kalah duel sama gagang pintu? Coba jurus kunci ini di ruangan ber-AC, terus cerita di komentar: benda apa yang paling sering nyetrum kamu?",
+ "tagar": "#listrik #listrikstatis #sains #edukasi #animasi3d #faktaunik #anakkantor",
+ "sumber": [
+  "https://livescience.com/4077-shocking-truth-static-electricity.html",
+  "https://www.rs-online.com/designspark/how-to-manage-charge-generation-from-flooring",
+  "https://www.ehstoday.com/safety/article/21915459/dont-be-shocked-a-static-electricity-q-a",
+  "https://ui.adsabs.harvard.edu/abs/1977STIN...7814293B/abstract",
+  "https://ibm.com/docs/SSG4YK_2.5/install/sf_staticelectricity.html"
+ ]
+}
