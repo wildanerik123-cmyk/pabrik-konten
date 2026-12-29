@@ -177,7 +177,8 @@
   "slug": "induksi-tanpa-api",
   "format": "acara sulap",
   "ide": "Pesulap Kompor Induksi memanaskan panci tanpa api. Panci aluminium kecewa.",
-  "cek_fakta": "arus eddy, panci feromagnetik"
+  "cek_fakta": "arus eddy, panci feromagnetik",
+  "dipakai": "2026-12-29"
  },
  {
   "slug": "wifi-vs-listrik",

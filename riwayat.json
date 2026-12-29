@@ -118,5 +118,22 @@
   "musik": "megah",
   "pembuka": "Gagang pintu ini, bisa nyetrum kamu ribuan volt!",
   "berkas": "hasil/2026-12-29/1_listrik-statis-pintu.mp4"
+ },
+ {
+  "tanggal": "2026-12-29",
+  "slug": "induksi-tanpa-api",
+  "judul": "Sulap Kompor Induksi: Kok Telurnya Matang Separuh?",
+  "format": "acara sulap",
+  "tokoh": [
+   "alumi",
+   "elektron",
+   "induksi",
+   "narator"
+  ],
+  "lokasi": "panggung sulap, telur dari atas, dalam dasar panci, dapur",
+  "gaya_teks": "neon",
+  "musik": "ceria",
+  "pembuka": "Satu telur, satu kompor. Kok matangnya cuma separuh?",
+  "berkas": "hasil/2026-12-29/1_induksi-tanpa-api.mp4"
  }
 ]
