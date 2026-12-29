@@ -79,14 +79,14 @@ def getar(o, ks): K(o, "rotation_euler", ks, deg=True)
 @adegan(1)      # telur matang separuh, lalu pesulapnya
 def satu():
     k, p, J = TD("1a", "kok"), TD("1a", "separuh"), T0("1b"); X = 20; t = dari_atas(X); ekspresi(t.ki, [(0, "biasa"), (k, "senang")]); ekspresi(t.ka, [(0, "curiga"), (k, "kaget")]); [tatap(q, [(0, "depan"), (.7, "kiri"), (k, "kanan"), (p, "depan")]) for q in (t.ki, t.ka)]; getar(t.bd, [(i*.25, (0, 4 if i % 2 else -4, 0)) for i in range(int(DUR()/.25) + 2)])
-    a = papan("MATANG", (X - .98, -.5, .72), 1.5, .5, "#ff7a3a", "#ffffff", .28); muncul(a, k); b = papan("MENTAH", (X + .98, -.5, .72), 1.5, .5, "#4aa8e8", "#ffffff", .28); muncul(b, p)
+    a = papan("MATANG", (X - .82, -.5, .72), 1.45, .5, "#ff7a3a", "#ffffff", .28); muncul(a, k); b = papan("MENTAH", (X + .82, -.5, .72), 1.45, .5, "#4aa8e8", "#ffffff", .28); muncul(b, p)
     panggung(); r = master((0, 0, .98), 4); e, u = panci(r.kaca, (0, 0, .14)); ekspresi(r, [(0, "senang")]); bicara(r, [ENV("1b")], big=1.3); goyang(r, tempo=.3, kuat=4); pose(r, "L", [(0, "samping")]); pose(r, "R", [(0, "angkat")]); lompat(r, [J + .05, J + .7], .25)
     kam([(0, 9.5, X, 2.5), (k, 12, X, 2.5), (J - .2, 12.6, X, 2.5), (J - .16, 15.5, 0, 2.7), (DUR(), 13.6, 0, 2.7)])
 
 @adegan(2)      # tanpa api, air mendidih
 def dua():
     a, d, J, n = TD("2a", "api"), TD("2a", "didih"), T0("2b"), TD("2b", "intip"); panggung(); r = master((.15, 0, .98), -3); e, u = panci(r.kaca, (0, 0, .14))
-    ekspresi(r, [(0, "sinis"), (a, "senang"), (d, "kaget"), (J, "senang"), (n, "curiga")]); bicara(r, [ENV("2b")], big=1.3); goyang(r, tempo=.45, kuat=3); pose(r, "L", [(0, "pinggang"), (a - .15, "angkat"), (d, "pinggang"), (n, "dada")]); pose(r, "R", [(0, "samping"), (d - .1, "angkat"), (J, "samping"), (n, "dada")]); tatap(r, [(0, "depan"), (a - .1, "kiri"), (d, "atas"), (J - .1, "depan"), (n, "bawah"), (n + .7, "depan")])
+    ekspresi(r, [(0, "sinis"), (a, "senang"), (d, "kaget"), (J, "senang"), (n, "curiga")]); bicara(r, [ENV("2b")], big=1.3); goyang(r, tempo=.45, kuat=3); pose(r, "L", [(0, "pinggang"), (a - .15, "angkat"), (d, "pinggang"), (n, "dada")]); pose(r, "R", [(0, "samping"), (d - .1, "angkat"), (J, "samping")]); tatap(r, [(0, "depan"), (a - .1, "kiri"), (d, "atas"), (J - .1, "depan"), (n, "bawah"), (n + .7, "depan")])
     api((-1.5, -.5, 3.1), a - .15, d + .1, .95); tanda("x", (-1.5, -1.0, 3.5), a + .25, d + .1, 1.0)
     K(u, "location", [(0, (0, 0, .64)), (d - .3, (0, 0, .64))] + [(d - .2 + i*.09, (0, 0, .82 if i % 2 else .66)) for i in range(int((DUR() - d)/.09) + 2)]); K(u, "rotation_euler", [(0, (0, 0, 0)), (d - .3, (0, 0, 0))] + [(d - .2 + i*.13, (0, 9 if i % 2 else -9, 0)) for i in range(int((DUR() - d)/.13) + 2)], deg=True)
     g = empty((0, -.2, .8), e); steam(g, 0, 3, 1.8, DUR() + 1)
@@ -106,7 +106,7 @@ def tiga():
         c = cincin(w, .035, "#7df9ff", loc=(x, -.35, 2.95), rz=h, line=0, flat=True, shadow=False); K(c, "scale", [(0, (.001,)*3), (m - .1 + .15*(i//2), (.001,)*3), (m + .2 + .15*(i//2), (1,)*3)] + [(t, ((1.06 if j % 2 else .9),)*3) for j, t in enumerate([m + .7 + v*.22 for v in range(int((D - m - .7)/.22) + 1)])])
     for i, x in enumerate((-1.75, 1.75)):      # arah bolak-balik
         for w, c, s in ((0, "#7df9ff", -90), (1, "#ff7ab0", 90)): a = panah((x, -.6, 2.95), s, 0, None, c, 1.0); a.animation_data_clear(); K(a, "scale", [(0, (.001,)*3)] + [(b + j*.17, (1.05 if (j + w + i) % 2 else .001,)*3) for j in range(int((D - b)/.17) + 1)], interp="CONSTANT")
-    v = papan("PULUHAN RIBU KALI\nPER DETIK", (0, -1.7, .28), 2.7, .72, "#ffe14a", ukuran=.2); muncul(v, p)
+    v = papan("PULUHAN RIBU KALI\nPER DETIK", (0, -1.7, .52), 2.7, .72, "#ffe14a", ukuran=.2); muncul(v, p)
     kam([(0, 13, 0, 2.3), (1.0, 15.6, 0, 2.85), (m, 15, 0, 2.85), (D, 14.6, 0, 2.85)])
 
 @adegan(4)      # di dalam dasar panci: elektron berputar
@@ -130,10 +130,10 @@ def empat():
 def lima():
     p, l, m = TD("5a", "panas"), TD("5a", "luar"), TD("5a", "mentah"); t = dari_atas(0); D = DUR(); panas([t.dalam], [(0, "#6d7884"), (p - .2, "#6d7884"), (p + .3, "#ff6a3a"), (p + .9, "#e0483a"), (p + 1.5, "#ff6a3a"), (D, "#e0483a")])
     ekspresi(t.ki, [(0, "biasa"), (p, "senang")]); ekspresi(t.ka, [(0, "biasa"), (p, "curiga"), (l, "sedih"), (m, "kaget")]); [tatap(q, [(0, "depan"), (p - .1, "kiri"), (l - .1, "kanan"), (m, "depan")]) for q in (t.ki, t.ka)]; getar(t.bd, [(i*.2, (0, 3 if i % 2 else -3, 0)) for i in range(int(D/.2) + 2)])
-    a = papan("PANAS", (-1.0, -.6, .72), 1.4, .5, "#ff5a3a", "#ffffff", .3); muncul(a, p); panah((-1.0, -.6, 1.25), -90, p + .1, None, "#ffe14a", .75); b = papan("DINGIN", (1.0, -.6, .72), 1.4, .5, "#4aa8e8", "#ffffff", .3); muncul(b, l); panah((1.0, -.6, 1.25), -90, l + .1, None, "#ffe14a", .75)
+    a = papan("PANAS", (-.8, -.6, .72), 1.3, .5, "#ff5a3a", "#ffffff", .3); muncul(a, p); panah((-.8, -.6, 1.25), -90, p + .1, None, "#ffe14a", .75); b = papan("DINGIN", (.8, -.6, .72), 1.3, .5, "#4aa8e8", "#ffffff", .3); muncul(b, l); panah((.8, -.6, 1.25), -90, l + .1, None, "#ffe14a", .75)
     for i in range(6):      # kristal es kecil di sisi mentah
         f = empty((.75 + .3*(i % 3), .1, 3.45 - .35*(i//3) - .12*(i % 3))); [box((0, 0, 0), (.24, .03, .035), "#e8fbff", f, rot=(0, k*60, 0), bevel=0, line=.01, flat=True, shadow=False) for k in range(3)]; muncul(f, l + .1 + i*.08)
-    kam([(0, 12.6, 0, 2.5), (p, 12, -.15, 2.5), (l - .1, 12, -.1, 2.5), (l + .2, 11.6, .15, 2.5), (m, 11.2, .1, 2.45), (D, 10.6, .05, 2.45)])
+    kam([(0, 12.6, 0, 2.5), (p, 12, -.15, 2.5), (l - .1, 12, -.1, 2.5), (l + .2, 12, .05, 2.5), (m, 11.8, 0, 2.45), (D, 11.2, 0, 2.45)])
 
 @adegan(6)      # Neng Alumi audisi: TARAAA, lalu sepi
 def enam():
@@ -144,16 +144,16 @@ def enam():
     random.seed(9); W = ("#ff5a8a", "#ffe14a", "#7df9ff", "#ffffff", "#9af07a")      # kembang api kertas
     for i in range(34):
         o = box((0, 0, 0), (.13, .03, .1), W[i % 5], bevel=0, line=.01, flat=True, shadow=False); g, v = random.uniform(20, 160), random.uniform(1.2, 2.6); x, z = v*math.cos(math.radians(g)), v*math.sin(math.radians(g)); q = random.uniform(1.3, 2.0); K(o, "location", [(0, (0, -1.4, -9)), (H - .03, (0, -1.4, 2.6)), (H + .28, (x, -1.5, 2.4 + z)), (H + .28 + q, (x*1.15, -1.5, .05))]); K(o, "rotation_euler", [(H, (0, 0, 0)), (H + 2.4, (9, 12 + i, 5))], interp="LINEAR")
-    t = empty((1.72, -.8, 2.4)); box((0, .06, .35), (.5, .08, 2.1), "#ffffff", t, bevel=.1); tube([(0, -.04, -.35), (0, -.04, 1.2)], .1, "#dfe6ea", t, line=.014); ball((0, -.06, -.45), (.19, .1, .19), "#4aa8e8", t); m = empty((0, -.12, -.4), t); box((0, 0, .5), (.12, .08, 1.0), "#4aa8e8", m, bevel=0, line=0, flat=True, shadow=False); K(m, "scale", [(0, (1, 1, .22)), (H, (1, 1, .22)), (H + .3, (1, 1, .5)), (J - .5, (1, 1, .2)), (D, (1, 1, .22))]); [box((.17, -.05, -.1 + k*.28), (.12, .02, .03), "#22222a", t, bevel=0, line=0, flat=True, shadow=False) for k in range(5)]; muncul(t, E - .2)
+    t = empty((1.6, -.8, 2.4)); box((0, .06, .35), (.5, .08, 2.1), "#ffffff", t, bevel=.1); tube([(0, -.04, -.35), (0, -.04, 1.2)], .1, "#dfe6ea", t, line=.014); ball((0, -.06, -.45), (.19, .1, .19), "#4aa8e8", t); m = empty((0, -.12, -.4), t); box((0, 0, .5), (.12, .08, 1.0), "#4aa8e8", m, bevel=0, line=0, flat=True, shadow=False); K(m, "scale", [(0, (1, 1, .22)), (H, (1, 1, .22)), (H + .3, (1, 1, .5)), (J - .5, (1, 1, .2)), (D, (1, 1, .22))]); [box((.17, -.05, -.1 + k*.28), (.12, .02, .03), "#22222a", t, bevel=0, line=0, flat=True, shadow=False) for k in range(5)]; muncul(t, E - .2)
     u = papan("BUKAN BAHAN MAGNET", (0, -1.8, .32), 2.7, .5, "#ffe14a", ukuran=.21); muncul(u, b, h - .15); v = papan("HAMBATAN KECIL", (0, -1.8, .32), 2.4, .5, "#7df9ff", ukuran=.23); muncul(v, h, s - .15); w = papan("SUSAH PANAS", (0, -1.8, .32), 2.1, .5, "#4aa8e8", "#ffffff", .25); muncul(w, s)
     kam([(0, 15.5, 0, 2.55), (E, 15, 0, 2.55), (H - .05, 14, 0, 2.6)] + guncang(H, 0, 2.6, 15.6, .14, 8) + [(J - .3, 15.2, 0, 2.6), (C, 14.6, 0, 2.6), (D, 14.2, .1, 2.6)])
 
 @adegan(7)      # tes magnet, lalu kaca yang masih panas
 def tujuh():
     m, n, c, B, k, j = TD("7a", "magnet"), TD("7a", "nempel"), TD("7a", "cocok"), T0("7b"), TD("7b", "kaca"), TD("7b", "jangan"); D = DUR(); dinding(0, "#a8e0cf", "#d9a878", True)
-    w = empty((.35, 1.2, 2.45)); tube([(0, .1, 1.1), (.05, .1, 2.0), (.1, .1, 3.6)], .17, "#22222a", w); cyl((0, .1, 0), 1.35, .3, "#e8584a", w, rot=(90, 0, 0)); cyl((0, -.08, 0), 1.18, .06, "#aab4bf", w, rot=(90, 0, 0)); [cincin(R, .022, "#8f9aa6", w, (0, -.13, 0), line=0, flat=True, shadow=False) for R in (.4, .75, 1.05)]; getar(w, [(0, (0, 0, 0)), (n, (0, 0, 0)), (n + .08, (0, -7, 0)), (n + .2, (0, 5, 0)), (n + .34, (0, -2, 0)), (n + .5, (0, 0, 0))]); d = papan("DASAR PANCI", (.35, -.6, .55), 1.9, .44, "#ffffff", ukuran=.22); muncul(d, .15)
+    w = empty((.6, 1.2, 2.45)); tube([(0, .1, 1.1), (.05, .1, 2.0), (.1, .1, 3.6)], .17, "#22222a", w); cyl((0, .1, 0), 1.35, .3, "#e8584a", w, rot=(90, 0, 0)); cyl((0, -.08, 0), 1.18, .06, "#aab4bf", w, rot=(90, 0, 0)); [cincin(R, .022, "#8f9aa6", w, (0, -.13, 0), line=0, flat=True, shadow=False) for R in (.4, .75, 1.05)]; getar(w, [(0, (0, 0, 0)), (n, (0, 0, 0)), (n + .08, (0, -7, 0)), (n + .2, (0, 5, 0)), (n + .34, (0, -2, 0)), (n + .5, (0, 0, 0))]); d = papan("DASAR PANCI", (.55, -.6, .55), 1.9, .44, "#ffffff", ukuran=.22); muncul(d, .15)
     g = empty((-1.6, .5, 2.0)); b = empty((0, 0, 0), g); tube([(-.42, 0, -.55), (-.42, 0, .1), (0, 0, .52), (.42, 0, .1), (.42, 0, -.55)], .19, "#ff3b4a", b); [cyl((q*.42, 0, -.62), .2, .28, "#f4f6f2", b) for q in (-1, 1)]; lo, li, br = eyes(b, (-.17, .17), -.2, .42, .16, "#d62a38", bw=.24); R = Rig(looks=lo, lids=li, brows=br, half=-38, wide=-68, bd=b); ekspresi(R, [(0, "biasa"), (m, "senang"), (n - .3, "kaget"), (n + .2, "senang")]); tatap(R, [(0, "depan"), (m, "kanan"), (c, "depan")])
-    K(g, "location", [(0, (-3.4, .5, 1.9)), (m - .4, (-3.4, .5, 1.9)), (m, (-1.55, .3, 1.9)), (n - .25, (-1.45, .3, 2.0)), (n, (.3, .85, 2.4))]); getar(g, [(0, (0, 0, 0)), (m, (0, 12, 0)), (m + .5, (0, -8, 0)), (n - .2, (0, 25, 0)), (n, (0, 0, 0))]); tanda("ok", (1.35, -.7, 1.55), c, None, 1.15)
+    K(g, "location", [(0, (-3.4, .5, 1.9)), (m - .4, (-3.4, .5, 1.9)), (m, (-1.3, .3, 1.9)), (n - .25, (-1.25, .3, 2.0)), (n, (.55, .85, 2.4))]); getar(g, [(0, (0, 0, 0)), (m, (0, 12, 0)), (m + .5, (0, -8, 0)), (n - .2, (0, 25, 0)), (n, (0, 0, 0))]); tanda("ok", (1.35, -.7, 1.55), c, None, 1.15)
     X = 20; dinding(X, "#ffd9a0", "#b9856a", True); r = master((X - .75, .2, .98), 4, .84, tongkat=False); Q = [box((0, 0, .15), (2.2, 1.05, .05), "#ff5a2a", r.kaca, bevel=.02, line=0)]; panas(Q, [(0, "#ff5a2a")] + [(B + i*.4, "#ff8a3a" if i % 2 else "#ff3f22") for i in range(int((D - B)/.4) + 1)]); g2 = empty((-.35, -.2, .25), r.kaca); steam(g2, 0, 3, 1.5, D + 1)
     ekspresi(r, [(0, "senang"), (k, "pusing"), (j, "panik")]); goyang(r, tempo=.3, kuat=2.5); pose(r, "L", [(0, "samping"), (j, "angkat")]); pose(r, "R", [(0, "samping")]); tatap(r, [(0, "depan"), (k, "atas"), (j - .1, "kanan")])
     o = orang((X + 1.35, .1, 0), -10, baju="#33a06a", celana="#3a4a5a", kulit="#b87a4d", rambut="#2a1c18", sandal="#22222a"); ekspresi(o, [(0, "senang"), (j, "kaget")]); goyang(o, kuat=1.5); pose(o, "R", [(0, "samping"), (j + .1, "angkat")]); tatap(o, [(0, "kiri"), (j + .4, "depan")]); T = [(0, (-.55, -.45, 1.75)), (k, (-.55, -.45, 1.9)), (j - .15, (-.72, -.45, 2.95)), (j + .1, (-.4, -.5, 2.6)), (j + .3, (-.35, -.6, 2.2))]; K(o.hL, "location", T); K(o.eL, "location", [(t, (x*.5 - .35, -.25, (z + 1.9)/2 - .25)) for t, (x, y, z) in T])
@@ -170,6 +170,6 @@ def delapan():
     r = master((-1.12, .1, .82), 5, .72, tongkat=False); ekspresi(r, [(0, "sedih"), (J, "panik"), (L, "senang"), (F, "kaget")]); bicara(r, [ENV("8b")], big=1.3); goyang(r, tempo=.45, kuat=2.5); pose(r, "LR", [(0, "samping"), (J, "angkat"), (L, "samping")]); tatap(r, [(0, "kanan"), (J - .1, "depan"), (J + .9, "atas"), (L, "kanan")])
     e = empty((0, 0, 0)); prisma([(.95*math.cos(q*math.pi/12)*(1 + .06*math.sin(q*3)), .13*math.sin(q*math.pi/12)) for q in range(24)], -.3, .3, "#ffffff", e, .05); t = telur(e, (0, -.02, .34), .62); A, Z = (-1.12, .0, 2.28), (.98, .05, 3.12); K(e, "location", [(0, A), (J, A), (L, A), (s + .3, A), (F - .12, (.1, -.2, 4.0)), (F + .1, Z)]); getar(e, [(0, (0, 0, 0)), (s + .3, (0, 0, 0)), (F + .1, (0, 360, 0))]); K(e, "scale", [(0, (.7,)*3), (F, (.7,)*3), (F + .12, (.72, .7, .5)), (F + .3, (.7,)*3)]); [ekspresi(q, [(0, "curiga"), (J, "sedih"), (s + .3, "kaget"), (F + .4, "senang")]) for q in (t.ki, t.ka)]; [tatap(q, [(0, "kanan"), (J, "bawah"), (L, "kanan"), (F + .2, "depan")]) for q in (t.ki, t.ka)]
     h = empty((.98, -.1, 3.5)); steam(h, 0, 3, 1.3, D + 1); K(h, "scale", [(0, (.001,)*3), (F + .25, (1,)*3)], interp="CONSTANT")
-    kam([(0, 12.2, .75, 2.2), (J - .2, 11.8, .75, 2.2), (J - .16, 11, -.95, 2.2), (L - .16, 10.6, -.95, 2.2), (L - .12, 15.6, 0, 2.4), (D, 14.6, 0, 2.45)])
+    kam([(0, 12.2, .75, 2.2), (J - .2, 11.8, .75, 2.2), (J - .16, 10.4, -1.2, 2.2), (L - .16, 9.8, -1.2, 2.2), (L - .12, 15.6, 0, 2.4), (D, 14.6, 0, 2.45)])
 
 jalan()
