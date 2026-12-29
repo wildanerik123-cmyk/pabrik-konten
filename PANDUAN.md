@@ -1,6 +1,6 @@
 # Panduan produksi: satu video per sesi
 
-Kanal edukasi listrik berbahasa Indonesia. Animasi 3D kartun 9:16, sekitar 60 detik, **lucu dulu, pintar kemudian**. Penonton: orang awam di TikTok, Reels, dan Shorts. Alatnya gratis (VoxCPM2, Blender, HyperFrames) dan berjalan di GitHub Actions. Tidak ada yang diunggah ke media sosial.
+Kanal edukasi listrik berbahasa Indonesia. Animasi 3D kartun 9:16, sekitar 60 detik, **lucu dulu, pintar kemudian**. Penonton: orang awam di TikTok, Reels, dan Shorts. Alatnya gratis (VoxCPM2, Blender, HyperFrames) dan berjalan di GitHub Actions. Penerbitan ke media sosial hanya lewat langkah yang tertulis di perintah jadwal; selain itu jangan mengunggah ke mana pun.
 
 Tugas sesi Claude hanya menulis dan memeriksa: ide, fakta, naskah, adegan. **Jangan memasang Blender atau membuat suara di sesi ini**; semua pekerjaan berat dilakukan GitHub Actions. Semua perubahan didorong ke cabang `main`.
 
