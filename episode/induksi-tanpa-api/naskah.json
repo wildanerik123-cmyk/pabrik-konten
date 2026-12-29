@@ -1,0 +1,70 @@
+{
+ "judul": "Sulap Kompor Induksi: Kok Telurnya Matang Separuh?",
+ "format": "acara sulap",
+ "lokasi": "panggung sulap, telur dari atas, dalam dasar panci, dapur",
+ "target": 62,
+ "gaya_teks": "neon",
+ "warna_teks": {"induksi": "#ffd76a", "alumi": "#ffc2e0", "elektron": "#ffe14a"},
+ "musik": {"suasana": "ceria", "seed": 128, "vol": 0.15},
+ "tokoh_baru": {
+  "induksi": {"siapa": "Master Induksi, kompor induksi, pesulap panggung yang heboh dan percaya diri", "gaya": "An energetic Indonesian male stage magician and showman in his thirties, bright tenor voice, flashy, fast, overconfident and comedic", "contoh": "Hadirin sekalian, tepuk tangan dulu dong! Malam ini saya punya kejutan yang belum pernah kalian lihat.", "nada": [110, 260]},
+  "alumi": {"siapa": "Neng Alumi, panci aluminium yang manis dan gampang baper", "gaya": "A sweet, soft-spoken young Indonesian woman, high-pitched, hopeful, a little dramatic and sulky, comedic", "contoh": "Saya sudah dandan dari pagi, lho. Masa sih, nggak ada satu pun yang mau ngajak saya masak?", "nada": [190, 360]}
+ },
+ "kalimat": [
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Satu telur, satu kompor. Kok matangnya cuma separuh?", "tanda": {"kompor": "kompor", "kok": "Kok", "separuh": "separuh"}},
+  {"id": "1b", "adegan": 1, "tokoh": "induksi", "teks": "Namanya juga sulap, Bos!"},
+  {"id": "2a", "adegan": 2, "tokoh": "narator", "teks": "Ini Master Induksi. Nggak ada apinya, tapi airnya mendidih.", "tanda": {"api": "apinya", "didih": "mendidih"}},
+  {"id": "2b", "adegan": 2, "tokoh": "induksi", "teks": "Penasaran? Intip isi badan saya!", "tanda": {"intip": "Intip"}},
+  {"id": "3a", "adegan": 3, "tokoh": "narator", "teks": "Di bawah kacanya, ada kumparan kawat. Dia bikin medan magnet yang bolak-balik, puluhan ribu kali sedetik.", "tanda": {"kumparan": "kumparan", "medan": "medan", "bolak": "bolak", "puluhan": "puluhan"}},
+  {"id": "4a", "adegan": 4, "tokoh": "narator", "teks": "Medan itu nembus ke dasar panci, bikin elektronnya muter-muter.", "tanda": {"nembus": "nembus", "elektron": "elektron", "muter": "muter"}},
+  {"id": "4b", "adegan": 4, "tokoh": "elektron", "teks": "Aduh, pusing! Gerah banget!"},
+  {"id": "5a", "adegan": 5, "tokoh": "narator", "teks": "Jadi, yang panas pancinya sendiri. Telur yang di luar panci, ya tetap mentah!", "tanda": {"panas": "panas", "luar": "luar", "mentah": "mentah"}},
+  {"id": "6a", "adegan": 6, "tokoh": "alumi", "teks": "Sekarang giliran saya, Master!"},
+  {"id": "6b", "adegan": 6, "tokoh": "induksi", "teks": "Lho, kok masih dingin?", "jeda": 1.8},
+  {"id": "6c", "adegan": 6, "tokoh": "narator", "teks": "Aluminium biasa bukan bahan magnet, dan hambatannya kecil. Jadi, susah panas.", "tanda": {"bukan": "bukan", "hambat": "hambatannya", "susah": "susah"}},
+  {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Cek pancimu pakai magnet kulkas. Nempel kuat? Umumnya cocok.", "tanda": {"magnet": "magnet", "nempel": "Nempel", "cocok": "cocok"}},
+  {"id": "7b", "adegan": 7, "tokoh": "narator", "teks": "Tapi habis masak, kacanya ikut panas. Jangan langsung dipegang!", "tanda": {"kaca": "kacanya", "jangan": "Jangan"}},
+  {"id": "8a", "adegan": 8, "tokoh": "alumi", "teks": "Ya sudah, saya balikan sama kompor gas."},
+  {"id": "8b", "adegan": 8, "tokoh": "induksi", "teks": "Terus, telur saya gimana?"},
+  {"id": "8c", "adegan": 8, "tokoh": "alumi", "teks": "Sini, saya matangin separuhnya lagi!", "tanda": {"sini": "Sini"}}
+ ],
+ "adegan": {"1": {"awal": 0.3}, "4": {"akhir": 0.6}, "6": {"awal": 0.5}, "8": {"akhir": 1.1}},
+ "bunyi": [
+  {"sfx": "desis", "di": "adegan1", "geser": 0.0, "vol": 0.3, "dur": 2.2},
+  {"sfx": "pop", "di": "1a.separuh", "vol": 0.4, "dur": 0.3},
+  {"sfx": "sparkle", "di": "1b", "geser": -0.2, "vol": 0.35},
+  {"sfx": "error", "di": "2a.api", "geser": 0.2, "vol": 0.22, "dur": 0.5},
+  {"sfx": "whoosh", "di": "adegan3", "geser": 0.1, "vol": 0.4, "dur": 0.7},
+  {"sfx": "chime", "di": "3a.kumparan", "vol": 0.3},
+  {"sfx": "glitch-1", "di": "3a.bolak", "vol": 0.25, "dur": 0.8},
+  {"sfx": "whoosh-cinematic", "di": "4a.nembus", "vol": 0.35, "dur": 1.0},
+  {"sfx": "typing", "di": "4a.muter", "vol": 0.25, "dur": 1.0},
+  {"sfx": "desis", "di": "4b", "geser": 0.4, "vol": 0.3, "dur": 1.6},
+  {"sfx": "ping", "di": "5a.panas", "vol": 0.3},
+  {"sfx": "error", "di": "5a.mentah", "vol": 0.25, "dur": 0.5},
+  {"sfx": "riser", "di": "6a.akhir", "geser": 0.0, "vol": 0.4, "dur": 0.8},
+  {"sfx": "impact-bass-1", "di": "6a.akhir", "geser": 0.8, "vol": 0.85, "dur": 1.0},
+  {"sfx": "glitch-3", "di": "6b", "geser": -0.1, "vol": 0.22, "dur": 0.5},
+  {"sfx": "click", "di": "7a.nempel", "vol": 0.6, "dur": 0.3},
+  {"sfx": "chime", "di": "7a.cocok", "vol": 0.3},
+  {"sfx": "error", "di": "7b.jangan", "vol": 0.28, "dur": 0.6},
+  {"sfx": "whoosh-short", "di": "8c.sini", "geser": 0.3, "vol": 0.4, "dur": 0.4},
+  {"sfx": "desis", "di": "8c.akhir", "geser": -0.4, "vol": 0.3, "dur": 1.4}
+ ],
+ "tulisan": [
+  {"teks": "TARAAA!", "di": "6a.akhir", "geser": 0.82, "dur": 0.7, "warna": "#ffe11a", "ukuran": 125, "atas": 1000},
+  {"teks": "KLIK!", "di": "7a.nempel", "geser": 0.02, "dur": 0.6, "warna": "#ffffff", "ukuran": 150, "atas": 1010}
+ ],
+ "kilat": [{"di": "6a.akhir", "geser": 0.8}],
+ "alarm": [],
+ "caption": "Satu telur, matangnya cuma separuh. Bukan sulap, ini kerjaan medan magnet! Coba tempel magnet kulkas ke dasar panci di rumah, terus tulis di komentar: berapa panci kamu yang lolos audisi?",
+ "tagar": "#listrik #komporinduksi #sains #edukasi #animasi3d #faktaunik #tipsdapur",
+ "sumber": [
+  "https://www.pbs.org/wgbh/nova/article/how-induction-stoves-work/",
+  "https://wikipedia.com/wiki/Induction_hob",
+  "https://digitaltrends.com/home/how-induction-cooking-works",
+  "https://explainthatstuff.com/induction-cooktops.html",
+  "https://www.consumerreports.org/home-garden/cookware/how-to-tell-if-a-pot-or-pan-is-induction-compatible-a3637108643/",
+  "https://katadata.co.id/amp/berita/nasional/633195212b136/mengenal-kompor-induksi-kelebihan-dan-kekurangannya"
+ ]
+}
