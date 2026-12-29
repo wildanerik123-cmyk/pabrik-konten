@@ -1,0 +1,25 @@
+1a terbaca 1.0 mirip 0.97 | Belut ini melamar kerja jadi pembangkit listrik. 
+3a terbaca 1.0 mirip 0.97 | Rahasianya, ribuan sel di badannya berbaris, kayak baterai kecil. Nyetrum bareng tegangannya di jumlah. 
+5b terbaca 1.0 mirip 0.99 | Lampunya belum sempat bangun. 
+7b terbaca 1.0 mirip 0.95 | Sudah terendam? Jangan disentuh. Telepon PLN 123. 
+1b terbaca 1.0 mirip 0.92 | Kapan saya mulai, Bu? 
+4a terbaca 1.0 mirip 0.98 | Oke, tes kerja, nyalakan lampu ini 
+6a terbaca 1.0 mirip 0.98 | Voltnya tinggi, energinya sedikit. Padahal pembangkit harus kuat terus siang malam. 
+8a terbaca 1.0 mirip 0.99 | Maaf, kamu ditolak. Cocoknya jadi bel pintu. 
+2a terbaca 0.85 mirip 0.98 | Lamarannya gila, rekor setrumnya 860V. 
+4b terbaca 1.0 mirip 0.94 | Gampang, Bu. Siap-siap silau, ya? 
+6b terbaca 1.0 mirip 0.93 | Saya butuh tidur siang, Bu. 
+8b terbaca 0.95 mirip 0.91 | Ting Tong, aduh, maaf, tamunya ke set room. 
+2b terbaca 1.0 mirip 0.98 | hampir empat kali lipat stop kontak rumah. 
+5a terbaca 1.0 mirip 0.99 | Nyala, terus mati lagi. Sekali setrum, cuma sekitar 2 milidetik. Kedipan matamu jauh lebih lama. 
+7a terbaca 1.0 mirip 0.96 | Belut bisa capek? Listrik di rumahmu? Nggak. Banjir datang? Matikan MCB selagi masih kering. 
+ucapan 53.1 dtk + jeda 8.7 dtk; tempo x1.00; sisa +0.3 dtk
+TOTAL 61.83 dtk
+adegan 1: mulai 0.0, panjang 4.90 | 1a 0.308-3.01 {'kerja': 1.08, 'listrik': 2.12}; 1b 3.31-4.424
+adegan 2: mulai 4.9, panjang 7.87 | 2a 0.208-3.923 {'rekor': 0.96, 'delapan': 2.023, 'volt': 3.071}; 2b 4.223-7.4 {'empat': 0.38, 'stop': 1.688}
+adegan 3: mulai 12.8, panjang 6.20 | 3a 0.208-5.711 {'ribuan': 0.66, 'baterai': 2.72, 'bareng': 3.62, 'jumlah': 4.851}
+adegan 4: mulai 19.0, panjang 7.30 | 4a 0.208-3.637 {'lampu': 2.56}; 4b 3.937-6.17 {'siap': 0.756}
+adegan 5: mulai 26.3, panjang 8.67 | 5a 0.208-6.057 {'mati': 0.66, 'sekali': 1.56, 'dua': 3.178, 'kedip': 4.1, 'lama': 5.42}; 5b 6.357-8.202
+adegan 6: mulai 34.9, panjang 7.33 | 6a 0.208-4.929 {'volt': 0.0, 'energi': 0.7, 'padahal': 1.76, 'terus': 3.44}; 6b 5.229-6.713
+adegan 7: mulai 42.3, panjang 11.03 | 7a 0.208-5.915 {'listrik': 0.96, 'banjir': 2.62, 'mati': 3.56, 'kering': 5.12}; 7b 6.215-10.548 {'rendam': 0.32, 'jangan': 0.86, 'pln': 1.88}
+adegan 8: mulai 53.3, panjang 8.53 | 8a 0.208-4.449 {'tolak': 1.42, 'bel': 2.1}; 8b 4.749-7.597 {'aduh': 0.48}
