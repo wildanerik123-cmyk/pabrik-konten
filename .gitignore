@@ -6,4 +6,5 @@ __pycache__/
 !/episode/*/naskah.json
 !/episode/*/adegan.py
 !/episode/*/SIAP
+!/episode/*/dikirim.txt
 .env*
