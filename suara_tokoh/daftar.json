@@ -88,5 +88,15 @@
   "siapa": "Neng Alumi, panci aluminium yang manis dan gampang baper",
   "gaya": "A sweet, soft-spoken young Indonesian woman, high-pitched, hopeful, a little dramatic and sulky, comedic",
   "contoh": "Saya sudah dandan dari pagi, lho. Masa sih, nggak ada satu pun yang mau ngajak saya masak?"
+ },
+ "belo": {
+  "siapa": "Belo, belut listrik pelamar kerja yang kelewat percaya diri",
+  "gaya": "A cheerful, overconfident young Indonesian man in his twenties, slightly raspy energetic voice, like an eager salesman, boastful and comedic",
+  "contoh": "Selamat pagi, Bu! Saya orangnya rajin, kuat, dan siap kerja kapan saja, asal jangan lama-lama."
+ },
+ "kepi": {
+  "siapa": "Bu Kepi, kepiting HRD yang datar dan bosan",
+  "gaya": "A bored, deadpan middle-aged Indonesian office woman, slow, flat, slightly nasal voice, unimpressed and dry comedic",
+  "contoh": "Silakan duduk. Dari tadi pagi, sudah dua puluh pelamar yang bilang begitu juga ke saya."
  }
 }

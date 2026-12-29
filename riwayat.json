@@ -135,5 +135,21 @@
   "musik": "ceria",
   "pembuka": "Satu telur, satu kompor. Kok matangnya cuma separuh?",
   "berkas": "hasil/2026-12-29/1_induksi-tanpa-api.mp4"
+ },
+ {
+  "tanggal": "2026-12-29",
+  "slug": "belut-listrik",
+  "judul": "Belut Listrik Melamar Jadi Pembangkit: Diterima Nggak?",
+  "format": "wawancara kerja",
+  "tokoh": [
+   "belo",
+   "kepi",
+   "narator"
+  ],
+  "lokasi": "kantor HRD bawah air, barisan sel di dalam badan belut, mata raksasa, kincir siang malam, rumah kebanjiran",
+  "gaya_teks": "berita",
+  "musik": "jenaka",
+  "pembuka": "Belut ini, melamar kerja jadi pembangkit listrik!",
+  "berkas": "hasil/2026-12-29/1_belut-listrik.mp4"
  }
 ]
