@@ -90,7 +90,7 @@ def dua():
     api((-1.5, -.5, 3.1), a - .15, d + .1, .95); tanda("x", (-1.5, -1.0, 3.5), a + .25, d + .1, 1.0)
     K(u, "location", [(0, (0, 0, .64)), (d - .3, (0, 0, .64))] + [(d - .2 + i*.09, (0, 0, .82 if i % 2 else .66)) for i in range(int((DUR() - d)/.09) + 2)]); K(u, "rotation_euler", [(0, (0, 0, 0)), (d - .3, (0, 0, 0))] + [(d - .2 + i*.13, (0, 9 if i % 2 else -9, 0)) for i in range(int((DUR() - d)/.13) + 2)], deg=True)
     g = empty((0, -.2, .8), e); steam(g, 0, 3, 1.8, DUR() + 1)
-    kam([(0, 14.6, 0, 2.6), (d, 14, 0, 2.7), (J - .1, 14, 0, 2.7), (J + .2, 11.6, .1, 2.4), (DUR(), 9.8, .15, 2.1)])
+    kam([(0, 14.6, 0, 2.6), (d, 14, 0, 2.7), (J - .1, 14, 0, 2.7), (J + .2, 13, .1, 2.75), (DUR(), 12.2, .15, 2.75)])
 
 @adegan(3)      # kaca melayang, kumparan terlihat
 def tiga():
@@ -123,7 +123,7 @@ def empat():
     r = benda((0, -.2, Z - .6), 0, "bulat", 1.15, 1.15, "#ffd91a", lengan="#e0b000", berkaki=False, muka=.52, kelopak="#f0c400"); ball((0, .1, 1.02), (.5, .38, .28), "#ffffff", r.bd); box((0, -.22, .98), (.62, .24, .07), "#ffffff", r.bd, bevel=.03); r.root.scale = (.9,)*3
     ekspresi(r, [(0, "biasa"), (n, "kaget"), (m, "panik"), (J, "pusing"), (J + 1.0, "sedih")]); bicara(r, [ENV("4b")], big=1.3); pose(r, "LR", [(0, "samping"), (m, "angkat"), (J + .8, "kepala")]); tatap(r, [(0, "depan"), (n, "kiri"), (n + .5, "kanan"), (m, "atas"), (m + .4, "kanan"), (J - .1, "depan")]); K(r.bd, "rotation_euler", [(0, (0, 0, 0)), (m, (0, 0, 0)), (J - .1, (0, 360, 0))] + [(J + .1 + i*.25, (0, 360 + (9 if i % 2 else -9), 0)) for i in range(int((D - J)/.25) + 1)], deg=True)
     g = empty((0, -.4, .9), r.bd); steam(g, .2, 2, 1.3, D + 1); K(g, "scale", [(0, (.001,)*3), (J, (1,)*3)], interp="CONSTANT")
-    papan("DASAR PANCI", (0, -.8, -.42), 2.1, .46, "#ffffff", ukuran=.25)
+    muncul(papan("DASAR PANCI", (0, -.8, -.42), 2.1, .46, "#ffffff", ukuran=.25), .1, J - .2)
     kam([(0, 16, 0, 2.55), (n, 15.2, 0, 2.5), (J - .2, 15, 0, 2.5), (J + .15, 10.8, 0, 2.4), (D, 10.2, 0, 2.4)])
 
 @adegan(5)      # kembali ke telur: jawabannya
@@ -162,7 +162,7 @@ def tujuh():
 
 @adegan(8)      # balikan sama kompor gas
 def delapan():
-    J, L, s = T0("8b"), T0("8c"), TD("8c", "sini"); D = DUR(); F = min(T1("8c") - .5, L + 1.2); dinding(0, "#c9a8e8", "#c98b5e")
+    J, L, s = T0("8b"), T0("8c"), TD("8c", "sini"); D = DUR(); F = min(T1("8c") - .5, L + 1.2); dinding(0, "#23507a", "#c98b5e")
     G = empty((.98, 0, 0)); b = empty((0, 0, 0), G); box((0, .1, .75), (1.75, 1.0, 1.5), "#f4f0e6", b, bevel=.1); box((0, 0, 1.53), (1.85, 1.15, .08), "#5a6670", b, bevel=.02); lo, li, br = eyes(b, (-.32, .32), -.42, 1.02, .22, "#ddd6c6", bw=.32); K_ = Rig(looks=lo, lids=li, brows=br, half=-38, wide=-68, bd=b); ball((0, -.44, .62), (.2, .05, .12), "#5a1620", b, line=.018); [cyl((q*.55, -.45, .32), .13, .1, "#e2384d", b, rot=(90, 0, 0)) for q in (-1, 1)]; ekspresi(K_, [(0, "senang"), (J, "curiga"), (L, "senang")]); tatap(K_, [(0, "atas"), (J, "kiri"), (L, "atas"), (F + .3, "depan")]); getar(b, [(i*.5, (0, 2 if i % 2 else -2, 0)) for i in range(int(D/.5) + 2)])
     for i in range(7): f = empty(((i - 3)*.2, -.3, 1.57), b); cyl((0, 0, .15), .095, .32, "#4aa8ff", f, r2=.005, bevel=0, line=.016, flat=True, shadow=False); cyl((0, -.06, .09), .05, .17, "#d8f4ff", f, r2=.005, bevel=0, line=0, flat=True, shadow=False); K(f, "scale", [(t*.1, (1, 1, 1.25 if (t + i) % 2 else .8)) for t in range(int(D/.1) + 2)])
     [box((q*.6, .05, 1.72), (.1, .7, .3), "#22222a", b, bevel=.02) for q in (-1, 1)]
