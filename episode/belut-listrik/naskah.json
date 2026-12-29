@@ -1,0 +1,71 @@
+{
+ "judul": "Belut Listrik Melamar Jadi Pembangkit: Diterima Nggak?",
+ "format": "wawancara kerja",
+ "lokasi": "kantor HRD bawah air, barisan sel di dalam badan belut, mata raksasa, kincir siang malam, rumah kebanjiran",
+ "target": 62,
+ "gaya_teks": "berita",
+ "warna_teks": {"belo": "#d9f26b", "kepi": "#ffb3a0"},
+ "musik": {"suasana": "jenaka", "seed": 214, "vol": 0.15},
+ "tokoh_baru": {
+  "belo": {"siapa": "Belo, belut listrik pelamar kerja yang kelewat percaya diri", "gaya": "A cheerful, overconfident young Indonesian man in his twenties, slightly raspy energetic voice, like an eager salesman, boastful and comedic", "contoh": "Selamat pagi, Bu! Saya orangnya rajin, kuat, dan siap kerja kapan saja, asal jangan lama-lama.", "nada": [110, 240]},
+  "kepi": {"siapa": "Bu Kepi, kepiting HRD yang datar dan bosan", "gaya": "A bored, deadpan middle-aged Indonesian office woman, slow, flat, slightly nasal voice, unimpressed and dry comedic", "contoh": "Silakan duduk. Dari tadi pagi, sudah dua puluh pelamar yang bilang begitu juga ke saya.", "nada": [165, 300]}
+ },
+ "kalimat": [
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Belut ini, melamar kerja jadi pembangkit listrik!", "tanda": {"kerja": "kerja", "listrik": "listrik"}},
+  {"id": "1b", "adegan": 1, "tokoh": "belo", "teks": "Kapan saya mulai, Bu?"},
+  {"id": "2a", "adegan": 2, "tokoh": "narator", "teks": "Lamarannya gila. Rekor setrumnya, delapan ratus enam puluh volt!", "tanda": {"rekor": "Rekor", "delapan": "delapan", "volt": "volt"}},
+  {"id": "2b", "adegan": 2, "tokoh": "kepi", "teks": "Hampir empat kali lipat, stopkontak rumah.", "tanda": {"empat": "empat", "stop": "stopkontak"}},
+  {"id": "3a", "adegan": 3, "tokoh": "narator", "teks": "Rahasianya, ribuan sel di badannya berbaris, kayak baterai kecil. Nyetrum bareng, tegangannya dijumlah.", "tanda": {"ribuan": "ribuan", "baterai": "baterai", "bareng": "Nyetrum", "jumlah": "dijumlah"}},
+  {"id": "4a", "adegan": 4, "tokoh": "kepi", "teks": "Oke, tes kerja. Nyalakan lampu ini.", "tanda": {"lampu": "lampu"}},
+  {"id": "4b", "adegan": 4, "tokoh": "belo", "teks": "Gampang, Bu. Siap-siap silau, ya!", "tanda": {"siap": "Siap"}},
+  {"id": "5a", "adegan": 5, "tokoh": "narator", "teks": "Nyala, terus mati lagi. Sekali setrum, cuma sekitar dua milidetik. Kedipan matamu jauh lebih lama.", "tanda": {"mati": "mati", "sekali": "Sekali", "dua": "dua", "kedip": "Kedipan", "lama": "lama"}},
+  {"id": "5b", "adegan": 5, "tokoh": "kepi", "teks": "Lampunya belum sempat bangun."},
+  {"id": "6a", "adegan": 6, "tokoh": "narator", "teks": "Voltnya tinggi, energinya sedikit. Padahal pembangkit harus kuat terus, siang malam.", "tanda": {"volt": "Voltnya", "energi": "energinya", "padahal": "Padahal", "terus": "terus"}},
+  {"id": "6b", "adegan": 6, "tokoh": "belo", "teks": "Saya butuh tidur siang, Bu."},
+  {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Belut bisa capek. Listrik di rumahmu, nggak. Banjir datang? Matikan MCB selagi masih kering.", "tanda": {"listrik": "Listrik", "banjir": "Banjir", "mati": "Matikan", "kering": "kering"}},
+  {"id": "7b", "adegan": 7, "tokoh": "narator", "teks": "Sudah terendam? Jangan disentuh. Telepon PLN, satu dua tiga.", "tanda": {"rendam": "terendam", "jangan": "Jangan", "pln": "Telepon"}},
+  {"id": "8a", "adegan": 8, "tokoh": "kepi", "teks": "Maaf, kamu ditolak. Cocoknya jadi bel pintu.", "tanda": {"tolak": "ditolak", "bel": "Cocoknya"}},
+  {"id": "8b", "adegan": 8, "tokoh": "belo", "teks": "Ting tong! Aduh, maaf, tamunya kesetrum!", "tanda": {"aduh": "Aduh"}}
+ ],
+ "adegan": {"1": {"awal": 0.3}, "4": {"akhir": 1.1}, "6": {"akhir": 0.6}, "8": {"akhir": 0.9}},
+ "bunyi": [
+  {"sfx": "whoosh", "di": "adegan1", "vol": 0.35, "dur": 0.7},
+  {"sfx": "pop", "di": "1a.kerja", "vol": 0.4, "dur": 0.3},
+  {"sfx": "riser", "di": "2a.delapan", "geser": -0.2, "vol": 0.35, "dur": 1.6},
+  {"sfx": "impact-bass-2", "di": "2a.volt", "vol": 0.5, "dur": 0.8},
+  {"sfx": "pop", "di": "2b.stop", "vol": 0.4, "dur": 0.3},
+  {"sfx": "whoosh-short", "di": "adegan3", "vol": 0.4, "dur": 0.5},
+  {"sfx": "setrum", "di": "3a.bareng", "vol": 0.3, "dur": 0.9},
+  {"sfx": "chime", "di": "3a.jumlah", "geser": 0.3, "vol": 0.3},
+  {"sfx": "click", "di": "4a.lampu", "vol": 0.4, "dur": 0.3},
+  {"sfx": "riser", "di": "4b.siap", "vol": 0.35, "dur": 1.6},
+  {"sfx": "impact-bass-1", "di": "4b.akhir", "geser": 0.1, "vol": 0.85, "dur": 1.2},
+  {"sfx": "setrum", "di": "4b.akhir", "geser": 0.1, "vol": 0.35, "dur": 0.4},
+  {"sfx": "error", "di": "5a.mati", "vol": 0.25, "dur": 0.6},
+  {"sfx": "ping", "di": "5a.dua", "vol": 0.4},
+  {"sfx": "whoosh", "di": "5a.kedip", "vol": 0.3, "dur": 0.8},
+  {"sfx": "pop", "di": "6a.energi", "vol": 0.4, "dur": 0.3},
+  {"sfx": "typing", "di": "6a.padahal", "vol": 0.25, "dur": 1.8},
+  {"sfx": "click", "di": "7a.mati", "geser": 0.35, "vol": 0.6, "dur": 0.3},
+  {"sfx": "error", "di": "7b.jangan", "vol": 0.3, "dur": 0.6},
+  {"sfx": "ping", "di": "7b.pln", "vol": 0.4},
+  {"sfx": "impact-bass-2", "di": "8a.tolak", "vol": 0.5, "dur": 0.7},
+  {"sfx": "notification", "di": "8b", "vol": 0.35},
+  {"sfx": "setrum", "di": "8b.aduh", "geser": -0.25, "vol": 0.35, "dur": 0.7}
+ ],
+ "tulisan": [
+  {"teks": "JEDERR!", "di": "4b.akhir", "geser": 0.12, "dur": 0.75, "warna": "#ffe11a", "ukuran": 125, "atas": 560}
+ ],
+ "kilat": [{"di": "4b.akhir", "geser": 0.1}],
+ "alarm": [],
+ "caption": "860 volt, tapi tetap ditolak HRD. Ternyata tegangan tinggi saja belum cukup buat jadi pembangkit! Kirim ke teman yang semangatnya juga cuma sekejap, dan ingat: matikan MCB sebelum banjir masuk rumah.",
+ "tagar": "#listrik #belutlistrik #edukasi #sains #faktaunik #animasi3d #siagabanjir",
+ "sumber": [
+  "https://phys.org/news/2019-09-species-electric-eel-highest-voltage.pdf",
+  "https://www.pbs.org/wgbh/nova/article/electric-eel-species",
+  "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/",
+  "https://en.wikipedia.org/wiki/Electric_eel",
+  "https://koran-jakarta.com/2026-01-25/pln-imbau-warga-matikan-mcb-jika-air-masuk-rumah",
+  "https://finance.detik.com/energi/d-5304956/awas-kena-setrum-ini-yang-mesti-dilakukan-jika-rumah-kebanjiran"
+ ]
+}
