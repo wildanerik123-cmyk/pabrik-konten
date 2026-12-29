@@ -166,8 +166,8 @@ def tujuh():
     bohlam((-.9, .8, 3.7), [(0, 1), (F, 0)], .8); o = orang((-.35, .6, 0), 14, baju="#e2584a", celana="#3a4a6a"); ekspresi(o, [(0, "biasa"), (l, "curiga"), (bj, "kaget"), (m, "biasa"), (F + .2, "senang")]); goyang(o, kuat=1.5); tatap(o, [(0, "depan"), (l, "atas"), (bj, "kiri"), (m - .1, "kanan"), (F + .4, "depan")]); pose(o, "L", [(0, "samping"), (F + .4, "jempol")])
     A = [(0, (.9, -.3, 1.3)), (m - .15, (.9, -.3, 1.3)), (F - .15, (1.12, 1.1, 3.1)), (F + .02, (1.12, 1.1, 2.75)), (F + .5, (.95, -.3, 1.4))]; K(o.hR, "location", A); K(o.eR, "location", [(t, ((x + .5)/2 + .12, y*.4 - .1, (z + 1.9)/2 - .1)) for t, (x, y, z) in A])
     ombak(0, [(0, -1.6), (bj, -1.6), (bj + .9, -.85), (D, -.75)], y=-3.2, tebal=.5)
-    X = 20; rumah(X, "#cfe3d8"); s = stopkontak((X, 2.3, 1.95), 1.5); G = [(0, .3), (R - .1, .5), (j - .1, 1.75), (D, 1.95)]; ombak(X, G, y=-4.6, tebal=2.6); e = empty((X - 1.35, -.6, 0)); ball((0, 0, .1), (.42, .3, .27), "#ffd23f", e); ball((-.25, 0, .5), (.24, .22, .23), "#ffd23f", e); cyl((-.52, 0, .47), .08, .16, "#ff7a2a", e, rot=(0, -90, 0), r2=.03); ball((-.33, -.2, .56), (.045, .02, .055), "#17151c", e, **RATA); K(e, "location", [(t, (X - .95, -2.6, z + .12)) for t, z in G]); K(e, "rotation_euler", [(i*.45, (0, 9 if i % 2 else -9, 0)) for i in range(int(D/.45) + 2)], deg=True)
-    percik(X, 2.1, R + .3, p, 5, 1.0, .9); tanda("x", (X + .26, -5, 2.2), j, None, 1.15); muncul(papan("JANGAN DISENTUH", (X + .27, -5, 1.2), 2.05, .44, "#e23b32", "#ffffff", .2), j + .1)
+    X = 20; rumah(X, "#cfe3d8"); s = stopkontak((X, 2.3, 1.95), 1.5); G = [(0, .3), (R - .1, .5), (j - .1, 1.75), (D, 1.95)]; ombak(X, G, y=-4.6, tebal=2.6); e = empty((X - 1.35, -.6, 0)); e.scale = (.72,)*3; ball((0, 0, .1), (.42, .3, .27), "#ffd23f", e); ball((-.25, 0, .5), (.24, .22, .23), "#ffd23f", e); cyl((-.52, 0, .47), .08, .16, "#ff7a2a", e, rot=(0, -90, 0), r2=.03); ball((-.33, -.2, .56), (.045, .02, .055), "#17151c", e, **RATA); K(e, "location", [(t, (X - .78, -2.6, z + .12)) for t, z in G]); K(e, "rotation_euler", [(i*.45, (0, 9 if i % 2 else -9, 0)) for i in range(int(D/.45) + 2)], deg=True)
+    percik(X, 2.1, R + .3, p, 5, 1.0, .9); tanda("x", (X + .78, -5, 2.62), j, None, .75); muncul(papan("JANGAN DISENTUH", (X + .27, -5, 1.2), 2.05, .44, "#e23b32", "#ffffff", .2), j + .1)
     Y = 40; box((Y, 9, 6), (30, .1, 40), "#8a9fc0", bevel=0, **RATA); box((Y, -1, -.3), (30, 18, .6), "#7cc46a", bevel=0); [box((Y + x, 6, h/2), (1.5, .5, h), c, bevel=.02) for x, h, c in ((-2.4, 2.2, "#e8d9c0"), (-.6, 2.8, "#d8b4a0"), (1.2, 2.0, "#c9d8b0"), (2.9, 2.6, "#e0c4d0"))]; [ball((Y + x, 8, z), (r, .2, r*.6), "#e8eef6", **RATA) for x, z, r in ((-1.7, 5.9, .9), (-.8, 6.1, .8), (1.6, 5.5, .9))]
     a = orang((Y - .95, 0, 0), 8, baju="#e2584a", celana="#3a4a6a"); ekspresi(a, [(0, "biasa"), (p + .5, "senang")]); goyang(a, kuat=2); K(a.hL, "location", [(0, (-.6, -.42, 2.5))]); K(a.eL, "location", [(0, (-1.0, -.3, 2.05))]); hp = box((0, -.05, .12), (.16, .1, .42), "#22222a", a.hL, bevel=.04); pose(a, "R", [(0, "samping"), (p, "tunjuk")]); tatap(a, [(0, "depan"), (p + .2, "kanan"), (p + 1.1, "depan")]); muncul(papan("PLN\n123", (Y + .95, 0, 2.5), 1.7, 1.45, "#2f7fe0", "#ffffff", .52), p)
     kam([(0, 14.8, .1, 2.35), (bj, 14.2, .1, 2.3), (F, 13.2, .3, 2.45), (R - .16, 13, .3, 2.45), (R - .12, 13.8, X, 2.35), (j, 12.8, X, 2.2), (p - .12, 12.6, X, 2.2), (p - .08, 14.2, Y - .05, 2.35), (D, 13.4, Y - .05, 2.35)])
@@ -186,11 +186,4 @@ def delapan():
     ekspresi(i1, [(0, "senang"), (H, "panik"), (a + .5, "pusing")]); percik(X + .4, 1.7, H, a + .25, 5, .8, .8)
     kam([(0, 15, 0, 2.5), (t, 14.4, 0, 2.55), (J - .16, 14, 0, 2.5), (J - .12, 14, X + .15, 2.25), (H, 13.2, X + .2, 2.2)] + guncang(H + .02, X + .2, 2.2, 13.2, .1, 6) + [(D, 12, X + .35, 2.15)])
 
-# SEMENTARA: geser waktu contoh gambar
-import studio
-class _G:
-    def __getattr__(q, n): return getattr(S, n)
-    def __setattr__(q, n, v): setattr(S, n, v)
-    def frame_set(q, f): S.frame_set(max(1, f - round(_D_*2.5)))
-_D_ = DUR(); studio.S = _G()
 jalan()
