@@ -1,0 +1,16 @@
+adegan 1: 183/183 gambar dari 2 potongan
+adegan 2: 208/208 gambar dari 2 potongan
+adegan 3: 206/206 gambar dari 2 potongan
+adegan 4: 221/221 gambar dari 2 potongan
+adegan 5: 188/188 gambar dari 2 potongan
+adegan 6: 339/339 gambar dari 3 potongan
+adegan 7: 256/256 gambar dari 3 potongan
+adegan 8: 254/254 gambar dari 2 potongan
+musik ceria 128 bpm
+  runtime warning:  Audio "fx0-desis" is 2.12s but its slot (data-duration) is 2.20s — the slot is shortened to the media length when rendered. Set data-duration to ~2.12s if that isn't intended.
+  runtime warning:  Audio "fx4-whoosh" is 0.51s but its slot (data-duration) is 0.70s — the slot is shortened to the media length when rendered. Set data-duration to ~0.51s if that isn't intended.
+  runtime warning:  Audio "fx10-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+PERIKSA: lolos
+FINAL: [('h264', 1080, 1920, 61.83), ('aac', None, None, 61.84)] volume -14.0 LUFS, 62 MB
+lihat /home/runner/work/pabrik-konten/pabrik-konten/episode/induksi-tanpa-api/final.png
+GABUNG SELESAI
