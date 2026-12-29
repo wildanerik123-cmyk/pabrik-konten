@@ -1,0 +1,19 @@
+adegan 1: 147/147 gambar dari 2 potongan
+adegan 2: 236/236 gambar dari 2 potongan
+adegan 3: 186/186 gambar dari 2 potongan
+adegan 4: 219/219 gambar dari 2 potongan
+adegan 5: 260/260 gambar dari 3 potongan
+adegan 6: 220/220 gambar dari 2 potongan
+adegan 7: 331/331 gambar dari 3 potongan
+adegan 8: 256/256 gambar dari 2 potongan
+musik jenaka 108 bpm
+  runtime warning:  Audio "fx0-whoosh" is 0.51s but its slot (data-duration) is 0.70s — the slot is shortened to the media length when rendered. Set data-duration to ~0.51s if that isn't intended.
+  runtime warning:  Audio "fx13-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+  runtime warning:  Audio "fx14-whoosh" is 0.51s but its slot (data-duration) is 0.80s — the slot is shortened to the media length when rendered. Set data-duration to ~0.51s if that isn't intended.
+  runtime warning:  Audio "fx16-typing" is 1.07s but its slot (data-duration) is 1.80s — the slot is shortened to the media length when rendered. Set data-duration to ~1.07s if that isn't intended.
+  runtime warning:  Audio "fx19-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+  contrast warning: nggak. Contrast is 2.74:1; WCAG AA requires 3:1.
+PERIKSA: lolos
+FINAL: [('h264', 1080, 1920, 61.83), ('aac', None, None, 61.84)] volume -14.1 LUFS, 56 MB
+lihat /home/runner/work/pabrik-konten/pabrik-konten/episode/belut-listrik/final.png
+GABUNG SELESAI
