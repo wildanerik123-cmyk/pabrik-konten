@@ -4,7 +4,7 @@
 7b terbaca 1.0 mirip 0.97 | Mau ganti lampu? Matikan saklar, tunggu dingin, baru diputar. 
 1b terbaca 1.0 mirip 0.98 | Seribu jam saya mengabdi. Nak. 
 3b terbaca 1.0 mirip 0.87 | Aduh, ini kantor apa wajan? 
-6a terbaca 0.88 mirip 0.98 | Terangnya sama, tapi pijar makan 60W LED jemaah sekitar 9. 
+6a terbaca 0.93 mirip 0.97 | Terangnya sama, tapi pijar makan 60W. LED cukup sekitar 9. 
 8a terbaca 0.98 mirip 0.91 | Papijar dapat kerja baru. 
 2a terbaca 0.95 mirip 0.96 | Cek rapornya, dari 10 koin listrik yang dia makan, sekitar 9 jadi panas, cuma 1 jadi cahaya. 
 4a terbaca 1.0 mirip 0.94 | Lalu, datanglah si anak baru. 
@@ -13,13 +13,13 @@
 2b terbaca 1.0 mirip 0.97 | Yang penting, suasananya hangat. 
 4b terbaca 1.0 mirip 0.98 | Halo, saya LED. Nggak perlu membara. 
 7a terbaca 1.0 mirip 0.95 | Jadi, beli lampu jangan cuma lihat watt, lihat lumennya, itu ukuran terangnya. 
-ucapan 50.8 dtk + jeda 9.1 dtk; tempo x1.00; sisa +1.1 dtk
+ucapan 51.0 dtk + jeda 9.1 dtk; tempo x1.00; sisa +0.9 dtk
 TOTAL 60.9 dtk
-adegan 1: mulai 0.0, panjang 7.13 | 1a 0.335-3.867 {'pensiun': 0.84, 'panas': 2.74}; 1b 4.167-6.581
-adegan 2: mulai 7.1, panjang 10.03 | 2a 0.235-6.72 {'sepuluh': 1.095, 'sembilan': 3.426, 'panas': 4.18, 'satu': 5.16}; 2b 7.02-9.492
-adegan 3: mulai 17.2, panjang 8.00 | 3a 0.235-4.954 {'bara': 1.08, 'kawat': 1.68, 'sampai': 2.66, 'dua': 3.632}; 3b 5.254-7.44
-adegan 4: mulai 25.2, panjang 5.90 | 4a 0.235-1.836; 4b 2.836-5.337 {'nggak': 1.26}
-adegan 5: mulai 31.1, panjang 6.13 | 5a 0.235-5.113 {'lompat': 1.84, 'keping': 2.56, 'cahaya': 4.16}
-adegan 6: mulai 37.2, panjang 8.00 | 6a 0.235-4.464 {'terang': 0.0, 'enam': 1.987, 'led': 2.72, 'sembilan': 3.498}; 6b 4.764-7.431
-adegan 7: mulai 45.2, panjang 9.50 | 7a 0.235-5.239 {'watt': 2.06, 'lumen': 2.94}; 7b 5.539-8.938 {'mati': 0.78, 'dingin': 1.68, 'putar': 2.28}
-adegan 8: mulai 54.7, panjang 6.20 | 8a 0.235-2.137 {'kerja': 0.92}; 8b 2.437-5.103 {'butuh': 1.24}
+adegan 1: mulai 0.0, panjang 7.10 | 1a 0.329-3.861 {'pensiun': 0.84, 'panas': 2.74}; 1b 4.161-6.576
+adegan 2: mulai 7.1, panjang 10.03 | 2a 0.229-6.714 {'sepuluh': 1.095, 'sembilan': 3.426, 'panas': 4.18, 'satu': 5.16}; 2b 7.014-9.486
+adegan 3: mulai 17.1, panjang 7.97 | 3a 0.229-4.949 {'bara': 1.08, 'kawat': 1.68, 'sampai': 2.66, 'dua': 3.632}; 3b 5.249-7.434
+adegan 4: mulai 25.1, panjang 5.87 | 4a 0.229-1.831; 4b 2.831-5.332 {'nggak': 1.26}
+adegan 5: mulai 31.0, panjang 6.10 | 5a 0.229-5.107 {'lompat': 1.84, 'keping': 2.56, 'cahaya': 4.16}
+adegan 6: mulai 37.1, panjang 8.17 | 6a 0.229-4.655 {'terang': 0.0, 'enam': 1.626, 'led': 2.42, 'sembilan': 3.678}; 6b 4.955-7.622
+adegan 7: mulai 45.2, panjang 9.47 | 7a 0.229-5.233 {'watt': 2.06, 'lumen': 2.94}; 7b 5.533-8.932 {'mati': 0.78, 'dingin': 1.68, 'putar': 2.28}
+adegan 8: mulai 54.7, panjang 6.20 | 8a 0.229-2.131 {'kerja': 0.92}; 8b 2.431-5.098 {'butuh': 1.24}
