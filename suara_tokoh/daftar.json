@@ -98,5 +98,15 @@
   "siapa": "Bu Kepi, kepiting HRD yang datar dan bosan",
   "gaya": "A bored, deadpan middle-aged Indonesian office woman, slow, flat, slightly nasal voice, unimpressed and dry comedic",
   "contoh": "Silakan duduk. Dari tadi pagi, sudah dua puluh pelamar yang bilang begitu juga ke saya."
+ },
+ "pijar": {
+  "siapa": "Pak Pijar, bohlam pijar pensiunan yang melankolis dan hangat",
+  "gaya": "A warm, sentimental elderly Indonesian man in his late sixties, slightly shaky deep voice, melodramatic and lovable, comedic",
+  "contoh": "Terima kasih, anak-anak. Bapak tidak menangis, ini cuma embun yang menempel di kaca Bapak."
+ },
+ "ledi": {
+  "siapa": "Ledi, lampu LED karyawan baru yang gesit dan santai",
+  "gaya": "A cool, confident young Indonesian woman in her early twenties, bright clear voice, quick and playful, slightly cheeky",
+  "contoh": "Halo semuanya! Saya anak baru di sini, kerjanya cepat, makannya sedikit, dan nggak gampang panas."
  }
 }

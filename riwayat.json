@@ -151,5 +151,22 @@
   "musik": "jenaka",
   "pembuka": "Belut ini, melamar kerja jadi pembangkit listrik!",
   "berkas": "hasil/2026-12-29/1_belut-listrik.mp4"
+ },
+ {
+  "tanggal": "2026-12-30",
+  "slug": "lampu-led-pensiun",
+  "judul": "Pak Pijar Pensiun: Lampu Kok Kerjanya Jadi Pemanas?",
+  "format": "acara perpisahan",
+  "tokoh": [
+   "elektron",
+   "ledi",
+   "narator",
+   "pijar"
+  ],
+  "lokasi": "aula kantor berbalon, dalam kawat pijar, keping LED, meja prasmanan, kandang ayam",
+  "gaya_teks": "kotak",
+  "musik": "santai",
+  "pembuka": "Lampu ini disuruh pensiun, gara-gara kerjanya malah jadi pemanas!",
+  "berkas": "hasil/2026-12-30/1_lampu-led-pensiun.mp4"
  }
 ]
