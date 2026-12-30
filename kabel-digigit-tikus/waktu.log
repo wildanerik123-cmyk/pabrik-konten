@@ -1,0 +1,27 @@
+1a terbaca 1.0 mirip 0.98 | Jam 2 malam, ada bau gosong. Rumah ini hampir terbakar. 
+3b terbaca 1.0 mirip 0.78 | Gigi saya numbuh terus, Pak. Harus diasah. 
+5b terbaca 1.0 mirip 0.99 | Aku cuma membalut lukanya, detektif. 
+8a terbaca 1.0 mirip 0.98 | Kabel rusak atau bau gosong? Matikan MCB, panggil teknisi bersertifikat, ganti kabelnya. 
+1b terbaca 0.98 mirip 0.77 | Detektif, pelafon saya berasap 
+4a terbaca 0.95 mirip 0.98 | Kalau kulitnya robek, dua tembaga bisa bersentuhan. Core Slating 
+6a terbaca 0.99 mirip 0.99 | Nah, di balik plaster kabelnya cuma dipuntir. Sambungan longgar makin panas sampai gosong. 
+8b terbaca 1.0 mirip 0.84 | Jadi, saya bebaskan, Pak. 
+2a terbaca 0.99 mirip 0.93 | Aku detektif tes pen, korbannya kabel di atas pelafon, kulitnya robek. 
+4b terbaca 1.0 mirip 0.84 | Asyik! Ada jalan pintas! 
+6b terbaca 1.0 mirip 0.99 | Aku kan lengket, bukan obat. 
+9a terbaca 1.0 mirip 0.98 | Besoknya, jam 2 malam. Ada bau? Keju? 
+3a terbaca 1.0 mirip 0.93 | Tersangka pertama, si tikus. Bekas giginya cocok. 
+5a terbaca 1.0 mirip 0.95 | Tapi tunggu, gigitan itu sudah sebulan. Siapa yang menutupinya? 
+7a terbaca 0.98 mirip 0.99 | Kasus terpecahkan, plaster cuma menutupi, bukan memperbaiki. 
+9b terbaca 1.0 mirip 0.79 | Bukan saya, Pak. 
+ucapan 49.1 dtk + jeda 9.2 dtk; tempo x1.00; sisa +1.6 dtk
+TOTAL 59.9 dtk
+adegan 1: mulai 0.0, panjang 7.60 | 1a 0.345-4.348 {'gosong': 1.8, 'bakar': 3.24}; 1b 4.648-7.018
+adegan 2: mulai 7.6, panjang 5.17 | 2a 0.245-4.571 {'korban': 1.26, 'robek': 3.92}
+adegan 3: mulai 12.8, panjang 6.33 | 3a 0.245-3.217 {'tikus': 0.96, 'cocok': 2.42}; 3b 3.517-5.746 {'asah': 1.68}
+adegan 4: mulai 19.1, panjang 7.30 | 4a 0.245-4.242 {'dua': 1.04, 'sentuh': 2.04, 'korslet': 2.897}; 4b 4.842-6.681
+adegan 5: mulai 26.4, panjang 7.50 | 5a 0.245-3.756 {'bulan': 1.54, 'siapa': 2.24}; 5b 4.056-6.912
+adegan 6: mulai 33.9, panjang 8.00 | 6a 0.245-5.156 {'balik': 0.42, 'puntir': 1.68, 'longgar': 3.04, 'panas': 3.72, 'gosong': 4.26}; 6b 5.456-7.423
+adegan 7: mulai 41.9, panjang 4.00 | 7a 0.245-3.41 {'pecah': 0.32, 'tutup': 1.66, 'baik': 2.32}
+adegan 8: mulai 45.9, panjang 8.23 | 8a 0.245-5.825 {'mcb': 2.24, 'teknisi': 3.24, 'ganti': 4.34}; 8b 6.125-7.639
+adegan 9: mulai 54.1, panjang 5.77 | 9a 0.245-3.09 {'keju': 2.2}; 9b 3.69-4.621
