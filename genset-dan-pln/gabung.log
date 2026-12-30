@@ -1,0 +1,15 @@
+adegan 1: 199/199 gambar dari 2 potongan
+adegan 2: 228/228 gambar dari 2 potongan
+adegan 3: 212/212 gambar dari 2 potongan
+adegan 4: 228/228 gambar dari 2 potongan
+adegan 5: 245/245 gambar dari 3 potongan
+adegan 6: 202/202 gambar dari 2 potongan
+adegan 7: 237/237 gambar dari 2 potongan
+adegan 8: 244/244 gambar dari 3 potongan
+musik tegang 100 bpm
+  runtime warning:  Audio "fx3-whoosh" is 0.51s but its slot (data-duration) is 0.60s — the slot is shortened to the media length when rendered. Set data-duration to ~0.51s if that isn't intended.
+  runtime warning:  Audio "fx4-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+PERIKSA: lolos
+FINAL: [('h264', 1080, 1920, 59.83), ('aac', None, None, 59.84)] volume -14.0 LUFS, 58 MB
+lihat /home/runner/work/pabrik-konten/pabrik-konten/episode/genset-dan-pln/final.png
+GABUNG SELESAI
