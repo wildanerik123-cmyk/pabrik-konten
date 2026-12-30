@@ -1,0 +1,68 @@
+{
+ "judul": "Pak Pijar Pensiun: Lampu Kok Kerjanya Jadi Pemanas?",
+ "format": "acara perpisahan",
+ "lokasi": "aula kantor berbalon, dalam kawat pijar, keping LED, meja prasmanan, kandang ayam",
+ "target": 61,
+ "gaya_teks": "kotak",
+ "warna_teks": {"pijar": "#ffd25a", "ledi": "#8af3ff", "elektron": "#b6ff8a"},
+ "musik": {"suasana": "santai", "seed": 377, "vol": 0.16},
+ "tokoh_baru": {
+  "pijar": {"siapa": "Pak Pijar, bohlam pijar pensiunan yang melankolis dan hangat", "gaya": "A warm, sentimental elderly Indonesian man in his late sixties, slightly shaky deep voice, melodramatic and lovable, comedic", "contoh": "Terima kasih, anak-anak. Bapak tidak menangis, ini cuma embun yang menempel di kaca Bapak.", "nada": [90, 200]},
+  "ledi": {"siapa": "Ledi, lampu LED karyawan baru yang gesit dan santai", "gaya": "A cool, confident young Indonesian woman in her early twenties, bright clear voice, quick and playful, slightly cheeky", "contoh": "Halo semuanya! Saya anak baru di sini, kerjanya cepat, makannya sedikit, dan nggak gampang panas.", "nada": [180, 320]}
+ },
+ "kalimat": [
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Lampu ini disuruh pensiun, gara-gara kerjanya malah jadi pemanas!", "tanda": {"pensiun": "pensiun", "panas": "pemanas"}},
+  {"id": "1b", "adegan": 1, "tokoh": "pijar", "teks": "Seribu jam saya mengabdi, Nak!"},
+  {"id": "2a", "adegan": 2, "tokoh": "narator", "teks": "Cek rapornya. Dari sepuluh koin listrik yang dia makan, sekitar sembilan jadi panas. Cuma satu jadi cahaya.", "tanda": {"sepuluh": "sepuluh", "sembilan": "sembilan", "panas": "panas", "satu": "satu"}},
+  {"id": "2b", "adegan": 2, "tokoh": "pijar", "teks": "Yang penting, suasananya hangat."},
+  {"id": "3a", "adegan": 3, "tokoh": "narator", "teks": "Dia bersinar dengan cara membara. Kawat di perutnya, panasnya lebih dari dua ribu derajat!", "tanda": {"bara": "membara", "kawat": "Kawat", "sampai": "panasnya", "dua": "dua"}},
+  {"id": "3b", "adegan": 3, "tokoh": "elektron", "teks": "Aduh, ini kantor apa wajan?"},
+  {"id": "4a", "adegan": 4, "tokoh": "narator", "teks": "Lalu, datanglah si anak baru."},
+  {"id": "4b", "adegan": 4, "tokoh": "ledi", "teks": "Halo, saya LED! Nggak perlu membara.", "jeda": 1.0, "tanda": {"nggak": "Nggak"}},
+  {"id": "5a", "adegan": 5, "tokoh": "narator", "teks": "Di dalam LED, elektron cukup melompat turun. Sisa tenaganya, langsung jadi cahaya.", "tanda": {"lompat": "melompat", "keping": "Sisa", "cahaya": "cahaya"}},
+  {"id": "6a", "adegan": 6, "tokoh": "narator", "teks": "Terangnya sama. Tapi Pijar makan enam puluh watt. LED, cuma sekitar sembilan.", "tanda": {"terang": "Terangnya", "enam": "enam", "led": "LED", "sembilan": "sembilan"}},
+  {"id": "6b", "adegan": 6, "tokoh": "pijar", "teks": "Sembilan? Itu cuma camilan saya!"},
+  {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Jadi, beli lampu jangan cuma lihat watt. Lihat lumennya, itu ukuran terangnya.", "tanda": {"watt": "watt", "lumen": "lumennya"}},
+  {"id": "7b", "adegan": 7, "tokoh": "narator", "teks": "Mau ganti lampu? Matikan saklar, tunggu dingin, baru diputar.", "tanda": {"mati": "Matikan", "dingin": "tunggu", "putar": "baru"}},
+  {"id": "8a", "adegan": 8, "tokoh": "narator", "teks": "Pak Pijar? Dapat kerja baru.", "tanda": {"kerja": "kerja"}},
+  {"id": "8b", "adegan": 8, "tokoh": "pijar", "teks": "Akhirnya, ada yang butuh kehangatan saya!", "tanda": {"butuh": "butuh"}}
+ ],
+ "adegan": {"1": {"awal": 0.3}, "8": {"akhir": 1.0}},
+ "bunyi": [
+  {"sfx": "whoosh", "di": "adegan1", "vol": 0.35, "dur": 0.7},
+  {"sfx": "pop", "di": "1a.pensiun", "vol": 0.4, "dur": 0.3},
+  {"sfx": "desis", "di": "1a.panas", "vol": 0.3, "dur": 0.9},
+  {"sfx": "click-soft", "di": "2a.sepuluh", "vol": 0.4, "dur": 0.4},
+  {"sfx": "typing", "di": "2a.sembilan", "vol": 0.3, "dur": 1.0},
+  {"sfx": "ping", "di": "2a.satu", "geser": 0.3, "vol": 0.4},
+  {"sfx": "whoosh-short", "di": "adegan3", "vol": 0.4, "dur": 0.5},
+  {"sfx": "riser", "di": "3a.sampai", "geser": -0.3, "vol": 0.35, "dur": 1.8},
+  {"sfx": "desis", "di": "3b", "vol": 0.25, "dur": 1.2},
+  {"sfx": "impact-bass-1", "di": "4a.akhir", "geser": 0.12, "vol": 0.85, "dur": 1.2},
+  {"sfx": "sparkle", "di": "4b", "vol": 0.35, "dur": 0.9},
+  {"sfx": "whoosh-short", "di": "5a.lompat", "vol": 0.4, "dur": 0.5},
+  {"sfx": "chime", "di": "5a.cahaya", "vol": 0.4},
+  {"sfx": "sparkle", "di": "6a.terang", "vol": 0.3, "dur": 0.8},
+  {"sfx": "typing", "di": "6a.enam", "vol": 0.35, "dur": 1.1},
+  {"sfx": "pop", "di": "6a.sembilan", "vol": 0.4, "dur": 0.3},
+  {"sfx": "ping", "di": "7a.lumen", "vol": 0.4},
+  {"sfx": "click", "di": "7b.mati", "geser": 0.2, "vol": 0.6, "dur": 0.3},
+  {"sfx": "whoosh", "di": "adegan8", "vol": 0.3, "dur": 0.7},
+  {"sfx": "sparkle", "di": "8b.butuh", "vol": 0.35, "dur": 0.9}
+ ],
+ "tulisan": [
+  {"teks": "BRAK!", "di": "4a.akhir", "geser": 0.14, "dur": 0.75, "warna": "#ff5a3a", "ukuran": 165, "atas": 570}
+ ],
+ "kilat": [{"di": "4a.akhir", "geser": 0.12}],
+ "alarm": [],
+ "caption": "Sekitar 90 persen listrik yang dimakan lampu pijar jadi panas, bukan cahaya. Pantas disuruh pensiun! Di rumahmu masih ada Pak Pijar, atau sudah LED semua? Tulis di komentar.",
+ "tagar": "#listrik #lampuled #hematlistrik #edukasi #sains #faktaunik #animasi3d",
+ "sumber": [
+  "https://www.energy.gov/energysaver/save-electricity-and-fuel/lighting-choices-save-you-money/led-lighting",
+  "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting",
+  "https://mesin.ft.unesa.ac.id/post/lampu-led-lampu-hemat-energi",
+  "https://courses.ems.psu.edu/egee102/node/2364",
+  "https://hypertextbook.com/facts/1999/AlexanderEng.shtml",
+  "https://binus.ac.id/malang/interior/2022/11/30/perbedaan-lumen-lux-dan-watt-pada-sebuah-lampu/"
+ ]
+}
