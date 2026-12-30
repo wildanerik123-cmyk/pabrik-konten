@@ -118,5 +118,15 @@
   "siapa": "Neng Rumah, rumah mungil pemeran utama sinetron yang gampang panik",
   "gaya": "A young Indonesian woman in her early twenties, sweet clear voice, melodramatic soap opera heroine, easily panicked, comedic",
   "contoh": "Kenapa semua ini harus terjadi sama aku? Padahal aku cuma mau lampunya nyala, itu saja."
+ },
+ "tikus": {
+  "siapa": "Tikus, tersangka bergigi panjang yang gugup dan pandai ngeles",
+  "gaya": "A nervous, sneaky little cartoon rat man, high-pitched nasal squeaky male voice, fast talking, whiny and comedic",
+  "contoh": "Sumpah, Pak, saya cuma lewat sebentar, kebetulan saja ada kabel di depan mulut saya."
+ },
+ "plester": {
+  "siapa": "Nona Plester, isolasi hitam misterius yang manis tapi menutupi rahasia",
+  "gaya": "A mysterious Indonesian woman in her thirties, smooth low velvety voice, calm, elegant, theatrical film noir lady, comedic",
+  "contoh": "Aku nggak pernah bohong, Detektif, aku cuma pandai menutupi sesuatu yang sudah rusak."
  }
 }

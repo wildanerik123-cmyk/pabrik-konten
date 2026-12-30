@@ -186,5 +186,23 @@
   "musik": "tegang",
   "pembuka": "Satu rumah, dua pacar. Yang kesetrum, malah orang lain!",
   "berkas": "hasil/2026-12-30/1_genset-dan-pln.mp4"
+ },
+ {
+  "tanggal": "2026-12-30",
+  "slug": "kabel-digigit-tikus",
+  "judul": "Detektif Tespen: Siapa Hampir Membakar Rumah Ini?",
+  "format": "detektif noir",
+  "tokoh": [
+   "elektron",
+   "narator",
+   "plester",
+   "tikus",
+   "voltan"
+  ],
+  "lokasi": "gang hujan jam dua malam, plafon penuh garis kapur, tembok foto tersangka, dalam kabel robek, kantor detektif bertirai, kaca pembesar raksasa, papan bukti, sel penjara",
+  "gaya_teks": "komik",
+  "musik": "jenaka",
+  "pembuka": "Jam dua malam. Ada bau gosong. Rumah ini hampir terbakar!",
+  "berkas": "hasil/2026-12-30/1_kabel-digigit-tikus.mp4"
  }
 ]

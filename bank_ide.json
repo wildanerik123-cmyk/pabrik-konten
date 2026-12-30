@@ -69,7 +69,8 @@
   "slug": "kabel-digigit-tikus",
   "format": "detektif noir",
   "ide": "Detektif Tespen menyelidiki rumah yang hampir terbakar. Tersangka: tikus, kabel tua, sambungan plester.",
-  "cek_fakta": "isolasi rusak, korsleting, sambungan harus benar"
+  "cek_fakta": "isolasi rusak, korsleting, sambungan harus benar",
+  "dipakai": "2026-12-30"
  },
  {
   "slug": "token-bunyi-tit",
