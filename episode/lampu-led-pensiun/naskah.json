@@ -20,7 +20,7 @@
   {"id": "4a", "adegan": 4, "tokoh": "narator", "teks": "Lalu, datanglah si anak baru."},
   {"id": "4b", "adegan": 4, "tokoh": "ledi", "teks": "Halo, saya LED! Nggak perlu membara.", "jeda": 1.0, "tanda": {"nggak": "Nggak"}},
   {"id": "5a", "adegan": 5, "tokoh": "narator", "teks": "Di dalam LED, elektron cukup melompat turun. Sisa tenaganya, langsung jadi cahaya.", "tanda": {"lompat": "melompat", "keping": "Sisa", "cahaya": "cahaya"}},
-  {"id": "6a", "adegan": 6, "tokoh": "narator", "teks": "Terangnya sama. Tapi Pijar makan enam puluh watt. LED, cuma sekitar sembilan.", "tanda": {"terang": "Terangnya", "enam": "enam", "led": "LED", "sembilan": "sembilan"}},
+  {"id": "6a", "adegan": 6, "tokoh": "narator", "teks": "Terangnya sama. Tapi Pijar makan enam puluh watt. LED? Cukup sekitar sembilan.", "tanda": {"terang": "Terangnya", "enam": "enam", "led": "LED", "sembilan": "sembilan"}},
   {"id": "6b", "adegan": 6, "tokoh": "pijar", "teks": "Sembilan? Itu cuma camilan saya!"},
   {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Jadi, beli lampu jangan cuma lihat watt. Lihat lumennya, itu ukuran terangnya.", "tanda": {"watt": "watt", "lumen": "lumennya"}},
   {"id": "7b", "adegan": 7, "tokoh": "narator", "teks": "Mau ganti lampu? Matikan saklar, tunggu dingin, baru diputar.", "tanda": {"mati": "Matikan", "dingin": "tunggu", "putar": "baru"}},

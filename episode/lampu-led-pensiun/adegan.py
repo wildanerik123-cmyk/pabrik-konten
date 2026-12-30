@@ -55,7 +55,7 @@ def satu():
     pose(r, "L", [(0, "pegang")]); pose(r, "R", [(0, "angkat"), (.7, "samping"), (h, "kepala"), (J - .1, "dada")]); asap_banyak(r, h - .1)
     for i, (x, c, b) in enumerate(((-1.65, "#ff9f6a", "kotak"), (1.65, "#8ab6ff", "tabung"))):
         q = tamu((x, -.7, .55), c, -10 if x > 0 else 10, .56, b); ekspresi(q, [(0, "senang"), (h, "kaget"), (J, "biasa")]); goyang(q, kuat=5, tempo=.3); tatap(q, [(0, "kanan" if x < 0 else "kiri"), (h + .6, "depan")]); pose(q, "LR", [(j*.24, "dada" if j % 2 else "depan") for j in range(max(2, int(h/.24)))] + [(h, "muka")], .12)
-    kam([(0, 9.9, 0, 2.35), (p - .15, 9.5, 0, 2.35), (p + .2, 14.6, 0, 2.35), (J - .1, 14, 0, 2.35), (J + .2, 12.2, 0, 2.4), (D, 11.8, 0, 2.4)])
+    kam([(0, 9.9, 0, 2.8), (p - .15, 9.6, 0, 2.8), (p + .2, 14.6, 0, 2.35), (J - .1, 14, 0, 2.35), (J + .2, 12.2, 0, 2.4), (D, 11.8, 0, 2.4)])
 
 def koin(warna, parent=None):
     e = empty((0, 0, 0), parent); cyl((0, 0, 0), .4, .16, warna, e, line=.022); m = empty((0, 0, 0), e, (-90, 0, 0)); lempeng([(.08, .26), (-.16, -.02), (0, -.02), (-.08, -.26), (.16, .05), (.01, .05)], -.1, -.08, "#ffffff", m, line=.01); return e
@@ -92,11 +92,11 @@ def tiga():
     r = eltokoh((0, -1.2, .55), 0, .92); ekspresi(r, [(0, "senang"), (b, "curiga"), (sp, "kaget"), (d, "panik"), (J, "marah"), (T1("3b") - .2, "pusing")]); bicara(r, [ENV("3b")], big=1.3); goyang(r, kuat=5, tempo=.22); pose(r, "LR", [(0, "pinggang"), (b, "samping"), (sp, "kepala"), (J - .1, "samping")]); tatap(r, [(0, "depan"), (b, "atas"), (d, "depan")]); lompat(r, [i*.5 + d for i in range(max(1, int((J - d - .2)/.5)))], .22)
     w = papan("LEBIH DARI 2.000 °C", (0, -1.0, 3.32), 3.1, .6, "#22222a", EMAS, .27); muncul(w, d - .1)
     e = empty((0, -.1, 1.75), r.bd); muncul(e, d); steam(e, 0, 3, 1.8, D + 1)
-    kam([(0, 9.5, 0, 1.8), (b, 11, 0, 1.95), (k, 13.8, 0, 2.1), (d, 14, 0, 2.1), (J - .1, 13.6, 0, 2.1), (J + .15, 11.6, 0, 1.95), (D, 11, 0, 1.9)])
+    kam([(0, 9.5, 0, 1.8), (b, 11, 0, 1.95), (k, 13.8, 0, 2.1), (d, 14, 0, 2.1), (J - .1, 13.6, 0, 2.1), (J + .15, 12, 0, 2.35), (D, 11.6, 0, 2.35)])
 
 @adegan(4)      # pintu didobrak
 def empat():
-    H = T1("4a") + .12; J = T0("4b"); n = TD("4b", "nggak"); D = DUR(); sp = aula(); X = .95
+    H = T1("4a") + .12; J = T0("4b"); n = TD("4b", "nggak"); D = DUR(); sp = aula(zs=3.9); X = .95
     K(sp, "rotation_euler", [(0, (0, 0, 0)), (H, (0, 0, 0)), (H + .2, (0, -17, 0)), (H + .4, (0, -8, 0)), (H + .6, (0, -11, 0))], deg=True)
     box((X, 2.5, 1.65), (1.95, .12, 3.3), "#a8623a", bevel=.03); box((X, 2.42, 1.6), (1.6, .06, 3.1), "#dffaff", bevel=0, **RATA)
     dp = empty((X + .8, 2.3, 0)); box((-.8, 0, 1.6), (1.6, .1, 3.1), "#c98b4e", dp, bevel=.03); [box((-.8, -.06, z), (1.1, .04, 1.0), "#b5763c", dp, bevel=.03, line=.014) for z in (.9, 2.3)]; ball((-1.4, -.12, 1.55), (.1,)*3, EMAS, dp); K(dp, "rotation_euler", [(0, (0, 0, 0)), (H - .06, (0, 0, 0)), (H + .06, (0, 0, 118)), (H + .2, (0, 0, 100)), (H + .35, (0, 0, 108))], deg=True)
@@ -108,7 +108,7 @@ def empat():
     g = empty((0, 0, 0)); q = halo((X, .9, 2.4), 1.08, DINGIN_, g); saklar(g, [(0, 0), (H + .55, 1)])
     random.seed(4)
     for i in range(26): o = box((0, 0, 0), (.12, .03, .12), (MERAH, EMAS, BIRU, "#ff8fc0", "#ffffff")[i % 5], bevel=0, line=.01, flat=True, shadow=False); a = random.uniform(-2.2, 2.2); K(o, "location", [(0, (X, 2.2, -9)), (H, (X, 1.8, 1.8)), (H + .3, (a, -1.2, 3.2 + random.random())), (H + 2.6, (a*1.1, -1.2, .03))]); K(o, "rotation_euler", [(H, (0, 0, 0)), (H + 2.6, (5, 9 + i, 3))])
-    kam([(0, 14.6, 0, 2.5), (H - .05, 14, .1, 2.5)] + guncang(H, 0, 2.5, 14.8, .18, 9) + [(J - .1, 14.6, 0, 2.5), (J + .3, 13.4, .2, 2.4), (D, 12.8, .2, 2.4)])
+    kam([(0, 14.6, 0, 2.5), (H - .05, 14, .1, 2.5)] + guncang(H, 0, 2.5, 14.8, .18, 9) + [(J - .1, 14.6, 0, 2.5), (J + .3, 13.7, .1, 2.75), (D, 13.3, .1, 2.75)])
 
 @adegan(5)      # di dalam keping LED: melompat turun, tenaga jadi cahaya
 def lima():
@@ -117,7 +117,7 @@ def lima():
     box((-2.35, .4, A/2 - 2), (3.9, 2.4, A + 4), "#3f6fd8", bevel=.08); box((2.0, .4, B/2 - 2), (4.8, 2.4, B + 4), "#ff7fb0", bevel=.08); box((-2.35, -.85, A - .1), (3.9, .1, .16), "#8fb4ff", bevel=.02, line=0); box((2.0, -.85, B - .1), (4.8, .1, .16), "#ffc0d8", bevel=.02, line=0)
     w = papan("KEPING LED", (.35, -1.0, -.12), 2.2, .55, "#ffffff", "#22222a", .28); muncul(w, k - .1)
     s = .8; r = eltokoh((-1.25, -.2, A + .95*s), 6, s); L = m + .75; ekspresi(r, [(0, "senang"), (m, "kaget"), (L, "senang")]); pose(r, "LR", [(0, "pinggang"), (m - .1, "angkat"), (L + .3, "samping"), (c, "angkat")]); goyang(r, kuat=5, tempo=.25); tatap(r, [(0, "depan"), (m - .4, "kanan"), (m, "bawah"), (L, "depan"), (c, "atas"), (c + .8, "depan")])
-    zA, zB = A + .95*s, B + .95*s; K(r.root, "location", [(0, (-1.25, -.2, zA)), (max(.05, m - .1), (-1.25, -.2, zA)), (m + .02, (-1.2, -.2, zA - .1)), (m + .3, (-.1, -.3, zA + .75)), (L, (1.2, -.3, zB)), (L + .07, (1.2, -.3, zB - .1)), (L + .16, (1.2, -.3, zB)), (c, (1.2, -.3, zB)), (c + .2, (1.2, -.3, zB + .4)), (c + .4, (1.2, -.3, zB)), (c + .6, (1.2, -.3, zB + .3)), (c + .8, (1.2, -.3, zB))])
+    zA, zB = A + .95*s, B + .95*s; K(r.root, "location", [(0, (-1.25, -.2, zA)), (max(.05, m - .1), (-1.25, -.2, zA)), (m + .02, (-1.2, -.2, zA - .1)), (m + .3, (-.1, -.3, zA + .3)), (L, (1.2, -.3, zB)), (L + .07, (1.2, -.3, zB - .1)), (L + .16, (1.2, -.3, zB)), (c, (1.2, -.3, zB)), (c + .2, (1.2, -.3, zB + .4)), (c + .4, (1.2, -.3, zB)), (c + .6, (1.2, -.3, zB + .3)), (c + .8, (1.2, -.3, zB))])
     g = halo((1.2, 1.2, B + 1.4), 1.35, ("#ffe98a", "#fffbe0"), kuat=.1); h = empty((1.2, 0, 0)); g.parent = h; g.location.x = 0; saklar(h, [(0, 0), (c - .1, 1)])
     for i in range(12):      # sinar di sekitar tokoh
         a = i*math.pi/6; e = empty((1.2 + 1.6*math.cos(a), 1.0, B + 1.4 + 1.6*math.sin(a)), rot=(0, -math.degrees(a), 0)); box((0, 0, 0), (.34, .05, .09), "#ffe14a", e, bevel=0, line=.012, flat=True, shadow=False); muncul(e, c + (i % 3)*.08)
@@ -127,7 +127,7 @@ def lima():
         if not q: continue
         K(e, "location", ([(0, (-3.2, y, -9))] if t > 0 else []) + q, interp="LINEAR"); u = t + 1.45
         if u > .05: f = ball((0, 0, 0), (.15,)*3, "#fff27a", line=.02, flat=True, shadow=False); K(f, "location", [(0, (.05, -1.0, B + .4)), (u, (.05, -1.0, B + .4))] + [(u + j*.18, (-.05 + .12*(1 if j % 2 else -1), -1.0, B + .4 + j*.55)) for j in range(1, 8)]); K(f, "scale", [(0, (.001,)*3), (u, (1.4,)*3), (u + 1.2, (.001,)*3)], interp="CONSTANT")
-    kam([(0, 11.5, -.8, 2.9), (m - .15, 11.8, -.75, 2.85), (L, 14.2, 0, 2.25), (c, 14, .1, 2.2), (D, 13, .25, 2.2)])
+    kam([(0, 11.8, -.8, 3.15), (m - .15, 12.2, -.75, 3.15), (m + .3, 13.6, -.3, 2.95), (L, 14.2, 0, 2.3), (c, 14, .1, 2.2), (D, 13, .25, 2.2)])
 
 @adegan(6)      # prasmanan watt: 60 lawan 9 potong
 def enam():
