@@ -168,5 +168,23 @@
   "musik": "santai",
   "pembuka": "Lampu ini disuruh pensiun, gara-gara kerjanya malah jadi pemanas!",
   "berkas": "hasil/2026-12-30/1_lampu-led-pensiun.mp4"
+ },
+ {
+  "tanggal": "2026-12-30",
+  "slug": "genset-dan-pln",
+  "judul": "Satu Rumah, Dua Pacar: Genset vs PLN",
+  "format": "sinetron rebutan",
+  "tokoh": [
+   "elektron",
+   "genset",
+   "narator",
+   "rumah",
+   "voltan"
+  ],
+  "lokasi": "kampung malam mati lampu, trafo di tiang jalan, keranjang petugas, ruang tamu merah muda, panggung saklar raksasa, halaman berbintang",
+  "gaya_teks": "klasik",
+  "musik": "tegang",
+  "pembuka": "Satu rumah, dua pacar. Yang kesetrum, malah orang lain!",
+  "berkas": "hasil/2026-12-30/1_genset-dan-pln.mp4"
  }
 ]
