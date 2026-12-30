@@ -1,0 +1,27 @@
+1a terbaca 1.0 mirip 0.98 | Satu rumah, dua pacar. Yang kesetrum, malah orang lain. 
+3a terbaca 1.0 mirip 0.99 | Terang lagi, tapi sambungan ke PLN belum diputus. 
+5a terbaca 1.0 mirip 0.96 | Padahal di sana, ada petugas lagi memperbaiki kabel. 
+6b terbaca 1.0 mirip 0.96 | Neng, abang mogok. 
+8b terbaca 1.0 mirip 0.95 | Pantesan, abang tidur di luar. 
+1b terbaca 0.95 mirip 0.93 | Aku gak bermaksud begitu. 
+3b terbaca 1.0 mirip 0.96 | Aduh, aku lupa bilang. 
+5b terbaca 1.0 mirip 0.79 | Santai, listriknya kan padam. 
+7a terbaca 1.0 mirip 0.96 | Makanya, pakai saklar pemindah. Pilih PLN atau Genset. Nggak bisa dua-duanya. 
+2a terbaca 1.0 mirip 0.96 | Waktu listrik padam, datanglah Bang Genset. Gagah, tapi bau bensin. 
+4a terbaca 1.0 mirip 0.99 | Listrik genset pun balik ke kabel jalan. Lewat trafo, tegangannya bisa jadi ribuan volt. 
+5c terbaca 1.0 mirip 0.84 | Siapa yang nyalain genset? 
+7b terbaca 1.0 mirip 0.92 | Oh, jadi harus setia ya? 
+2b terbaca 1.0 mirip 0.98 | Tenang, Neng. Abang yang nyalain. 
+4b terbaca 0.95 mirip 0.88 | Loh, kok saya jadi galak? 
+6a terbaca 1.0 mirip 0.98 | Begitu PLN nyala lagi, dua listrik bertabrakan. Gensetnya bisa rusak. 
+8a terbaca 1.0 mirip 0.99 | Pasangnya sama teknisi bersertifikat. Gensetnya di luar, jauh dari jendela, asapnya beracun. 
+ucapan 49.6 dtk + jeda 10.4 dtk; tempo x1.00; sisa +0.0 dtk
+TOTAL 59.83 dtk
+adegan 1: mulai 0.0, panjang 6.63 | 1a 0.3-3.725 {'dua': 0.639, 'setrum': 1.778}; 1b 4.025-6.183
+adegan 2: mulai 6.6, panjang 7.60 | 2a 0.2-4.502 {'padam': 0.599, 'datang': 0.999, 'gagah': 2.397, 'bensin': 3.736}; 2b 4.802-6.795 {'nyala': 1.498}
+adegan 3: mulai 14.2, panjang 7.07 | 3a 0.2-4.525 {'sambung': 1.918, 'putus': 3.476}; 3b 4.825-6.479
+adegan 4: mulai 21.3, panjang 7.60 | 4a 0.2-4.624 {'balik': 0.759, 'trafo': 2.377, 'ribuan': 3.616}; 4b 4.924-7.162
+adegan 5: mulai 28.9, panjang 8.17 | 5a 0.2-2.9 {'petugas': 0.959}; 5b 3.2-5.074; 5c 6.474-7.709
+adegan 6: mulai 37.1, panjang 6.73 | 6a 0.2-4.625 {'nyala': 0.779, 'tabrak': 2.298}; 6b 5.225-6.291
+adegan 7: mulai 43.8, panjang 7.90 | 7a 0.2-5.243 {'saklar': 0.779, 'pln': 2.298, 'genset': 3.077, 'nggak': 3.696}; 7b 5.543-7.449
+adegan 8: mulai 51.7, panjang 8.13 | 8a 0.2-5.032 {'teknisi': 0.46, 'genset': 1.678, 'jauh': 2.697, 'racun': 4.215}; 8b 5.332-7.117
