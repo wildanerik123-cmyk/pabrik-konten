@@ -1,0 +1,69 @@
+{
+ "judul": "Satu Rumah, Dua Pacar: Genset vs PLN",
+ "format": "sinetron rebutan",
+ "lokasi": "kampung malam mati lampu, trafo di tiang jalan, keranjang petugas, ruang tamu merah muda, panggung saklar raksasa, halaman berbintang",
+ "target": 60,
+ "gaya_teks": "klasik",
+ "warna_teks": {"genset": "#ffb27a", "rumah": "#ffb3d6", "elektron": "#fff07a", "voltan": "#9fe8ff"},
+ "musik": {"suasana": "tegang", "seed": 912, "vol": 0.15},
+ "tokoh_baru": {
+  "genset": {"siapa": "Bang Genset, mesin genset yang gagah, berisik, dan tukang gombal", "gaya": "A loud, macho Indonesian man in his late thirties, deep gravelly voice, boastful and flirtatious, comedic soap opera playboy", "contoh": "Tenang saja, Neng, selama Abang masih punya bensin, hidup kamu pasti terang benderang.", "nada": [90, 190]},
+  "rumah": {"siapa": "Neng Rumah, rumah mungil pemeran utama sinetron yang gampang panik", "gaya": "A young Indonesian woman in her early twenties, sweet clear voice, melodramatic soap opera heroine, easily panicked, comedic", "contoh": "Kenapa semua ini harus terjadi sama aku? Padahal aku cuma mau lampunya nyala, itu saja.", "nada": [190, 330]}
+ },
+ "kalimat": [
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Satu rumah, dua pacar. Yang kesetrum, malah orang lain!", "tanda": {"dua": "dua", "setrum": "kesetrum"}},
+  {"id": "1b", "adegan": 1, "tokoh": "rumah", "teks": "Aku nggak bermaksud begitu!"},
+  {"id": "2a", "adegan": 2, "tokoh": "narator", "teks": "Waktu listrik padam, datanglah Bang Genset. Gagah, tapi bau bensin.", "tanda": {"padam": "padam", "datang": "datanglah", "gagah": "Gagah", "bensin": "bensin"}},
+  {"id": "2b", "adegan": 2, "tokoh": "genset", "teks": "Tenang, Neng. Abang yang nyalain!", "tanda": {"nyala": "nyalain"}},
+  {"id": "3a", "adegan": 3, "tokoh": "narator", "teks": "Terang lagi! Tapi, sambungan ke PLN belum diputus!", "tanda": {"sambung": "sambungan", "putus": "diputus"}},
+  {"id": "3b", "adegan": 3, "tokoh": "rumah", "teks": "Aduh, aku lupa bilang!"},
+  {"id": "4a", "adegan": 4, "tokoh": "narator", "teks": "Listrik genset pun balik ke kabel jalan. Lewat trafo, tegangannya bisa jadi ribuan volt!", "tanda": {"balik": "balik", "trafo": "trafo", "ribuan": "ribuan"}},
+  {"id": "4b", "adegan": 4, "tokoh": "elektron", "teks": "Lho, kok saya jadi galak?"},
+  {"id": "5a", "adegan": 5, "tokoh": "narator", "teks": "Padahal di sana, ada petugas lagi memperbaiki kabel.", "tanda": {"petugas": "petugas"}},
+  {"id": "5b", "adegan": 5, "tokoh": "voltan", "teks": "Santai, listriknya kan padam."},
+  {"id": "5c", "adegan": 5, "tokoh": "voltan", "teks": "Siapa yang nyalain genset?", "jeda": 1.4},
+  {"id": "6a", "adegan": 6, "tokoh": "narator", "teks": "Begitu PLN nyala lagi, dua listrik bertabrakan. Gensetnya bisa rusak!", "tanda": {"nyala": "nyala", "tabrak": "bertabrakan"}},
+  {"id": "6b", "adegan": 6, "tokoh": "genset", "teks": "Neng, Abang mogok.", "jeda": 0.6},
+  {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Makanya, pakai saklar pemindah. Pilih PLN, atau genset. Nggak bisa dua-duanya!", "tanda": {"saklar": "saklar", "pln": "PLN", "genset": "genset", "nggak": "Nggak"}},
+  {"id": "7b", "adegan": 7, "tokoh": "rumah", "teks": "Oh, jadi harus setia, ya?"},
+  {"id": "8a", "adegan": 8, "tokoh": "narator", "teks": "Pasangnya sama teknisi bersertifikat. Gensetnya di luar, jauh dari jendela, asapnya beracun.", "tanda": {"teknisi": "teknisi", "genset": "Gensetnya", "jauh": "jauh", "racun": "beracun"}},
+  {"id": "8b", "adegan": 8, "tokoh": "genset", "teks": "Pantesan, Abang tidur di luar."}
+ ],
+ "adegan": {"1": {"awal": 0.3}, "2": {"akhir": 0.8}, "3": {"akhir": 0.6}, "8": {"akhir": 1.0}},
+ "bunyi": [
+  {"sfx": "impact-bass-2", "di": "adegan1", "geser": 0.05, "vol": 0.6, "dur": 0.9},
+  {"sfx": "setrum", "di": "1a.setrum", "vol": 0.35, "dur": 0.7},
+  {"sfx": "glitch-2", "di": "2a.padam", "vol": 0.35, "dur": 0.5},
+  {"sfx": "whoosh", "di": "2a.datang", "geser": 0.1, "vol": 0.4, "dur": 0.6},
+  {"sfx": "ping", "di": "2b.akhir", "geser": 0.05, "vol": 0.35},
+  {"sfx": "impact-bass-1", "di": "3a.putus", "geser": -0.3, "vol": 0.7, "dur": 0.4},
+  {"sfx": "impact-bass-1", "di": "3a.putus", "geser": 0.02, "vol": 0.75, "dur": 0.4},
+  {"sfx": "impact-bass-1", "di": "3a.putus", "geser": 0.34, "vol": 0.8, "dur": 0.8},
+  {"sfx": "whoosh-cinematic", "di": "4a.balik", "vol": 0.35, "dur": 0.9},
+  {"sfx": "riser", "di": "4a.trafo", "vol": 0.35, "dur": 1.6},
+  {"sfx": "setrum", "di": "4a.ribuan", "vol": 0.35, "dur": 0.8},
+  {"sfx": "impact-bass-2", "di": "5b.akhir", "geser": 0.3, "vol": 0.8, "dur": 1.0},
+  {"sfx": "setrum", "di": "5b.akhir", "geser": 0.3, "vol": 0.45, "dur": 0.8},
+  {"sfx": "impact-bass-1", "di": "6a.tabrak", "geser": 0.3, "vol": 0.8, "dur": 1.0},
+  {"sfx": "desis", "di": "6a.akhir", "vol": 0.3, "dur": 1.4},
+  {"sfx": "click", "di": "7a.pln", "vol": 0.5, "dur": 0.3},
+  {"sfx": "click", "di": "7a.genset", "vol": 0.5, "dur": 0.3},
+  {"sfx": "chime", "di": "8a.teknisi", "vol": 0.3},
+  {"sfx": "impact-bass-2", "di": "8b.akhir", "geser": 0.05, "vol": 0.6, "dur": 1.0}
+ ],
+ "tulisan": [
+  {"teks": "JEDERR!", "di": "5b.akhir", "geser": 0.3, "dur": 0.8, "warna": "#ffe11a", "ukuran": 125, "atas": 1180},
+  {"teks": "BRAK!", "di": "6a.tabrak", "geser": 0.3, "dur": 0.7, "warna": "#ffe11a", "ukuran": 165, "atas": 1130}
+ ],
+ "kilat": [{"di": "1a.setrum"}, {"di": "5b.akhir", "geser": 0.3}, {"di": "6a.tabrak", "geser": 0.3}],
+ "alarm": [{"dari": "4a.ribuan", "sampai": "4a.akhir"}],
+ "caption": "Genset dan PLN nggak boleh masuk ke rumah barengan! Pakai saklar pemindah yang dipasang teknisi bersertifikat, dan taruh gensetnya di luar, jauh dari jendela. Kamu tim PLN atau tim genset? Tulis di komentar, lalu kirim ke tetangga yang punya genset!",
+ "tagar": "#listrik #genset #matilampu #keselamatanlistrik #edukasi #animasi3d #tipsrumah",
+ "sumber": [
+  "https://www.eversource.com/residential/safety/electric-safety/generator-safety/generator-back-feed",
+  "https://www.cdc.gov/niosh/face/In-house/full8845.html",
+  "https://emilms.fema.gov/IS0815/groups/31.html",
+  "https://kiakrikil.com/cara-pasang-handle-genset-3-phase/",
+  "https://www.klikdokter.com/info-sehat/berita-kesehatan/satu-keluarga-tewas-keracunan-genset-saat-banjir-ini-penyebabnya"
+ ]
+}
