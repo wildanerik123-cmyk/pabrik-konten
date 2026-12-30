@@ -97,7 +97,7 @@ def tiga():
     r = tikus((0, 0, .95), 0, 1.0); ekspresi(r, [(0, "kaget"), (t + .5, "curiga"), (c, "panik"), (J, "sedih"), (a, "marah")]); bicara(r, [ENV("3b")], big=1.4); goyang(r, kuat=3, tempo=.24); tatap(r, [(0, "depan"), (t + .4, "kiri"), (c, "kanan"), (J - .1, "depan")])
     P = empty((0, -.95, .06), r.bd); box((0, 0, 0), (1.25, .07, .46), G0, P, bevel=.03); text("TIKUS", (0, -.05, 0), .29, PUTIH, P); K(P, "location", [(0, (0, -.95, .06)), (J - .1, (0, -.95, .06)), (J + .15, (0, -.95, -1.6))]); pose(r, "LR", [(0, ((.1, -.5, -.5), (-.12, -.9, -.6))), (J - .1, "samping"), (a - .15, "muka")])
     k = empty((1.28, -.9, 3.47), None, (0, 6, 0)); box((0, 0, 0), (1.15, .05, .95), PUTIH, k, bevel=.02); box((0, -.04, .05), (.95, .05, .26), G4, k, bevel=.02, line=.014); [ball((q*.1, -.07, .15), (.075, .03, .1), G0, k, line=0) for q in (-1, 1)]; text("BUKTI 2", (0, -.04, -.32), .17, G0, k); muncul(k, c - .35, J - .1)
-    tanda("ok", (1.5, -1.2, 3.12), c, J - .1, .6)
+    tanda("ok", (1.7, -1.2, 3.62), c, J - .1, .6)
     e = empty((0, -.12, .12), r.hR); box((0, 0, .28), (.1, .05, .7), KUNING, e, bevel=.02, line=.014); muncul(e, J + .1); K(e, "rotation_euler", [(0, (0, -20, 0))] + [(a + i*.09, (0, -30 if i % 2 else 5, 0)) for i in range(int((D - a)/.09))], deg=True)
     kam([(0, 11.5, 0, 2.15), (t, 13.4, 0, 2.4), (J - .1, 13.2, .05, 2.4), (J + .2, 10, 0, 2.15), (D, 9.4, 0, 2.15)])
 
@@ -163,7 +163,7 @@ def tujuh():
     [tube([a, c], .022, MERAH, line=0) for a, c in (((-1.3, 1.25, 4.1), (0, 1.25, 4.17)), ((0, 1.25, 4.17), (1.3, 1.25, 4.1)))]
     c = empty((.78, 1.2, 2.2), None, (0, -8, 0)); box((0, 0, 0), (2.5, .05, .8), MERAH, c, bevel=.03); box((0, -.04, 0), (2.34, .02, .64), PUTIH, c, bevel=.02, line=0); text("KASUS BERES", (0, -.07, 0), .3, MERAH, c); K(c, "scale", [(0, (.001,)*3), (k - .02, (.001,)*3), (k, (2.2,)*3), (k + .12, (.95,)*3), (k + .2, (1,)*3), (t - .2, (1,)*3), (t - .08, (.001,)*3)])
     w = papan("CUMA MENUTUPI", (.86, .9, 2.45), 2.2, .5, G0, PUTIH, .25); muncul(w, t); w = papan("BUKAN\nMEMPERBAIKI", (.86, .8, 1.65), 2.2, .84, MERAH, PUTIH, .26); muncul(w, b)
-    r = tespen((-1.3, -.6, .7), 8, .72, [(0, 1)]); ekspresi(r, [(0, "marah"), (k, "senang"), (t, "sinis"), (b, "marah")]); bicara(r, [ENV("7a")]); goyang(r, kuat=3, tempo=.35); tatap(r, [(0, "kanan"), (k, "depan"), (t, (-10, 28)), (b + .5, "depan")]); pose(r, "R", [(0, "samping"), (k - .15, "angkat"), (k + .4, "pinggang"), (t, "jempol")]); pose(r, "L", [(0, "pinggang")]); lompat(r, [k], .25)
+    r = tespen((-1.22, -.6, .7), 8, .72, [(0, 1)]); ekspresi(r, [(0, "marah"), (k, "senang"), (t, "sinis"), (b, "marah")]); bicara(r, [ENV("7a")]); goyang(r, kuat=3, tempo=.35); tatap(r, [(0, "kanan"), (k, "depan"), (t, (-10, 28)), (b + .5, "depan")]); pose(r, "R", [(0, "samping"), (k - .15, "angkat"), (k + .4, "pinggang"), (t, "jempol")]); pose(r, "L", [(0, "pinggang")]); lompat(r, [k], .25)
     kam([(0, 13.8, 0, 2.35), (k - .02, 14.4, 0, 2.35)] + guncang(k, 0, 2.35, 14.4, .1) + [(t, 14.2, 0, 2.3), (D, 13.6, .05, 2.25)])
 
 @adegan(8)      # matikan MCB, teknisi, kabel baru; tikus di sel
