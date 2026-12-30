@@ -1,0 +1,17 @@
+adegan 1: 228/228 gambar dari 2 potongan
+adegan 2: 155/155 gambar dari 2 potongan
+adegan 3: 190/190 gambar dari 2 potongan
+adegan 4: 219/219 gambar dari 2 potongan
+adegan 5: 225/225 gambar dari 2 potongan
+adegan 6: 240/240 gambar dari 2 potongan
+adegan 7: 120/120 gambar dari 1 potongan
+adegan 8: 247/247 gambar dari 3 potongan
+adegan 9: 173/173 gambar dari 2 potongan
+musik jenaka 115 bpm
+  runtime warning:  Audio "fx3-pop" is 0.61s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.61s if that isn't intended.
+  runtime warning:  Audio "fx6-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+  layout warning: JEDERR! <p> "JEDERR!" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+PERIKSA: lolos
+FINAL: [('h264', 1080, 1920, 59.9), ('aac', None, None, 59.9)] volume -14.0 LUFS, 48 MB
+lihat /home/runner/work/pabrik-konten/pabrik-konten/episode/kabel-digigit-tikus/final.png
+GABUNG SELESAI
