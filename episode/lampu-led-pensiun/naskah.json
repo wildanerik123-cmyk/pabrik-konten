@@ -27,7 +27,7 @@
   {"id": "8a", "adegan": 8, "tokoh": "narator", "teks": "Pak Pijar? Dapat kerja baru.", "tanda": {"kerja": "kerja"}},
   {"id": "8b", "adegan": 8, "tokoh": "pijar", "teks": "Akhirnya, ada yang butuh kehangatan saya!", "tanda": {"butuh": "butuh"}}
  ],
- "adegan": {"1": {"awal": 0.3}, "8": {"akhir": 1.0}},
+ "adegan": {"1": {"awal": 0.3}, "5": {"akhir": 0.9}, "8": {"akhir": 1.0}},
  "bunyi": [
   {"sfx": "whoosh", "di": "adegan1", "vol": 0.35, "dur": 0.7},
   {"sfx": "pop", "di": "1a.pensiun", "vol": 0.4, "dur": 0.3},

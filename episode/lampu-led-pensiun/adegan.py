@@ -55,7 +55,7 @@ def satu():
     pose(r, "L", [(0, "pegang")]); pose(r, "R", [(0, "angkat"), (.7, "samping"), (h, "kepala"), (J - .1, "dada")]); asap_banyak(r, h - .1)
     for i, (x, c, b) in enumerate(((-1.65, "#ff9f6a", "kotak"), (1.65, "#8ab6ff", "tabung"))):
         q = tamu((x, -.7, .55), c, -10 if x > 0 else 10, .56, b); ekspresi(q, [(0, "senang"), (h, "kaget"), (J, "biasa")]); goyang(q, kuat=5, tempo=.3); tatap(q, [(0, "kanan" if x < 0 else "kiri"), (h + .6, "depan")]); pose(q, "LR", [(j*.24, "dada" if j % 2 else "depan") for j in range(max(2, int(h/.24)))] + [(h, "muka")], .12)
-    kam([(0, 8.6, 0, 2.3), (p - .15, 8.3, 0, 2.3), (p + .2, 14.6, 0, 2.35), (J - .1, 14, 0, 2.35), (J + .2, 12.2, 0, 2.4), (D, 11.8, 0, 2.4)])
+    kam([(0, 9.9, 0, 2.35), (p - .15, 9.5, 0, 2.35), (p + .2, 14.6, 0, 2.35), (J - .1, 14, 0, 2.35), (J + .2, 12.2, 0, 2.4), (D, 11.8, 0, 2.4)])
 
 def koin(warna, parent=None):
     e = empty((0, 0, 0), parent); cyl((0, 0, 0), .4, .16, warna, e, line=.022); m = empty((0, 0, 0), e, (-90, 0, 0)); lempeng([(.08, .26), (-.16, -.02), (0, -.02), (-.08, -.26), (.16, .05), (.01, .05)], -.1, -.08, "#ffffff", m, line=.01); return e
@@ -144,7 +144,7 @@ def enam():
     for i in range(9): o = box((1.08 + (i % 3 - 1)*u, -.6 + (i//3 - 1)*u, 1.28), (.155,)*3, (BIRU, "#7fe0c0", "#8ab6ff")[i % 3], bevel=.02, line=.012); muncul(o, n - .1 + i*.05)
     t = papan("SAMA TERANG", (0, -1.3, .5), 2.4, .6, EMAS, ukuran=.29); muncul(t, a - .1, b - .3)
     muncul(papan("60 WATT", (-1.08, -1.3, .5), 1.6, .56, "#ff5a2a", "#ffffff", .28), b); muncul(papan("±9 WATT", (1.08, -1.3, .5), 1.6, .56, "#189ab8", "#ffffff", .28), n)
-    kam([(0, 14.6, 0, 2.45), (a, 14.9, 0, 2.4), (J - .1, 14.5, 0, 2.4), (J + .2, 13.6, -.1, 2.45), (D, 13.2, -.1, 2.45)])
+    kam([(0, 14.6, 0, 2.45), (a, 14.9, 0, 2.4), (J - .1, 14.5, 0, 2.4), (J + .2, 14.3, 0, 2.4), (D, 14, 0, 2.4)])
 
 @adegan(7)      # belanja lampu, lalu cara mengganti
 def tujuh():
