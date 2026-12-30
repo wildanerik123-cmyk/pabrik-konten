@@ -36,12 +36,12 @@ def lembar(ims, out, kol):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(t / "%03d.png"), "-vf", f"scale=236:-1,tile={kol}x{-(-len(ims)//kol)}:padding=4", "-frames:v", "1", str(out)], stdin=subprocess.DEVNULL, check=True); shutil.rmtree(t)
 
 def status():
-    r = baca(RIW, []); h = datetime.date.today().isoformat(); k = baca(KUNCI); ide = [i for i in baca(IDE, []) if not i.get("dipakai")]
-    print("HARI INI", h, datetime.datetime.now().strftime("%H:%M"), "| selesai hari ini:", sum(x["tanggal"] == h and not x.get("sebelum_jadwal") for x in r), "dari target 3")
+    r = baca(RIW, []); h = datetime.date.today().isoformat(); k = baca(KUNCI); semua = baca(IDE, []); ide = [i for i in semua if not i.get("dipakai")]; bid = {i["slug"]: i.get("bidang", "listrik") for i in semua}
+    print("HARI INI", h, datetime.datetime.now().strftime("%H:%M"), "| selesai hari ini:", sum(x["tanggal"] == h and not x.get("sebelum_jadwal") for x in r), "dari target 2")
     print("KUNCI:", f"dipakai '{k['slug']}' sejak {k['sejak']} ({(time.time() - k['t'])/3600:.1f} jam lalu)" if k else "bebas")
     print("BELUM SELESAI:", ", ".join(p.name for p in sorted((B / "episode").iterdir()) if p.is_dir() and not p.name.startswith("_") and p.name not in {x["slug"] for x in r}) or "-")
-    print("10 EPISODE TERAKHIR:"); [print("  -", x["tanggal"], x["slug"], "|", x["judul"], "| format:", x["format"], "| tokoh:", ", ".join(x["tokoh"]), "| lokasi:", x["lokasi"], "| teks:", x["gaya_teks"], "| musik:", x["musik"]) for x in r[-10:]]
-    print(f"IDE TERSISA: {len(ide)}"); [print("  -", i["slug"], "|", i["format"], "|", i["ide"][:110]) for i in ide[:12]]; print("TOKOH BERSUARA:", ", ".join(f"{a} ({b['siapa']})" for a, b in baca(B / "suara_tokoh/daftar.json").items())); print(f"DISK KOSONG: {shutil.disk_usage(B).free/1e9:.0f} GB")
+    print("10 EPISODE TERAKHIR:"); [print("  -", x["tanggal"], x["slug"], "|", x["judul"], "| bidang:", bid.get(x["slug"], "listrik"), "| format:", x["format"], "| tokoh:", ", ".join(x["tokoh"]), "| lokasi:", x["lokasi"], "| teks:", x["gaya_teks"], "| musik:", x["musik"]) for x in r[-10:]]
+    print(f"IDE TERSISA: {len(ide)}"); [print("  -", i["slug"], "|", b, "|", i["format"], "|", i["ide"][:110]) for b in dict.fromkeys(bid.values()) for i in [i for i in ide if bid[i["slug"]] == b][:5]]; print("TOKOH BERSUARA:", ", ".join(f"{a} ({b['siapa']})" for a, b in baca(B / "suara_tokoh/daftar.json").items())); print(f"DISK KOSONG: {shutil.disk_usage(B).free/1e9:.0f} GB")
 def mulai(s):
     if not re.fullmatch(r"[a-z0-9-]{3,50}", s): sys.exit("slug: huruf kecil, angka, tanda hubung")
     k = baca(KUNCI)

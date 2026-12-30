@@ -4,190 +4,390 @@
   "format": "parodi dokumenter alam",
   "ide": "Burung santai di kabel 20.000 volt. Dua kaki di satu kabel = tegangan sama; ngulet kena kabel sebelah = jembatan listrik.",
   "cek_fakta": "",
-  "dipakai": "2026-12-29"
+  "dipakai": "2026-12-29",
+  "bidang": "listrik"
  },
  {
   "slug": "terminal-bertumpuk",
   "format": "sidang pengadilan",
   "ide": "Terminal T bertumpuk disidang: hakim MCB, jaksa Kulkas, terdakwa Pak Terminal yang memikul 7 colokan sampai meleleh.",
   "cek_fakta": "batas arus terminal (umumnya 10-16 A, cek labelnya), panas sambungan, setop tumpuk terminal",
-  "dipakai": "2026-12-29"
+  "dipakai": "2026-12-29",
+  "bidang": "listrik"
  },
  {
   "slug": "vampir-listrik",
   "format": "horor parodi",
   "ide": "Tengah malam, vampir keluar dari TV, set-top box, dan rice cooker 'warm' lalu menyedot meteran sedikit demi sedikit.",
   "cek_fakta": "daya siaga tiap alat berbeda; charger kosong modern sangat kecil, set-top box dan mode warm jauh lebih besar",
-  "dipakai": "2026-12-28"
+  "dipakai": "2026-12-28",
+  "bidang": "listrik"
  },
  {
   "slug": "stopkontak-wajah-kaget",
   "format": "wawancara podcast",
   "ide": "Podcast 'Colok Dong': Stopkontak curhat soal dua lubang, fungsi pentanahan di samping, dan colokan tanpa arde.",
-  "cek_fakta": "stopkontak tipe F Indonesia, fungsi arde"
+  "cek_fakta": "stopkontak tipe F Indonesia, fungsi arde",
+  "bidang": "listrik"
  },
  {
   "slug": "volt-ampere-watt",
   "format": "lawak tiga sekawan",
   "ide": "Volt, Ampere, Watt naik motor: Volt mendorong, Ampere ramai-ramai lewat, Watt hasil kerjanya. Berebut siapa paling penting.",
-  "cek_fakta": "P = V x I untuk beban resistif, contoh 220 V x 2 A"
+  "cek_fakta": "P = V x I untuk beban resistif, contoh 220 V x 2 A",
+  "bidang": "listrik"
  },
  {
   "slug": "setrika-vs-kipas",
   "format": "pertandingan tinju",
   "ide": "Komentator heboh: Setrika 350 W lawan Kipas 45 W di ring token listrik. Siapa menghabiskan token duluan?",
   "cek_fakta": "kWh = daya x jam; durasi pakai menentukan",
-  "dipakai": "2026-12-27"
+  "dipakai": "2026-12-27",
+  "bidang": "listrik"
  },
  {
   "slug": "ac-dan-kulkas-gaji",
   "format": "rapat kantor",
   "ide": "Rapat evaluasi peralatan rumah: siapa paling boros bulan ini? Semua saling tuduh, meteran bawa data.",
-  "cek_fakta": "hitung kWh nyata dengan asumsi yang disebut"
+  "cek_fakta": "hitung kWh nyata dengan asumsi yang disebut",
+  "bidang": "listrik"
  },
  {
   "slug": "listrik-statis-pintu",
   "format": "film laga gerak lambat",
   "ide": "Kesetrum gagang pintu: adegan laga gerak lambat elektron loncat dari jari.",
   "cek_fakta": "listrik statis, tegangan ribuan volt tapi muatan sangat kecil, udara kering",
-  "dipakai": "2026-12-29"
+  "dipakai": "2026-12-29",
+  "bidang": "listrik"
  },
  {
   "slug": "petir-cari-jalan",
   "format": "game petualangan",
   "ide": "Petir main game platformer cari jalan ke tanah: pohon tinggi, tiang, penangkal petir. Pemain salah pilih = game over.",
   "cek_fakta": "penangkal petir menyalurkan ke tanah; jangan berteduh di bawah pohon; masuk bangunan/mobil",
-  "dipakai": "2026-12-27"
+  "dipakai": "2026-12-27",
+  "bidang": "listrik"
  },
  {
   "slug": "tangan-basah",
   "format": "kuis berhadiah",
   "ide": "Kuis 'Berani Colok?': peserta bertangan basah melawan peserta kering. Hadiahnya: tetap hidup.",
-  "cek_fakta": "kulit basah menurunkan tahanan tubuh; Hukum Ohm"
+  "cek_fakta": "kulit basah menurunkan tahanan tubuh; Hukum Ohm",
+  "bidang": "listrik"
  },
  {
   "slug": "kabel-digigit-tikus",
   "format": "detektif noir",
   "ide": "Detektif Tespen menyelidiki rumah yang hampir terbakar. Tersangka: tikus, kabel tua, sambungan plester.",
   "cek_fakta": "isolasi rusak, korsleting, sambungan harus benar",
-  "dipakai": "2026-12-30"
+  "dipakai": "2026-12-30",
+  "bidang": "listrik"
  },
  {
   "slug": "token-bunyi-tit",
   "format": "drama percintaan",
   "ide": "Meteran prabayar 'tit tit tit' minta perhatian; pemilik rumah pura-pura tidak dengar sampai gelap.",
-  "cek_fakta": "arti alarm sisa kWh rendah, isi token sebelum habis"
+  "cek_fakta": "arti alarm sisa kWh rendah, isi token sebelum habis",
+  "bidang": "listrik"
  },
  {
   "slug": "genset-dan-pln",
   "format": "sinetron rebutan",
   "ide": "Genset dan PLN berebut satu rumah. Kenapa tidak boleh dua-duanya masuk bersamaan? Saklar pemindah jadi penengah.",
   "cek_fakta": "backfeed membahayakan petugas; pakai changeover switch",
-  "dipakai": "2026-12-30"
+  "dipakai": "2026-12-30",
+  "bidang": "listrik"
  },
  {
   "slug": "hp-meledak-mitos",
   "format": "mitos vs fakta kilat",
   "ide": "Pemburu mitos: HP dicas semalaman, main sambil ngecas, charger murahan. Mana yang benar-benar bahaya?",
-  "cek_fakta": "manajemen baterai modern, bahaya utama: panas, charger tak standar, baterai rusak"
+  "cek_fakta": "manajemen baterai modern, bahaya utama: panas, charger tak standar, baterai rusak",
+  "bidang": "listrik"
  },
  {
   "slug": "lampu-led-pensiun",
   "format": "acara perpisahan",
   "ide": "Bohlam pijar pensiun, LED masuk kerja. Pijar curhat: 'Aku ini lebih banyak jadi pemanas.'",
   "cek_fakta": "mayoritas energi pijar jadi panas; LED jauh lebih efisien",
-  "dipakai": "2026-12-30"
+  "dipakai": "2026-12-30",
+  "bidang": "listrik"
  },
  {
   "slug": "warna-kabel",
   "format": "sekolah satpam",
   "ide": "Bang Jeglek mengajar kelas kabel: fase, netral, arde. Murid salah seragam, kacau.",
-  "cek_fakta": "PUIL 2011: arde hijau-kuning, netral biru, fase hitam/coklat/abu; instalasi lama bisa berbeda; wajib teknisi"
+  "cek_fakta": "PUIL 2011: arde hijau-kuning, netral biru, fase hitam/coklat/abu; instalasi lama bisa berbeda; wajib teknisi",
+  "bidang": "listrik"
  },
  {
   "slug": "arde-pahlawan-sunyi",
   "format": "film superhero",
   "ide": "Kapten Arde: superhero yang tidak pernah dipuji karena kalau dia bekerja, tidak terjadi apa-apa.",
-  "cek_fakta": "arus bocor dialirkan ke tanah, bekerja bersama MCB/ELCB"
+  "cek_fakta": "arus bocor dialirkan ke tanah, bekerja bersama MCB/ELCB",
+  "bidang": "listrik"
  },
  {
   "slug": "air-dan-elektron",
   "format": "seluncuran waterpark",
   "ide": "Elektron liburan di waterpark: tegangan = tinggi seluncuran, arus = jumlah pengunjung, hambatan = seluncuran sempit.",
-  "cek_fakta": "analogi air dan batasnya"
+  "cek_fakta": "analogi air dan batasnya",
+  "bidang": "listrik"
  },
  {
   "slug": "banjir-listrik",
   "format": "siaran berita darurat",
   "ide": "Reporter Elsi melaporkan banjir masuk rumah: urutan aman mematikan listrik sebelum air naik.",
-  "cek_fakta": "matikan MCB sebelum air mencapai stopkontak, jangan sentuh kalau sudah terendam, hubungi 123"
+  "cek_fakta": "matikan MCB sebelum air mencapai stopkontak, jangan sentuh kalau sudah terendam, hubungi 123",
+  "bidang": "listrik"
  },
  {
   "slug": "colokan-kendor",
   "format": "film monster",
   "ide": "Percikan kecil di colokan longgar tumbuh jadi monster panas.",
-  "cek_fakta": "kontak longgar = panas dan busur api; ganti stopkontak"
+  "cek_fakta": "kontak longgar = panas dan busur api; ganti stopkontak",
+  "bidang": "listrik"
  },
  {
   "slug": "rice-cooker-warm",
   "format": "drama rumah tangga",
   "ide": "Rice cooker tidak pernah diizinkan tidur: 24 jam mode 'warm', curhat ke kulkas.",
-  "cek_fakta": "daya mode warm tipikal puluhan watt; hitung kWh"
+  "cek_fakta": "daya mode warm tipikal puluhan watt; hitung kWh",
+  "bidang": "listrik"
  },
  {
   "slug": "belut-listrik",
   "format": "dokumenter bawah air",
   "ide": "Belut listrik melamar jadi pembangkit PLN. Ditolak HRD: kuat tapi cuma sekejap.",
   "cek_fakta": "belut bisa ratusan volt sampai 860 V, pulsa milidetik",
-  "dipakai": "2026-12-29"
+  "dipakai": "2026-12-29",
+  "bidang": "listrik"
  },
  {
   "slug": "listrik-pertama-kali",
   "format": "mesin waktu",
   "ide": "Mas Voltan ke masa tanpa listrik, mencoba menjelaskan 'colokan' ke orang zaman dulu.",
-  "cek_fakta": "sejarah singkat Faraday, induksi"
+  "cek_fakta": "sejarah singkat Faraday, induksi",
+  "bidang": "listrik"
  },
  {
   "slug": "trafo-tiang",
   "format": "masak-masak",
   "ide": "Chef Trafo 'menurunkan' 20.000 volt jadi 220 dengan resep lilitan.",
-  "cek_fakta": "trafo step-down, perbandingan lilitan, JTM 20 kV ke 220/380 V"
+  "cek_fakta": "trafo step-down, perbandingan lilitan, JTM 20 kV ke 220/380 V",
+  "bidang": "listrik"
  },
  {
   "slug": "mcb-turun-terus",
   "format": "dokter praktik",
   "ide": "Pasien: MCB sering jeglek. Dokter Elsi mendiagnosis: kelebihan beban, korslet, atau MCB tua.",
-  "cek_fakta": "beda gejala beban lebih vs korslet; jangan ganti MCB lebih besar tanpa cek kabel"
+  "cek_fakta": "beda gejala beban lebih vs korslet; jangan ganti MCB lebih besar tanpa cek kabel",
+  "bidang": "listrik"
  },
  {
   "slug": "panel-surya",
   "format": "kebun sayur",
   "ide": "Petani 'menanam' panel surya; foton mengetuk elektron supaya bangun kerja.",
-  "cek_fakta": "efek fotovoltaik, siang hari, inverter"
+  "cek_fakta": "efek fotovoltaik, siang hari, inverter",
+  "bidang": "listrik",
+  "dipakai": "2026-12-31"
  },
  {
   "slug": "motor-listrik-regen",
   "format": "balapan",
   "ide": "Motor listrik balapan turunan: saat ngerem malah ngisi baterai.",
-  "cek_fakta": "pengereman regeneratif, tidak mengembalikan semua energi"
+  "cek_fakta": "pengereman regeneratif, tidak mengembalikan semua energi",
+  "bidang": "listrik",
+  "dipakai": "2026-12-31"
  },
  {
   "slug": "tespen-lampu-kecil",
   "format": "agen rahasia",
   "ide": "Agen Tespen menyusup ke stopkontak: menyala di satu lubang saja. Kenapa?",
-  "cek_fakta": "fase vs netral; tespen indikator, bukan jaminan aman"
+  "cek_fakta": "fase vs netral; tespen indikator, bukan jaminan aman",
+  "bidang": "listrik"
  },
  {
   "slug": "induksi-tanpa-api",
   "format": "acara sulap",
   "ide": "Pesulap Kompor Induksi memanaskan panci tanpa api. Panci aluminium kecewa.",
   "cek_fakta": "arus eddy, panci feromagnetik",
-  "dipakai": "2026-12-29"
+  "dipakai": "2026-12-29",
+  "bidang": "listrik"
  },
  {
   "slug": "wifi-vs-listrik",
   "format": "gosip tetangga",
   "ide": "Listrik padam, semua menyalahkan WiFi. Router menjelaskan dirinya cuma korban.",
-  "cek_fakta": "apa yang tetap hidup saat padam, UPS"
+  "cek_fakta": "apa yang tetap hidup saat padam, UPS",
+  "bidang": "listrik"
+ },
+ {
+  "slug": "kabel-lan-muter",
+  "bidang": "IT infrastruktur",
+  "format": "film bencana",
+  "ide": "Satu kabel jaringan dicolok balik ke kotak yang sama; satu surat edaran digandakan terus sampai seluruh kantor tenggelam oleh kertas.",
+  "cek_fakta": "loop jaringan dan badai siaran; pencegahnya fitur pemutus loop di switch"
+ },
+ {
+  "slug": "lebar-jalan-vs-jauh",
+  "bidang": "IT infrastruktur",
+  "format": "reality show balap kurir",
+  "ide": "Dua kurir data: jalan tol lebar tapi jauh lawan gang sempit tapi dekat. Kenapa internet kencang masih bikin game patah-patah?",
+  "cek_fakta": "bandwidth berbeda dari latensi"
+ },
+ {
+  "slug": "ups-lima-menit",
+  "bidang": "IT infrastruktur",
+  "format": "film penjinak bom",
+  "ide": "Listrik padam, UPS menahan napas: server harus beres-beres sebelum hitungan habis.",
+  "cek_fakta": "UPS menjembatani sampai genset hidup atau server dimatikan dengan aman; lamanya tergantung beban"
+ },
+ {
+  "slug": "ruang-server-dingin",
+  "bidang": "IT infrastruktur",
+  "format": "iklan resor liburan",
+  "ide": "Server liburan di ruangan berpendingin; lorong panas dan lorong dingin jadi dua dunia berbeda.",
+  "cek_fakta": "lorong panas/dingin, rentang suhu yang disarankan untuk ruang server"
+ },
+ {
+  "slug": "satu-kabel-dua-tugas",
+  "bidang": "IT infrastruktur",
+  "format": "kisah kembar",
+  "ide": "Kamera di plafon tidak punya colokan. Kabel jaringan ternyata bisa mengantar data dan listrik sekaligus.",
+  "cek_fakta": "Power over Ethernet, perangkat berunding dulu sebelum diberi daya"
+ },
+ {
+  "slug": "sembilan-sembilan-persen",
+  "bidang": "IT infrastruktur",
+  "format": "acara gosip selebritas",
+  "ide": "Server mengaku hidup 99 persen setahun. Ternyata itu berarti mati lebih dari tiga hari!",
+  "cek_fakta": "hitung waktu mati: 1 persen dari 365 hari = 3,65 hari; bandingkan 99,9 persen"
+ },
+ {
+  "slug": "penjaga-malam-server",
+  "bidang": "IT infrastruktur",
+  "format": "film ronda malam",
+  "ide": "Hansip pemantau server membunyikan kentongan untuk semua hal kecil sampai tidak ada yang percaya lagi.",
+  "cek_fakta": "pemantauan, ambang batas, kelelahan karena terlalu banyak alarm"
+ },
+ {
+  "slug": "ruang-tamu-kantor",
+  "bidang": "IT infrastruktur",
+  "format": "apartemen bertembok ajaib",
+  "ide": "Satu gedung jaringan, tembok tak terlihat: tamu dapat WiFi tapi tidak bisa masuk ruang keuangan.",
+  "cek_fakta": "pemisahan jaringan (VLAN) dan jaringan tamu"
+ },
+ {
+  "slug": "undangan-palsu",
+  "bidang": "cyber security",
+  "format": "komedi pernikahan",
+  "ide": "Undangan nikah datang berupa berkas aplikasi. Yang nikah tidak dikenal, yang diundang isi rekening.",
+  "cek_fakta": "modus berkas aplikasi berkedok undangan; jangan memasang aplikasi dari kiriman chat; langkah kalau terlanjur"
+ },
+ {
+  "slug": "flashdisk-parkiran",
+  "bidang": "cyber security",
+  "format": "dongeng kuda kayu",
+  "ide": "Flashdisk misterius di parkiran minta dibawa pulang. Di dalamnya ada pasukan kecil menunggu pintu dibuka.",
+  "cek_fakta": "jangan mencolok media tak dikenal, serahkan ke petugas IT"
+ },
+ {
+  "slug": "update-nanti-saja",
+  "bidang": "cyber security",
+  "format": "sinetron ditinggal terus",
+  "ide": "Tombol Perbarui ditolak tiap hari dengan kata \"nanti\", sementara lubang di atap rumah makin besar.",
+  "cek_fakta": "pembaruan menutup celah keamanan; aktifkan pembaruan otomatis"
+ },
+ {
+  "slug": "telepon-suara-anak",
+  "bidang": "cyber security",
+  "format": "thriller telepon",
+  "ide": "Suaranya mirip anak sendiri, minta uang cepat. Kakek punya senjata: satu kata rahasia keluarga.",
+  "cek_fakta": "peniruan suara dengan AI; tutup, telepon balik nomor yang dikenal, sepakati kata rahasia"
+ },
+ {
+  "slug": "kode-qr-tempelan",
+  "bidang": "cyber security",
+  "format": "detektif warung",
+  "ide": "Stiker kode di meja warung ditempel dua lapis. Uang pembeli jalan-jalan ke tempat lain.",
+  "cek_fakta": "cek nama penerima sebelum membayar, stiker tempelan"
+ },
+ {
+  "slug": "izin-aplikasi-senter",
+  "bidang": "cyber security",
+  "format": "wawancara kerja",
+  "ide": "Aplikasi senter melamar kerja tapi minta kunci kontak, kamera, dan lokasi. HRD curiga.",
+  "cek_fakta": "izin aplikasi; cabut izin yang tidak perlu"
+ },
+ {
+  "slug": "numpang-masuk-pintu",
+  "bidang": "cyber security",
+  "format": "kamera tersembunyi",
+  "ide": "Orang membawa tumpukan donat minta dibukakan pintu kantor. Semua terlalu sopan untuk bertanya kartunya.",
+  "cek_fakta": "membuntuti masuk (tailgating), rekayasa sosial"
+ },
+ {
+  "slug": "satu-kunci-semua-pintu",
+  "bidang": "cyber security",
+  "format": "film perampokan kocak",
+  "ide": "Satu kunci dipakai untuk rumah, motor, kantor, dan kandang ayam. Kandang ayamnya yang kebobolan duluan.",
+  "cek_fakta": "pemakaian ulang kata sandi; pengelola kata sandi, verifikasi dua langkah"
+ },
+ {
+  "slug": "kulkas-ikut-tawuran",
+  "bidang": "IoT",
+  "format": "berita kriminal parodi",
+  "ide": "Kulkas pintar diciduk karena ikut keroyokan di internet. Kata sandinya masih bawaan pabrik.",
+  "cek_fakta": "perangkat dengan sandi bawaan bisa direkrut botnet; ganti sandi, perbarui, pisahkan jaringan"
+ },
+ {
+  "slug": "robot-pel-nyasar",
+  "bidang": "IoT",
+  "format": "ekspedisi penjelajah",
+  "ide": "Robot penyapu memetakan rumah seperti penjelajah samudra: benua Sofa, palung Kolong Kasur, monster Kaus Kaki.",
+  "cek_fakta": "sensor jarak/laser atau kamera, pemetaan ruangan, sensor tebing"
+ },
+ {
+  "slug": "jam-pintar-cerewet",
+  "bidang": "IoT",
+  "format": "komedi romantis",
+  "ide": "Jam tangan menghitung detak jantung dengan lampu hijau dan salah paham: olahraga atau jatuh cinta?",
+  "cek_fakta": "sensor cahaya hijau memantul dari aliran darah; bukan alat diagnosis"
+ },
+ {
+  "slug": "tempat-sampah-lapor",
+  "bidang": "IoT",
+  "format": "upacara lapor komandan",
+  "ide": "Tempat sampah kota melapor sendiri kalau sudah penuh; truk tidak lagi keliling untuk tong kosong.",
+  "cek_fakta": "sensor ultrasonik mengukur isi, rute pengangkutan"
+ },
+ {
+  "slug": "kandang-ayam-pintar",
+  "bidang": "IoT",
+  "format": "drama kerajaan",
+  "ide": "Ratu ayam menuntut suhu istana dijaga. Sensor, kipas, dan pemanas jadi menteri yang saling melapor.",
+  "cek_fakta": "sensor suhu dan kelembapan, umpan balik otomatis"
+ },
+ {
+  "slug": "parkir-tahu-kosong",
+  "bidang": "IoT",
+  "format": "kuis tebak kotak",
+  "ide": "Lampu hijau dan merah di atap parkiran tahu mobil mana yang datang. Siapa yang mengintip?",
+  "cek_fakta": "sensor ultrasonik atau magnet, lampu penanda"
+ },
+ {
+  "slug": "hidung-pendeteksi-gas",
+  "bidang": "IoT",
+  "format": "pencarian bakat",
+  "ide": "Si Hidung ikut audisi: kentut lewat, sambal lewat, gas bocor langsung menjerit.",
+  "cek_fakta": "sensor gas; kalau bau gas: jangan nyalakan saklar atau api, buka jendela, tutup regulator, keluar"
+ },
+ {
+  "slug": "kartu-tol-tanpa-baterai",
+  "bidang": "IoT",
+  "format": "pertunjukan mentalis",
+  "ide": "Kartu tipis tanpa baterai bisa menjawab mesin. Tenaganya dipinjam dari mesin yang bertanya.",
+  "cek_fakta": "kartu nirsentuh mendapat daya dari medan pembaca lewat induksi"
  }
 ]

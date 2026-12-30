@@ -1,14 +1,14 @@
 # Panduan produksi: satu video per sesi
 
-Kanal edukasi listrik berbahasa Indonesia. Animasi 3D kartun 9:16, sekitar 60 detik, **lucu dulu, pintar kemudian**. Penonton: orang awam di TikTok, Reels, dan Shorts. Alatnya gratis (VoxCPM2, Blender, HyperFrames) dan berjalan di GitHub Actions. Penerbitan ke media sosial hanya lewat langkah yang tertulis di perintah jadwal; selain itu jangan mengunggah ke mana pun.
+Kanal edukasi teknologi berbahasa Indonesia dengan empat bidang: **listrik**, **IT infrastruktur**, **cyber security**, dan **IoT**. Animasi 3D kartun 9:16, sekitar 60 detik, **lucu dulu, pintar kemudian**. Penonton: orang awam di TikTok, Reels, dan Shorts. Alatnya gratis (VoxCPM2, Blender, HyperFrames) dan berjalan di GitHub Actions. Penerbitan ke media sosial hanya lewat langkah yang tertulis di perintah jadwal; selain itu jangan mengunggah ke mana pun.
 
 Tugas sesi Claude hanya menulis dan memeriksa: ide, fakta, naskah, adegan. **Jangan memasang Blender atau membuat suara di sesi ini**; semua pekerjaan berat dilakukan GitHub Actions. Semua perubahan didorong ke cabang `main`.
 
 ## Alur
 
 1. `git pull`, lalu `python3 pabrik.py status`. Lihat juga hasil sesi sebelumnya (langkah 8) dan perbaiki kalau ada yang gagal.
-2. Pilih ide dari `bank_ide.json` yang belum `dipakai` dan formatnya **berbeda dari 5 episode terakhir**. Kalau sisa ide kurang dari 9, tambahkan 12 ide baru dulu (hindari yang mirip di `riwayat.json`).
-3. Cek fakta lewat pencarian web (minimal 1 pencarian, utamakan PLN, ESDM, universitas). Simpan alamatnya di `sumber`.
+2. Pilih ide dari `bank_ide.json` yang belum `dipakai`. **Bidangnya harus berbeda dari 2 episode terakhir** (putaran: listrik, IT infrastruktur, cyber security, IoT; `status` menampilkannya) dan formatnya **berbeda dari 5 episode terakhir**. Kalau sisa ide suatu bidang kurang dari 3, tambahkan 4 ide baru di bidang itu dulu, lengkap dengan `bidang` (hindari yang mirip di `riwayat.json`).
+3. Cek fakta lewat pencarian web (minimal 1 pencarian, listrik: utamakan PLN, ESDM, universitas; IT, cyber security, dan IoT: utamakan BSSN, Komdigi, NIST, CISA, universitas, atau dokumentasi resmi). Simpan alamatnya di `sumber`.
 4. `python3 pabrik.py mulai SLUG`, lalu tulis `episode/SLUG/naskah.json` dan `episode/SLUG/adegan.py`. Periksa: `python3 -m py_compile episode/SLUG/adegan.py` dan `python3 pabrik.py kira SLUG` (total perkiraan 56-68 detik).
 5. Commit dan push kedua berkas dalam satu commit. Alur **Uji adegan** jalan sendiri. Tunggu selesai (`gh run list`, cek tiap 1-2 menit), lalu ambil gambarnya:
    `git fetch origin pratinjau && git show origin/pratinjau:SLUG/uji.png > /tmp/uji.png` (juga `uji.log`; `versi.txt` berisi commit yang diuji). **Lihat gambarnya**, perbaiki, push lagi sampai rapi (biasanya 2-3 putaran). Satu push untuk satu episode.
@@ -24,7 +24,7 @@ Tugas sesi Claude hanya menulis dan memeriksa: ide, fakta, naskah, adegan. **Jan
 - Tiap 6-9 detik ganti adegan, tempat, atau ukuran gambar. 6-8 adegan.
 - Ada kejutan sekitar detik 25-35, dan satu "JEDERR!/BRAK!".
 - Akhiri dengan tindakan aman yang bisa dilakukan penonton, lalu satu celetukan penutup. Lebih bagus kalau menyambung ke kalimat pertama.
-- Bahasa lisan: nggak, cuma, banget, dong. Angka ditulis dengan huruf ("dua ratus dua puluh volt"). Singkatan yang aman: MCB, ELCB, PLN.
+- Bahasa lisan: nggak, cuma, banget, dong. Angka ditulis dengan huruf ("dua ratus dua puluh volt"). Singkatan yang aman: MCB, ELCB, PLN. Istilah Inggris sering salah diucapkan: pakai padanan atau perumpamaan ("kata sandi", "tembok penjaga", "kode rahasia sekali pakai"), paling banyak 2 istilah asing per video, tulis sesuai bunyinya kalau perlu, dan cek hasil bacanya di `waktu.log`. Ejaan aslinya boleh muncul di `tulisan`.
 - Hindari celetukan 1 kata (sering terdengar kabur); minimal 2-3 kata.
 
 ## Wajib berbeda tiap episode
@@ -37,6 +37,14 @@ Ganti paling sedikit **empat** dari enam: format, tokoh utama, lokasi dan warna,
 - Kesetrum digambarkan kartun (bergetar, sinar-X, kribo). Tidak ada luka, darah, atau kematian.
 - Angka harus benar dan bersumber. Kalau tergantung kondisi, katakan "bisa", "umumnya".
 - Tidak menghina orang, daerah, agama, atau merek. Tanpa logo, merek, tokoh film, lagu, atau orang terkenal.
+
+## Khusus IT, cyber security, dan IoT
+
+- Setiap konsep harus menjadi benda atau tokoh 3D yang bergerak (paket data = kurir, server = koki, kata sandi = gembok). Jangan membuat adegan yang isinya hanya layar penuh tulisan.
+- Cyber security hanya dari sisi **melindungi diri**: tanda bahaya, kebiasaan aman, dan apa yang dilakukan kalau sudah terlanjur. Jangan menunjukkan cara menyerang, nama alat peretas, atau langkah yang bisa ditiru penipu.
+- Jangan memakai merek, aplikasi, bank, atau situs asli, dan jangan menampilkan data yang mirip data orang sungguhan (nomor HP, NIK, rekening, email, alamat web). Pakai contoh yang jelas palsu.
+- Jangan menakut-nakuti atau menyalahkan korban. Akhiri dengan satu tindakan yang bisa dilakukan hari ini.
+- Jangan menjanjikan "pasti aman"; katakan "lebih aman" atau "mengurangi risiko".
 
 ## naskah.json
 
