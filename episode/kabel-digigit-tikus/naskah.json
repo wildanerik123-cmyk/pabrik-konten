@@ -1,0 +1,68 @@
+{
+ "judul": "Detektif Tespen: Siapa Hampir Membakar Rumah Ini?",
+ "format": "detektif noir",
+ "lokasi": "gang hujan jam dua malam, plafon penuh garis kapur, tembok foto tersangka, dalam kabel robek, kantor detektif bertirai, kaca pembesar raksasa, papan bukti, sel penjara",
+ "target": 60,
+ "gaya_teks": "komik",
+ "warna_teks": {"voltan": "#c9d2de", "tikus": "#ffd23f", "elektron": "#fff07a", "plester": "#ff7a88"},
+ "musik": {"suasana": "jenaka", "seed": 377, "vol": 0.15},
+ "tokoh_baru": {
+  "tikus": {"siapa": "Tikus, tersangka bergigi panjang yang gugup dan pandai ngeles", "gaya": "A nervous, sneaky little cartoon rat man, high-pitched nasal squeaky male voice, fast talking, whiny and comedic", "contoh": "Sumpah, Pak, saya cuma lewat sebentar, kebetulan saja ada kabel di depan mulut saya.", "nada": [200, 400]},
+  "plester": {"siapa": "Nona Plester, isolasi hitam misterius yang manis tapi menutupi rahasia", "gaya": "A mysterious Indonesian woman in her thirties, smooth low velvety voice, calm, elegant, theatrical film noir lady, comedic", "contoh": "Aku nggak pernah bohong, Detektif, aku cuma pandai menutupi sesuatu yang sudah rusak.", "nada": [170, 280]}
+ },
+ "kalimat": [
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Jam dua malam. Ada bau gosong. Rumah ini hampir terbakar!", "tanda": {"gosong": "gosong", "bakar": "terbakar"}},
+  {"id": "1b", "adegan": 1, "tokoh": "voltan", "teks": "Detektif! Plafon saya berasap!"},
+  {"id": "2a", "adegan": 2, "tokoh": "narator", "teks": "Aku Detektif Tespen. Korbannya, kabel di atas plafon. Kulitnya robek!", "tanda": {"korban": "Korbannya", "robek": "robek"}},
+  {"id": "3a", "adegan": 3, "tokoh": "narator", "teks": "Tersangka pertama, si Tikus. Bekas giginya cocok!", "tanda": {"tikus": "Tikus", "cocok": "cocok"}},
+  {"id": "3b", "adegan": 3, "tokoh": "tikus", "teks": "Gigi saya numbuh terus, Pak! Harus diasah!", "tanda": {"asah": "diasah"}},
+  {"id": "4a", "adegan": 4, "tokoh": "narator", "teks": "Kalau kulitnya robek, dua tembaga bisa bersentuhan. Korsleting!", "tanda": {"dua": "dua", "sentuh": "bersentuhan", "korslet": "Korsleting"}},
+  {"id": "4b", "adegan": 4, "tokoh": "elektron", "teks": "Asyik, ada jalan pintas!", "jeda": 0.6},
+  {"id": "5a", "adegan": 5, "tokoh": "narator", "teks": "Tapi tunggu. Gigitan itu sudah sebulan. Siapa yang menutupinya?", "tanda": {"bulan": "sebulan", "siapa": "Siapa"}},
+  {"id": "5b", "adegan": 5, "tokoh": "plester", "teks": "Aku cuma membalut lukanya, Detektif."},
+  {"id": "6a", "adegan": 6, "tokoh": "narator", "teks": "Nah! Di balik plester, kabelnya cuma dipuntir. Sambungan longgar, makin panas, sampai gosong!", "tanda": {"balik": "balik", "puntir": "dipuntir", "longgar": "longgar", "panas": "panas", "gosong": "gosong"}},
+  {"id": "6b", "adegan": 6, "tokoh": "plester", "teks": "Aku kan lengket, bukan obat!"},
+  {"id": "7a", "adegan": 7, "tokoh": "narator", "teks": "Kasus terpecahkan! Plester cuma menutupi, bukan memperbaiki.", "tanda": {"pecah": "terpecahkan", "tutup": "menutupi", "baik": "bukan"}},
+  {"id": "8a", "adegan": 8, "tokoh": "narator", "teks": "Kabel rusak atau bau gosong? Matikan MCB, panggil teknisi bersertifikat, ganti kabelnya.", "tanda": {"mcb": "MCB", "teknisi": "teknisi", "ganti": "ganti"}},
+  {"id": "8b", "adegan": 8, "tokoh": "tikus", "teks": "Jadi, saya bebas kan, Pak?"},
+  {"id": "9a", "adegan": 9, "tokoh": "narator", "teks": "Besoknya, jam dua malam. Ada bau, keju!", "tanda": {"keju": "keju"}},
+  {"id": "9b", "adegan": 9, "tokoh": "tikus", "teks": "Bukan saya, Pak!", "jeda": 0.6}
+ ],
+ "adegan": {"1": {"awal": 0.3}, "4": {"akhir": 0.5}, "9": {"akhir": 1.0}},
+ "bunyi": [
+  {"sfx": "impact-bass-2", "di": "adegan1", "geser": 0.05, "vol": 0.6, "dur": 1.0},
+  {"sfx": "desis", "di": "1a.gosong", "vol": 0.3, "dur": 1.2},
+  {"sfx": "whoosh", "di": "1b", "geser": -0.35, "vol": 0.4, "dur": 0.5},
+  {"sfx": "pop", "di": "2a.korban", "vol": 0.35},
+  {"sfx": "impact-bass-1", "di": "2a.robek", "vol": 0.6, "dur": 0.8},
+  {"sfx": "click", "di": "adegan3", "geser": 0.1, "vol": 0.5, "dur": 0.3},
+  {"sfx": "ping", "di": "3a.cocok", "vol": 0.4},
+  {"sfx": "riser", "di": "4a.dua", "vol": 0.35, "dur": 1.4},
+  {"sfx": "impact-bass-1", "di": "4a.korslet", "vol": 0.8, "dur": 1.0},
+  {"sfx": "setrum", "di": "4a.korslet", "vol": 0.45, "dur": 0.9},
+  {"sfx": "typing", "di": "5a.bulan", "vol": 0.3, "dur": 0.6},
+  {"sfx": "whoosh-cinematic", "di": "5a.siapa", "vol": 0.4, "dur": 1.0},
+  {"sfx": "whoosh", "di": "6a.balik", "geser": -0.1, "vol": 0.4, "dur": 0.5},
+  {"sfx": "desis", "di": "6a.panas", "vol": 0.35, "dur": 1.4},
+  {"sfx": "impact-bass-2", "di": "7a.pecah", "vol": 0.7, "dur": 0.8},
+  {"sfx": "click", "di": "8a.mcb", "geser": 0.1, "vol": 0.55, "dur": 0.3},
+  {"sfx": "chime", "di": "8a.ganti", "vol": 0.35},
+  {"sfx": "error", "di": "9a.keju", "vol": 0.35, "dur": 0.6}
+ ],
+ "tulisan": [
+  {"teks": "JEDERR!", "di": "4a.korslet", "geser": 0.35, "dur": 0.8, "warna": "#ffe11a", "ukuran": 125, "atas": 1180}
+ ],
+ "kilat": [{"di": "1a.bakar"}, {"di": "adegan3", "geser": 0.1}, {"di": "4a.korslet"}],
+ "alarm": [{"dari": "6a.panas", "sampai": "6a.akhir"}],
+ "caption": "Kabel digigit tikus lalu cuma dibungkus plester? Kasusnya belum selesai! Kalau kabel rusak atau ada bau gosong, matikan MCB dan panggil teknisi bersertifikat untuk menggantinya. Siapa tersangka utama di rumahmu? Tulis di komentar, lalu kirim ke teman yang hobi main plester!",
+ "tagar": "#listrik #korsleting #tikus #keselamatanlistrik #edukasi #animasi3d #tipsrumah",
+ "sumber": [
+  "https://ekonomi.bisnis.com/read/20201222/44/1334263/cegah-kebakaran-pln-awas-tak-cuma-akibat-korsleting",
+  "https://www.idntimes.com/life/diy/5-penyebab-korsleting-listrik-yang-biasa-terjadi-01-5p5zc-w3711l",
+  "https://listrikindonesia.com/detail/14120/mengapa-tikus-suka-menggerogoti-kabel-mobil-ini-penyebabnya",
+  "https://listrikindonesia.com/detail/12670/memahami-bahaya-penyambungan-listrik-yang-salah-cara-menghindari-korsleting-dan-kebakaran",
+  "https://www.rentokil.com/id/layanan-kami/pengendalian-hama/tikus-rumah/panduan-lengkap-tentang-tikus",
+  "https://ehs.berkeley.edu/taxonomy/term/189",
+  "https://osha.gov/laws-regs/standardinterpretations/1997-09-09"
+ ]
+}
