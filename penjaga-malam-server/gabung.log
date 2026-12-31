@@ -1,0 +1,15 @@
+adegan 1: 196/196 gambar dari 2 potongan
+adegan 2: 149/149 gambar dari 2 potongan
+adegan 3: 204/204 gambar dari 2 potongan
+adegan 4: 187/187 gambar dari 2 potongan
+adegan 5: 194/194 gambar dari 2 potongan
+adegan 6: 171/171 gambar dari 2 potongan
+adegan 7: 233/233 gambar dari 2 potongan
+adegan 8: 175/175 gambar dari 2 potongan
+adegan 9: 283/283 gambar dari 2 potongan
+musik elektro 120 bpm
+  runtime warning:  Audio "fx5-ping" is 1.01s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~1.01s if that isn't intended.
+PERIKSA: lolos
+FINAL: [('h264', 1080, 1920, 59.73), ('aac', None, None, 59.73)] volume -14.0 LUFS, 57 MB
+lihat /home/runner/work/pabrik-konten/pabrik-konten/episode/penjaga-malam-server/final.png
+GABUNG SELESAI
