@@ -30,7 +30,7 @@ def tongtong(loc, yaw=0, s=1.0, tongkat=True):
     for q in (-1, 1): ball((q*.15, r.fy - .16, r.fz - .3), (.17, .07, .06), "#f4f6f8", b, rot=(0, q*14, 0), line=.014)
     r.tk = None
     if tongkat: p = empty((0, -.08, .05), r.hR); cyl((0, 0, .32), .055, .72, "#8a5a2b", p); ball((0, 0, .7), (.13,)*3, "#8a5a2b", p); r.tk = p
-    r.root.scale = (s,)*3; return r
+    r.root.scale = (s,)*3; r.mo.scale = (r.mw[0], 1, r.mw[1]); return r
 def pukul(r, ts):
     """Pemukul diayun ke celah kentongan pada detik ts, badan ikut bergetar."""
     a, b = (1.12, -.6, 1.25), (.72, -.75, .62); k, q = [(0, a)], [(0, (0, 12, 0))]; g = [(0, (0, 0, 0))]
@@ -47,7 +47,7 @@ def servi(loc, yaw=0, s=1.0, mati=None):
         z = .24 + i*.34; box((0, -.36, z), (1.36, .06, .27), GELAP, b, bevel=.03, line=.018); [box((-.52 + j*.13, -.4, z), (.05, .02, .15), "#4a4478", b, bevel=0, line=0) for j in range(5)]
         for j, c in enumerate(("#5dff8a", KUNING)): o = ball((.32 + j*.2, -.41, z), (.065, .03, .065), c, b, **RATA); kedip(o, i + j, .22 + .05*i, mati); r.led.append(o)
     for i, x in enumerate((-.5, 0, .5)): cyl((x, -.02, 2.86), .19, .62, PINK, b, rot=(90, 0, 0), line=.02); cyl((x, -.34, 2.86), .1, .04, "#ffffff", b, rot=(90, 0, 0), line=.012)
-    r.root.scale = (s,)*3; return r
+    r.root.scale = (s,)*3; r.mo.scale = (r.mw[0], 1, r.mw[1]); return r
 def nining(loc, yaw=0, baju="#7a6ae0", rok="#4a3f8f", kulit="#d9a06a"):
     """Mbak Nining: hijab kuning, baju lengan panjang, rok panjang, sepatu merah muda."""
     r = orang(loc, yaw, baju=baju, celana=rok, kulit=kulit, sandal=PINK, hijab=KUNING)
@@ -56,7 +56,7 @@ def nining(loc, yaw=0, baju="#7a6ae0", rok="#4a3f8f", kulit="#d9a06a"):
     for o in r.hd.children:
         if o.type == "MESH" and any(abs(o.location.y - y) < .004 for y in (-.33, -.47)): o.location.y -= .13
     for o in r.hd.children_recursive: o.visible_shadow = False
-    r.half, r.wide = -48, -72; return r
+    r.half, r.wide = -52, -74; r.mo.scale = (.7, 1, .1); return r
 def rumah(x, y, h, warna, i=0, mati=None):
     """Rumah tetangga: rak server beratap genteng."""
     e = empty((x, y, 0)); box((0, 0, h/2), (1.7, .9, h), warna, e, bevel=.05); lempeng([(-1.15, h - .05), (1.15, h - .05), (.0, h + .95)], -.6, .6, "#d9604a", e)
@@ -160,7 +160,7 @@ def tujuh():
 
 @adegan(8)      # ponsel penonton
 def delapan():
-    m, a = TD("8a", "mati"), TD("8a", "aman"); sinar("#6a4fd0", "#5a41bd", z=2.4); box((0, 0, -.1), (40, 14, .2), "#3b2f8f", bevel=0); o = nining((-1.2, -.3, 0), 8, "#ff8fc0", "#27407a"); ekspresi(o, [(0, "pusing"), (m, "marah"), (m + .9, "senang")]); goyang(o, tempo=.4, kuat=3); pose(o, "R", [(0, "samping"), (m - .1, "tunjuk"), (m + .5, "depan"), (m + .9, "tunjuk"), (a, "jempol")]); pose(o, "L", [(0, "kepala"), (m, "pinggang")]); tatap(o, [(0, "kanan"), (a + .4, "depan")])
+    m, a = TD("8a", "mati"), TD("8a", "aman"); sinar("#6a4fd0", "#5a41bd", z=2.4); box((0, 0, -.1), (40, 14, .2), "#3b2f8f", bevel=0); o = nining((-1.2, -.3, 0), 8, "#ff8fc0", "#27407a"); ekspresi(o, [(0, "panik"), (m, "biasa"), (m + .9, "senang")]); goyang(o, tempo=.4, kuat=3); pose(o, "R", [(0, "samping"), (m - .1, "tunjuk"), (m + .5, "depan"), (m + .9, "tunjuk"), (a, "jempol")]); pose(o, "L", [(0, "kepala"), (m, "pinggang")]); tatap(o, [(0, "kanan"), (a + .4, "depan")])
     h = empty((.75, .2, 2.05)); box((0, 0, 0), (2.0, .2, 3.7), GELAP, h, bevel=.18); box((0, -.11, 0), (1.8, .02, 3.4), "#cfe9ff", h, bevel=.1, line=0, flat=True, shadow=False); K(h, "rotation_euler", [(i*.09, (0, 2.5 if i % 2 else -2.5, 0)) for i in range(int(m/.09))] + [(m, (0, 0, 0))], deg=True)
     for i, (t, w) in enumerate((("DISKON!", "#ff8a4a"), ("AYO MAIN!", "#5fd08a"), ("GOSIP BARU", PINK))):
         z = 1.2 - i*.68; e = empty((0, -.22, z), h); box((0, 0, 0), (1.6, .1, .54), w, e, bevel=.1); text(t, (.0, -.07, 0), .2, "#ffffff", e); ball((.72, -.08, .24), (.12, .05, .12), MERAH, e, line=.014); q = m + .15 + i*.3
