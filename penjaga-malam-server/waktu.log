@@ -1,0 +1,28 @@
+1a terbaca 1.0 mirip 0.95 | Satu server tumbang, penjaganya teriak, nggak ada yang percaya. 
+3b terbaca 0.91 mirip 0.93 | Gawat, lampunya kedik-kedik. 
+5a terbaca 1.0 mirip 0.95 | Padahal penyimpanan buservi beneran penuh. 
+8a terbaca 1.0 mirip 0.95 | Ponsel kamu juga sama, matikan notifikasi nggak penting, peringatan keamanan tetap nyalakan. 
+9d terbaca 1.0 mirip 0.95 | Itu juga cukup dicatat, Pak. 
+1b terbaca 0.91 mirip 0.92 | Kali ini beneran, Pak. 
+3c terbaca 1.0 mirip 0.98 | Itu memang lampu saya, Pak. 
+5b terbaca 1.0 mirip 0.98 | Pak, saya kekenyangan data. 
+9a terbaca 1.0 mirip 0.92 | Besoknya, kentongan bunyi sekali. Semua langsung bangun! 
+2a terbaca 1.0 mirip 0.98 | Ini Pak Tongtong, program pemantau server. Ada masalah? Dia mukul kentongan. 
+4a terbaca 0.91 mirip 0.96 | Semalam, 100 alarm. Mbak Nining capek, alarmnya dibisukan. 
+6a terbaca 1.0 mirip 0.98 | Ini namanya kelelahan alarm, semua dibilang gawat, yang gawat beneran malah tenggelam. 
+9b terbaca 1.0 mirip 0.86 | Ada apa, Pak? 
+3a terbaca 1.0 mirip 0.91 | Gawat, suhunya naik satu derajat. 
+4b terbaca 1.0 mirip 0.98 | Paling lampu kedip lagi. 
+7a terbaca 1.0 mirip 0.98 | Obatnya kasih batas. Hal kecil dicatat. Mulai penuh kirim pesan. Hampir tumbang baru bangunkan orang. 
+9c terbaca 1.0 mirip 0.92 | Selamat Tahun Baru! 
+ucapan 48.6 dtk + jeda 9.6 dtk; tempo x1.00; sisa +1.8 dtk
+TOTAL 59.73 dtk
+adegan 1: mulai 0.0, panjang 6.53 | 1a 0.401-3.961 {'jaga': 1.16, 'nggak': 2.28}; 1b 4.261-5.918
+adegan 2: mulai 6.5, panjang 4.97 | 2a 0.251-4.379 {'program': 0.7, 'masalah': 2.28, 'mukul': 3.08}
+adegan 3: mulai 11.5, panjang 6.80 | 3a 0.251-2.171 {'naik': 0.92}; 3b 2.471-4.336 {'kedip': 0.924}; 3c 4.636-6.211
+adegan 4: mulai 18.3, panjang 6.23 | 4a 0.251-3.762 {'seratus': 0.468, 'capek': 1.94, 'bisu': 2.86}; 4b 4.062-5.633
+adegan 5: mulai 24.5, panjang 6.47 | 5a 0.251-3.17 {'simpan': 0.76, 'penuh': 2.46}; 5b 3.47-5.009
+adegan 6: mulai 31.0, panjang 5.70 | 6a 0.251-5.084 {'lelah': 0.5, 'semua': 1.48, 'yang': 2.76, 'tenggelam': 4.26}
+adegan 7: mulai 36.7, panjang 7.77 | 7a 0.251-7.173 {'batas': 1.02, 'catat': 1.56, 'pesan': 3.06, 'bangun': 4.62}
+adegan 8: mulai 44.5, panjang 5.83 | 8a 0.251-5.228 {'mati': 1.12, 'aman': 2.78}
+adegan 9: mulai 50.3, panjang 9.43 | 9a 0.251-3.56 {'bunyi': 1.02, 'semua': 1.8}; 9b 3.86-4.898; 9c 5.198-6.445; 9d 6.745-8.479
