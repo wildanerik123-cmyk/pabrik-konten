@@ -204,5 +204,22 @@
   "musik": "jenaka",
   "pembuka": "Jam dua malam. Ada bau gosong. Rumah ini hampir terbakar!",
   "berkas": "hasil/2026-12-30/1_kabel-digigit-tikus.mp4"
+ },
+ {
+  "tanggal": "2026-12-31",
+  "slug": "penjaga-malam-server",
+  "judul": "Alarm Bunyi Terus: Kenapa Pak Tongtong Nggak Dipercaya?",
+  "format": "film ronda malam",
+  "tokoh": [
+   "narator",
+   "nining",
+   "servi",
+   "tongtong"
+  ],
+  "lokasi": "kampung malam berisi rak server beratap genteng, pos ronda, kamar tidur petugas IT, lautan lonceng, papan batas tiga warna, layar ponsel raksasa, malam tahun baru",
+  "gaya_teks": "neon",
+  "musik": "elektro",
+  "pembuka": "Satu server tumbang. Penjaganya teriak, nggak ada yang percaya!",
+  "berkas": "hasil/2026-12-31/1_penjaga-malam-server.mp4"
  }
 ]

@@ -128,5 +128,15 @@
   "siapa": "Nona Plester, isolasi hitam misterius yang manis tapi menutupi rahasia",
   "gaya": "A mysterious Indonesian woman in her thirties, smooth low velvety voice, calm, elegant, theatrical film noir lady, comedic",
   "contoh": "Aku nggak pernah bohong, Detektif, aku cuma pandai menutupi sesuatu yang sudah rusak."
+ },
+ "tongtong": {
+  "siapa": "Pak Tongtong, kentongan hansip pemantau server yang gampang panik",
+  "gaya": "An elderly Indonesian neighborhood night watchman, raspy, loud, overexcited and easily panicked, comedic male voice",
+  "contoh": "Tenang, warga semua, malam ini saya yang jaga, jadi jangan ada yang tidur terlalu nyenyak."
+ },
+ "servi": {
+  "siapa": "Bu Servi, server ibu-ibu kampung yang ngantuk dan judes",
+  "gaya": "A sleepy, grumpy Indonesian housewife in her forties, low warm voice, sarcastic, unimpressed and comedic",
+  "contoh": "Saya ini kerja siang malam, Pak, jadi tolong jangan berisik di depan rumah saya."
  }
 }
