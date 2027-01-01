@@ -221,5 +221,22 @@
   "musik": "elektro",
   "pembuka": "Satu server tumbang. Penjaganya teriak, nggak ada yang percaya!",
   "berkas": "hasil/2026-12-31/1_penjaga-malam-server.mp4"
+ },
+ {
+  "tanggal": "2027-01-01",
+  "slug": "token-bunyi-tit",
+  "judul": "Konser Tit Tit Tit: Kenapa Meteran Token Nyanyi Terus?",
+  "format": "konser tunggal diva",
+  "tokoh": [
+   "meti",
+   "narator",
+   "penanak",
+   "voltan"
+  ],
+  "lokasi": "panggung konser bertirai merah, teras rumah, gedung konser berisi penonton kWh, ruang keluarga, rumah gelap gulita, panel meteran raksasa",
+  "gaya_teks": "kotak",
+  "musik": "megah",
+  "pembuka": "Penyanyi ini cuma punya satu lagu. Dicuekin, satu rumah bisa gelap!",
+  "berkas": "hasil/2027-01-01/1_token-bunyi-tit.mp4"
  }
 ]

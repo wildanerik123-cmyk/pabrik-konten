@@ -88,7 +88,8 @@
   "format": "drama percintaan",
   "ide": "Meteran prabayar 'tit tit tit' minta perhatian; pemilik rumah pura-pura tidak dengar sampai gelap.",
   "cek_fakta": "arti alarm sisa kWh rendah, isi token sebelum habis",
-  "bidang": "listrik"
+  "bidang": "listrik",
+  "dipakai": "2027-01-01"
  },
  {
   "slug": "genset-dan-pln",
