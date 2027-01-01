@@ -81,7 +81,7 @@ def bantal(r, t):
 @adegan(1)      # diva di panggung, satu lagu
 def satu():
     s, c, g, B = TD("1a", "satu"), TD("1a", "cuek"), TD("1a", "gelap"), T0("1b"); panggung(); r = meti((0, -.4, 1.0)); ts = tit(.08) + tit(s + .1, 3) + tit(c + .1, 3); ts = [t for t in ts if t < B - .3]
-    nyanyi(r, ts); nada(.75, -1.0, 2.9, ts[:3] + ts[3:6], 1); nada(-.75, -1.0, 2.7, ts[1:3] + ts[6:], -1)
+    nyanyi(r, ts); nada(1.2, -1.0, 2.9, ts[:3] + ts[3:6], 1, jauh=.5); nada(-1.25, -1.0, 2.9, ts[1:3] + ts[6:], -1, jauh=.5)
     ekspresi(r, [(0, "senang"), (s, "biasa"), (c, "sedih"), (g, "kaget"), (B - .1, "senang")]); pose(r, "R", [(0, MIK)]); pose(r, "L", [(0, "angkat"), (s, "samping"), (c, "dada"), (g, "kepala"), (B - .1, "depan")]); goyang(r, tempo=.3, kuat=4); tatap(r, [(0, "depan"), (c, "kiri"), (g, "depan")])
     w, h = r.mw; e0 = T0("1b"); K(r.mo, "scale", [(e0 - .04, (w, 1, h))] + [(e0 + i/FPS, (1 - .12*v, 1, h + 1.1*v)) for i, v in enumerate(ENV("1b")[1]) if i % 2 == 0] + [(T1("1b") + .06, (w, 1, h))])
     for i in range(5): k = kawe((-1.8 + i*.9, -3.0, 0), .8); joget(k, i); k.rotation_euler = (0, 0, math.radians(180))
@@ -96,7 +96,7 @@ def dua():
     box((-.95, .9, 2.0), (2.3, .5, 3.9), "#8a4a3a", bevel=.08); box((-.95, .62, 2.0), (2.05, .1, 3.6), MARUN, bevel=.03); [ball((-.95 + v*.9, .45, 2.1), (.2, .15, 1.75), "#c22a4c") for v in (-1, 1)]; box((-.95, .2, .28), (2.4, 1.1, .2), EMAS, bevel=.05)
     for i in range(6): ball((-1.9 + i*.38, .35, 3.95), (.1,)*3, "#fff0a0" if i % 2 else "#ff9ad0", line=.014, flat=True, shadow=False)
     r = meti((-.95, .0, 1.1), 4, .74, [(0, "9.0"), (a, "7.0"), (q, "5.0")]); ts = tit(a - .1) + tit(B - .15); nyanyi(r, ts); nada(-.3, -.9, 2.7, ts, 1, uk=.34, jauh=.9); ekspresi(r, [(0, "senang"), (a, "panik"), (B + .5, "sedih")]); pose(r, "R", [(0, MIK)]); pose(r, "L", [(0, "angkat"), (m, "pinggang"), (a, "depan"), (q, "pegang"), (B, "depan")]); goyang(r, tempo=.35, kuat=4); tatap(r, [(0, "depan"), (a, "kanan"), (q, "depan"), (B, "kanan")])
-    w = papan("METERAN TOKEN", (-.85, -2.0, .27), 2.2, .42, EMAS, ukuran=.2); muncul(w, m)
+    w = papan("METERAN TOKEN", (-.85, -2.0, .27), 2.2, .42, EMAS, ukuran=.2); muncul(w, m, a - .25)
     v = voltan_((1.25, -.5, 0), -8); masuk(v, a - .5, 4, .5); ekspresi(v, [(0, "biasa"), (q, "sinis"), (B + 1.0, "senang")]); bicara(v, [ENV("2b")]); goyang(v, tempo=.5); pose(v, "L", [(0, "pinggang"), (B - .1, "depan"), (B + .5, "tunjuk")]); pose(v, "R", [(0, "samping"), (B, "jempol")]); tatap(v, [(0, "kiri"), (B, "depan"), (B + .9, "kiri")])
     kam([(0, 11.5, -.9, 2.35), (m, 11, -.9, 2.3), (a - .3, 11.6, -.7, 2.3), (a + .2, 14.8, 0, 2.3), (B, 14, .1, 2.25), (DUR(), 13.2, .2, 2.2)])
 
