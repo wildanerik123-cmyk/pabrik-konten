@@ -10,7 +10,7 @@
   "meti": {"siapa": "Diva Meti, meteran token yang merasa penyanyi papan atas", "gaya": "A glamorous Indonesian pop diva woman in her thirties, bright clear voice, theatrical, dramatic, proud and comedic", "contoh": "Selamat malam semuanya, terima kasih sudah datang, malam ini saya akan bernyanyi sepenuh hati.", "nada": [180, 330]}
  },
  "kalimat": [
-  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Penyanyi ini cuma punya satu lagu. Dicuekin, satu rumah bisa gelap!", "tanda": {"satu": "satu lagu", "cuek": "Dicuekin", "gelap": "gelap"}},
+  {"id": "1a", "adegan": 1, "tokoh": "narator", "teks": "Penyanyi ini cuma punya satu lagu. Dicuekin, satu rumah bisa gelap!", "tanda": {"satu": "satu", "cuek": "Dicuekin", "gelap": "gelap"}},
   {"id": "1b", "adegan": 1, "tokoh": "meti", "teks": "Lagu ini buat kamu, Mas!"},
   {"id": "2a", "adegan": 2, "tokoh": "narator", "teks": "Ini Diva Meti, meteran token listrik. Arti lagunya, sisa listrik tinggal sedikit.", "tanda": {"meteran": "meteran", "arti": "Arti", "sisa": "sisa"}},
   {"id": "2b", "adegan": 2, "tokoh": "voltan", "teks": "Ah, nanti juga diam sendiri."},
