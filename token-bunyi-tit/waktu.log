@@ -1,0 +1,27 @@
+1a terbaca 1.0 mirip 0.96 | Penyanyi ini cuma punya satu lagu, dicuekin, satu rumah bisa gelap. 
+3a terbaca 1.0 mirip 0.98 | Penontonnya bernama kilowatt jam, itu yang dihitung meteran, bukan rupiah. 
+6a terbaca 1.0 mirip 0.91 | Mas, penontonku tinggal satu. 
+8a terbaca 1.0 mirip 0.9 | Jadi, begitu dia nyanyi, cek sisanya, lalu isi token. 
+1b terbaca 1.0 mirip 0.92 | Lagu ini buat kamu mas. 
+4a terbaca 1.0 mirip 0.95 | Tiap ada alat menyala, penontonnya diajak pulang. 
+6b terbaca 1.0 mirip 0.96 | Dan yang terakhir pun pulang. 
+8b terbaca 0.96 mirip 0.98 | Gak usah tunggu habis, sisa yang lama gak hangus, tinggal ditambah. 
+2a terbaca 1.0 mirip 0.95 | Ini diva meti, meteran token listrik. Arti lagunya, sisa listrik tinggal sedikit. 
+4b terbaca 1.0 mirip 0.92 | Ayo nak, ikut ibu masak nasi! 
+7a terbaca 0.98 mirip 0.9 | Lo, konsernya sudah bubar? 
+9a terbaca 1.0 mirip 0.73 | Kok sekarang diam mbak? 
+2b terbaca 1.0 mirip 0.9 | Ah, nanti juga diam sendiri. 
+5a terbaca 0.98 mirip 0.98 | Kursinya makin kosong. Mas Foltan malah menutup telinga pakai bantal. 
+7b terbaca 1.0 mirip 0.95 | Meterannya nggak rusak, hitungannya sudah 0, jadi listriknya diputus. 
+9b terbaca 1.0 mirip 0.96 | Diam itu lagu terbaikku mas. 
+ucapan 41.8 dtk + jeda 10.6 dtk; tempo x1.00; sisa +7.7 dtk
+TOTAL 59.87 dtk
+adegan 1: mulai 0.0, panjang 7.83 | 1a 1.114-4.974 {'satu': 0.92, 'cuek': 1.56, 'gelap': 3.4}; 1b 5.274-6.758
+adegan 2: mulai 7.8, panjang 7.80 | 2a 0.414-5.022 {'meteran': 0.8, 'arti': 2.12, 'sisa': 3.06}; 2b 5.322-6.697
+adegan 3: mulai 15.6, panjang 5.63 | 3a 0.414-4.527 {'nama': 0.8, 'hitung': 2.24, 'bukan': 3.08}
+adegan 4: mulai 21.3, panjang 5.97 | 4a 0.414-2.843 {'alat': 0.32, 'pulang': 1.54}; 4b 3.143-4.864
+adegan 5: mulai 27.2, panjang 5.40 | 5a 0.414-4.311 {'lagu': 0.3, 'tutup': 2.3}
+adegan 6: mulai 32.6, panjang 6.30 | 6a 0.414-2.383; 6b 2.683-4.047 {'akhir': 0.26, 'pulang': 0.74}
+adegan 7: mulai 38.9, panjang 6.83 | 7a 0.414-2.168; 7b 2.468-5.736 {'nol': 1.631, 'putus': 2.6}
+adegan 8: mulai 45.8, panjang 8.87 | 8a 0.414-4.19 {'cek': 1.68, 'masuk': 2.58}; 8b 4.49-7.765 {'sisa': 0.96, 'tambah': 2.64}
+adegan 9: mulai 54.6, panjang 5.23 | 9a 0.414-1.413; 9b 1.913-3.599
