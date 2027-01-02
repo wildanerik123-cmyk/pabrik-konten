@@ -84,7 +84,7 @@ def satu():
     for x, d in ((-1.15, 0), (1.15, .2)): tanda("?", (x, .2, 2.25), k + d, t - .05, 1.0)
     r = undi((0, -1.0, .95)); K(r.root, "location", [(0, (0, -1.0, 1.35)), (.18, (0, -1.0, .95)), (k - .15, (0, -1.0, .95)), (k + .15, (0, -3.0, -1.55)), (t - .15, (0, -3.0, -1.55)), (t + .1, (-.55, -1.2, .95)), (DUR(), (-.55, -1.2, .95))])
     ekspresi(r, [(0, "senang"), (a, "kaget"), (k, "sinis"), (t, "senang"), (B + .7, "sinis")]); bicara(r, [ENV("1b")], big=1.2); goyang(r, tempo=.32, kuat=4); pose(r, "L", [(0, "angkat"), (a, "pinggang"), (t, "dada"), (B, "angkat")]); pose(r, "R", [(0, "angkat"), (a, "dada"), (t, "depan"), (B, "tunjuk")]); tatap(r, [(0, "depan"), (k, "atas"), (t, "kanan"), (B, "depan")])
-    e, b = celengan((1.15, -1.5, .55), .85); cyl((1.15, -1.5, .28), .8, .5, EMAS); muncul(e, t, None, .85); K(b, "rotation_euler", [(i*.25, (0, 5 if i % 2 else -5, 0)) for i in range(int(DUR()/.25) + 1)], deg=True)
+    e, b = celengan((1.15, -1.5, .55), .85); pd = empty((1.15, -1.5, .28)); cyl((0, 0, 0), .8, .5, EMAS, pd); muncul(pd, t - .1); muncul(e, t, None, .85); K(b, "rotation_euler", [(i*.25, (0, 5 if i % 2 else -5, 0)) for i in range(int(DUR()/.25) + 1)], deg=True)
     w = papan("TAMU UTAMA", (1.02, -2.35, .3), 1.6, .42, "#ffffff", ukuran=.185); muncul(w, t + .1)
     kam([(0, 11.6, 0, 2.4), (a, 11.4, 0, 2.4), (k, 14.8, 0, 2.45), (t - .1, 14.8, 0, 2.45), (t + .2, 14.8, .1, 2.2), (DUR(), 14, .1, 2.15)])
 
@@ -131,7 +131,7 @@ def lima():
     box((0, -.32, 2.25), (1.25, .5, .2), "#15131a", b, bevel=.08); cyl((0, .05, 2.45), .55, .4, "#15131a", b, r2=.42); ekspresi(t, [(0, "curiga"), (k, "sinis"), (g, "senang")]); goyang(t, tempo=.4); pose(t, "LR", [(0, "dada"), (g, "depan"), (g + .6, "angkat")]); tatap(t, [(0, "kiri"), (g + .7, "depan")])
     w = papan("PENIPU", (1.35, -1.5, .3), 1.3, .44, "#ffd0d6", "#b3122a", .25)
     for i in range(4): e = surat((0, 0, 0), .8, "SALINAN"); a = g - .1 + i*.25; K(e, "location", [(0, (.2, -1.5, 1.4)), (a, (.2, -1.5, 1.4)), (a + .22, (.85, -1.6, 1.6)), (a + .45, (1.45, -1.2, .95))]); K(e, "scale", [(0, (.001,)*3), (a, (.001,)*3), (a + .1, (.8,)*3), (a + .4, (.7,)*3), (a + .5, (.001,)*3)])
-    kam([(0, 14.6, -.2, 2.3), (k, 15, -.1, 2.35), (s, 15.6, 0, 2.3), (E, 15.2, .05, 2.25)])
+    kam([(0, 15.6, 0, 2.3), (k, 15.4, 0, 2.35), (s, 15.6, 0, 2.3), (E, 15.2, .05, 2.25)])
 
 @adegan(6)      # prasmanan tabungan
 def enam():
