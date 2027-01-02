@@ -51,7 +51,7 @@
   {"sfx": "ping", "di": "10b.akhir", "geser": 0.15, "vol": 0.35}
  ],
  "tulisan": [
-  {"teks": "TARAAA!", "di": "6a.buka", "geser": 0.05, "dur": 0.75, "warna": "#ffe11a", "ukuran": 125, "atas": 560}
+  {"teks": "TARAAA!", "di": "6a.buka", "geser": 0.05, "dur": 0.75, "warna": "#ffe11a", "ukuran": 115, "atas": 495}
  ],
  "kilat": [{"di": "6a.buka"}],
  "alarm": [{"dari": "6b", "sampai": "6b.akhir"}],

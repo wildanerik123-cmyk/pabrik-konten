@@ -86,7 +86,7 @@ def satu():
     ekspresi(r, [(0, "senang"), (a, "kaget"), (k, "sinis"), (t, "senang"), (B + .7, "sinis")]); bicara(r, [ENV("1b")], big=1.2); goyang(r, tempo=.32, kuat=4); pose(r, "L", [(0, "angkat"), (a, "pinggang"), (t, "dada"), (B, "angkat")]); pose(r, "R", [(0, "angkat"), (a, "dada"), (t, "depan"), (B, "tunjuk")]); tatap(r, [(0, "depan"), (k, "atas"), (t, "kanan"), (B, "depan")])
     e, b = celengan((1.15, -1.5, .55), .85); pd = empty((1.15, -1.5, .28)); cyl((0, 0, 0), .8, .5, EMAS, pd); muncul(pd, t - .1); muncul(e, t, None, .85); K(b, "rotation_euler", [(i*.25, (0, 5 if i % 2 else -5, 0)) for i in range(int(DUR()/.25) + 1)], deg=True)
     w = papan("TAMU UTAMA", (1.02, -2.35, .3), 1.6, .42, "#ffffff", ukuran=.185); muncul(w, t + .1)
-    kam([(0, 11.6, 0, 2.4), (a, 11.4, 0, 2.4), (k, 14.8, 0, 2.45), (t - .1, 14.8, 0, 2.45), (t + .2, 14.8, .1, 2.2), (DUR(), 14, .1, 2.15)])
+    kam([(0, 13.0, 0, 2.75), (a, 12.6, 0, 2.75), (k, 14.8, 0, 2.45), (t - .1, 14.8, 0, 2.45), (t + .2, 14.8, .1, 2.2), (DUR(), 14, .1, 2.15)])
 
 @adegan(2)      # sudah pilih baju
 def dua():
@@ -96,9 +96,9 @@ def dua():
         g = empty((x, 1.5, 3.72)); tube([(0, 0, 0), (0, 0, -.18)], .025, "#8c94a0", g, line=.01); cyl((0, 0, -.62), .32, .85, w, g, r2=.2); cyl((0, 0, -1.55), .52, 1.1, w, g, r2=.27); [tube([(q*.2, 0, -.3), (q*.5, -.05, -.95)], .1, w, g) for q in (-1, 1)]; ball((0, -.3, -1.02), (.09, .05, .09), EMAS, g, line=.012)
         muncul(g, .02 if i in (1, 2) else p + i*.06); K(g, "rotation_euler", [(j*.4, (0, 5 if (j + i) % 2 else -5, 0)) for j in range(int(DUR()/.4) + 2)], deg=True)
     r = rahma((0, -.5, 0)); ponsel(r, "R", 1.25); ekspresi(r, [(0, "biasa"), (c, "curiga"), (p, "senang"), (B, "senang"), (B + 1.0, "sinis")]); bicara(r, [ENV("2b")]); goyang(r, tempo=.4); pose(r, "R", [(0, "jempol"), (p, "depan"), (B, "jempol")]); pose(r, "L", [(0, "samping"), (c, "muka"), (p, "angkat"), (B, "pinggang"), (B + .7, "dada")]); tatap(r, [(0, "kanan"), (c, "depan"), (p, "kiri"), (p + .5, "kanan"), (B, "depan")])
-    q = papan("SIAPA\nYA?", (-1.45, -1.3, 1.1), 1.35, .95, "#ffffff", ukuran=.3); muncul(q, c - .1, p - .05)
+    q = papan("SIAPA\nYA?", (-1.1, -1.3, .95), 1.1, .8, "#ffffff", ukuran=.25); muncul(q, c - .1, p - .05)
     kebaya = empty((-.98, -1.2, 1.35)); cyl((0, 0, .35), .36, .8, "#e0457b", kebaya, r2=.24); cyl((0, 0, -.5), .62, 1.05, "#e0457b", kebaya, r2=.3); [tube([(v*.24, 0, .6), (v*.62, 0, .05)], .12, "#e0457b", kebaya) for v in (-1, 1)]; [ball((0, -.33, .5 - .22*i), (.06,)*3, EMAS, kebaya, line=.01) for i in range(3)]; muncul(kebaya, p + .15)
-    kam([(0, 11.8, 0, 2.2), (p - .1, 12.6, 0, 2.2), (p + .2, 14, 0, 2.25), (B, 11.5, 0, 2.25), (DUR(), 10.6, 0, 2.3)])
+    kam([(0, 13.2, 0, 2.2), (p - .1, 13.6, 0, 2.2), (p + .2, 14, 0, 2.25), (B, 11.5, 0, 2.25), (DUR(), 10.6, 0, 2.3)])
 
 @adegan(3)      # undangan biasa vs undangan yang minta dipasang
 def tiga():
@@ -183,7 +183,7 @@ def sembilan():
     box((-5, 3, 4), (10, .1, 16), "#ffe07a", bevel=0, line=0, flat=True); box((5, 3, 4), (10, .12, 16), "#7fd6a8", bevel=0, line=0, flat=True); box((-5, -2, -.1), (10, 12, .2), "#e8b84a", bevel=0, line=0); box((5, -2, -.1), (10, 12, .2), "#4fae7e", bevel=0, line=0); box((0, 2.5, 4), (.12, .1, 16), "#ffffff", bevel=0, line=0, flat=True)
     r = rahma((-1.2, -.6, 0), 4); h = ponsel(r, "R", 1.2); muncul(h, p - .05, None, 1.2); ekspresi(r, [(0, "curiga"), (t, "marah"), (p, "biasa"), (B + .2, "kaget")]); goyang(r, tempo=.4); pose(r, "R", [(0, "samping"), (t - .1, "depan"), (p, "kepala")]); pose(r, "L", [(0, "dada"), (t, "pinggang"), (B, "muka")]); tatap(r, [(0, "kanan"), (p, "depan"), (B, "kanan")])
     f = empty((1.05, -.9, 2.0)); box((0, 0, 0), (1.75, .12, 2.3), "#ffffff", f, bevel=.08); box((0, -.07, .3), (1.3, .05, .85), PINK, f, bevel=.05, line=.018); [tube([(q*.6, -.11, .68), (0, -.12, .3)], .025, PINK2, f, line=0) for q in (-1, 1)]; hati((0, -.16, .28), 1.6, "#d92b5f", f); text("UNDANGAN", (0, -.09, -.42), .24, TINTA, f); text(".APK", (0, -.09, -.76), .36, "#c2203f", f)
-    K(f, "location", [(0, (1.05, -.9, 2.0)), (p - .3, (1.05, -.9, 2.0)), (p - .05, (5.5, -.9, 2.6))]); x = tanda("x", (1.02, -1.5, 2.0), t, p - .25, 2.0)
+    K(f, "location", [(0, (1.05, -.9, 2.0)), (p - .3, (1.05, -.9, 2.0)), (p - .05, (5.5, -.9, 2.6))]); x = tanda("x", (1.02, -1.5, 2.4), t, p - .25, 1.35)
     v = orang((1.2, -.6, 0), -4); masuk(v, max(.1, p), 4, .4); ponsel(v, "L", 1.2, "#5dff9b"); ekspresi(v, [(0, "biasa"), (B - .05, "kaget"), (B + .9, "panik")]); bicara(v, [ENV("9b")], big=1.2); goyang(v, tempo=.35); pose(v, "L", [(0, "kepala")]); pose(v, "R", [(0, "samping"), (B, "depan"), (B + .5, "angkat"), (B + 1.0, "depan")]); tatap(v, [(0, "kiri"), (B, "depan"), (B + 1.0, "kiri")])
     w = papan("PENGIRIM", (1.1, -2.0, .35), 1.5, .42, "#ffffff", ukuran=.23); muncul(w, p + .5)
     kam([(0, 14.6, 0, 2.2), (p, 14.6, 0, 2.2), (B - .1, 14.2, .05, 2.2), (B + .25, 13.4, .2, 2.25), (E, 12.9, .25, 2.25)])
