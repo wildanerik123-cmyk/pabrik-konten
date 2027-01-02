@@ -143,5 +143,15 @@
   "siapa": "Diva Meti, meteran token yang merasa penyanyi papan atas",
   "gaya": "A glamorous Indonesian pop diva woman in her thirties, bright clear voice, theatrical, dramatic, proud and comedic",
   "contoh": "Selamat malam semuanya, terima kasih sudah datang, malam ini saya akan bernyanyi sepenuh hati."
+ },
+ "undi": {
+  "siapa": "Undi, undangan nikah palsu yang manis, licin, dan ternyata jomblo",
+  "gaya": "A smooth-talking Indonesian man in his thirties, slightly nasal mid-high voice, overly sweet, sly, like a charming salesman in a comedy",
+  "contoh": "Selamat siang Ibu yang cantik, silakan masuk, acaranya meriah sekali dan semuanya gratis."
+ },
+ "rahma": {
+  "siapa": "Bu Rahma, ibu-ibu pemburu prasmanan yang polos dan ceplas-ceplos",
+  "gaya": "A cheerful Indonesian housewife in her forties, warm full voice, talkative, naive and funny, expressive",
+  "contoh": "Aduh, saya sudah siap dari pagi ini, tinggal cari sepatu yang cocok sama kerudungnya."
  }
 }

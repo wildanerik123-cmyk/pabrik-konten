@@ -238,5 +238,22 @@
   "musik": "megah",
   "pembuka": "Penyanyi ini cuma punya satu lagu. Dicuekin, satu rumah bisa gelap!",
   "berkas": "hasil/2027-01-01/1_token-bunyi-tit.mp4"
+ },
+ {
+  "tanggal": "2027-01-02",
+  "slug": "undangan-palsu",
+  "judul": "Undangan Tanpa Pengantin: Kok yang Ditunggu Tabungan Kamu?",
+  "format": "komedi pernikahan",
+  "tokoh": [
+   "narator",
+   "rahma",
+   "undi",
+   "voltan"
+  ],
+  "lokasi": "pelaminan tanpa pengantin, kamar penuh baju pesta, panggung bedah undangan, gerbang izin di dalam ponsel, lorong kotak surat ungu, meja prasmanan, ruang cabut internet, depan bank, ruang telepon, tong sampah pengantin",
+  "gaya_teks": "klasik",
+  "musik": "ceria",
+  "pembuka": "Undangan nikah ini aneh. Pengantinnya nggak ada, yang ditunggu tabungan kamu!",
+  "berkas": "hasil/2027-01-02/1_undangan-palsu.mp4"
  }
 ]
