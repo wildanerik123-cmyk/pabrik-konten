@@ -1,0 +1,28 @@
+1a terbaca 1.0 mirip 0.97 | Undangan nikah ini aneh, pengantinnya nggak ada, yang ditunggu tabungan kamu. 
+3a terbaca 1.0 mirip 0.95 | Undangan biasa cukup dibaca, yang ini minta dipasang karena dia aplikasi. 
+6a terbaca 1.0 mirip 0.98 | Pesta pun dimulai, menu utamanya tabungan Burahma. 
+9a terbaca 1.0 mirip 0.98 | Undangan minta dipasang? Tolak. Telepon dulu pengirimnya. Siapa tahu akunnya dibajak. 
+1b terbaca 1.0 mirip 0.92 | Datang ya, Bu. Makan gratis. 
+4a terbaca 1.0 mirip 0.96 | Begitu dipasang, dia minta izin membaca pesan masuk. 
+6b terbaca 0.94 mirip 0.94 | Loh, itu celengan saya? 
+9b terbaca 1.0 mirip 0.9 | Hah, saya belum nikah, Bu. 
+2a terbaca 1.0 mirip 0.96 | Bu Rahma nggak kenal yang nikah, tapi sudah pilih baju. 
+4b terbaca 1.0 mirip 0.92 | Saya jaga kotak suratnya ya. 
+7a terbaca 1.0 mirip 0.98 | Kalau terlanjur dipasang, putuskan internet, lalu hapus aplikasinya. 
+10a terbaca 1.0 mirip 0.95 | Terus, pengantinnya siapa? 
+2b terbaca 0.98 mirip 0.93 | Yang penting prasmananya enak. 
+5a terbaca 1.0 mirip 0.96 | Padahal di situ ada kode rahasia bank. Semua disalin, lalu dikirim ke penipu. 
+8a terbaca 1.0 mirip 0.98 | Telepon nomor resmi bank, lalu ganti kata Sandi dari ponsel lain. 
+10b terbaca 1.0 mirip 0.96 | Nggak ada, Bu. Saya jomblo. 
+ucapan 47.0 dtk + jeda 9.5 dtk; tempo x1.00; sisa +3.5 dtk
+TOTAL 59.83 dtk
+adegan 1: mulai 0.0, panjang 7.50 | 1a 0.289-4.411 {'aneh': 0.76, 'kosong': 1.26, 'tabung': 3.24}; 1b 4.711-6.771
+adegan 2: mulai 7.5, panjang 6.47 | 2a 0.289-3.195 {'kenal': 0.6, 'baju': 1.98}; 2b 3.495-5.753
+adegan 3: mulai 14.0, panjang 5.23 | 3a 0.289-4.53 {'baca': 0.94, 'pasang': 2.28, 'buka': 2.82, 'apli': 3.4}
+adegan 4: mulai 19.2, panjang 5.63 | 4a 0.289-2.919 {'izin': 1.36, 'pesan': 2.0}; 4b 3.219-4.916
+adegan 5: mulai 24.8, panjang 5.73 | 5a 0.289-5.026 {'kode': 0.96, 'salin': 2.7, 'kirim': 3.62}
+adegan 6: mulai 30.6, panjang 6.30 | 6a 0.289-2.976 {'menu': 0.88, 'buka': 1.54}; 6b 3.426-5.331
+adegan 7: mulai 36.9, panjang 4.57 | 7a 0.289-3.837 {'putus': 1.08, 'hapus': 2.44}
+adegan 8: mulai 41.4, panjang 4.17 | 8a 0.289-3.461 {'resmi': 0.24, 'ganti': 1.38, 'lain': 2.32}
+adegan 9: mulai 45.6, panjang 8.17 | 9a 0.289-5.326 {'tolak': 1.14, 'telepon': 1.92}; 9b 5.626-7.446
+adegan 10: mulai 53.8, panjang 6.07 | 10a 0.289-2.351; 10b 2.651-4.609
